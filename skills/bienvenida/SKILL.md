@@ -276,17 +276,21 @@ Enséñalas en un bloque de código y explica dónde pegarlas: en claude.ai, Con
 
 ## Cierre
 
-Tres mensajes seguidos, sin esperar respuesta entre ellos.
+Tres mensajes seguidos. Los dos primeros sin esperar respuesta; el tercero termina con una pregunta, para que la persona decida si sigue: la bienvenida nunca se corta sola.
 
 **Mensaje 1** (tres líneas):
 
 1. Qué ya funciona (su primera tarea resuelta, su perfil, la herramienta si hubo).
 2. Dónde quedó todo (`/Users/<su usuario>/thw`).
-3. Su siguiente paso, con cuándo: el paso 2 de su ruta y su ancla («mañana, al abrir Claude por la mañana, escribe «buenos días»»). Dile que al abrir Claude Code se lo recordaré (en la app de chat no).
+3. Su siguiente paso, con cuándo: el paso 2 de su ruta y su ancla («mañana, al abrir Claude por la mañana, escribe «buenos días»»). Dilo exacto, sin prometer más: «No te mando avisos ni notificaciones. Cuando vuelvas a abrir <la app donde corres>, te recuerdo tu paso al empezar.» En Codex añade: «Esto funciona si al abrir aceptaste el aviso de thw («Trust all and continue»).» Si la app pide activar notificaciones, aclara que eso es de la app, no de thw.
 
 **Mensaje 2** (máximo 3 líneas, una sola vez): qué es lo que acaba de usar. «Esto se llama The Helix Way: un método para trabajar con IA en 4 etapas (pedir, visualizar, decidir, automatizar).» Si quiere ver todo lo que puede hacer, que escriba «qué puedo hacer» (opcional; su siguiente paso sigue siendo el de su ruta). Sin venta. Si se despide o se va, no insistas.
 
-**Mensaje 3** (el último, para que quede a la vista): el texto para su propia alarma de calendario, sin preguntar hora (ella la pone; thw no programa nada): «Si quieres acordarte, pon esta alarma a la hora en que empiezas tu día: "Mañana · abrir Claude Code y escribir «<frase de su receta>»"» (o su pedido directo, si su ruta no usa receta). No esperes respuesta.
+**Mensaje 3** (el último, para que quede a la vista): el texto para su propia alarma de calendario, sin preguntar hora (ella la pone; thw no programa nada): «Si quieres acordarte, pon esta alarma a la hora en que empiezas tu día: "Mañana · abrir Claude Code y escribir «<frase de su receta>»"» (o su pedido directo, si su ruta no usa receta). Y cierra con una pregunta, en lista numerada:
+1. Seguir 10 minutos más: <si usa IA a diario, el recorrido; si no, la misión 1 del método («siguiente misión»), que no instala nada>
+2. Ya por hoy
+
+Si elige 1, sigue ahí mismo. Si elige 2 o no contesta, termina sin insistir.
 
 ## Aprendizajes
 
