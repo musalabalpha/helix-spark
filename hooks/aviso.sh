@@ -26,18 +26,24 @@ if [ -s "$T/convivencia.md" ]; then
   fi
 fi
 
-if [ ! -s "$T/perfil.md" ]; then
+# La memoria vive en memoria.md; perfil.md es el nombre de antes (se sigue leyendo hasta migrar).
+# «Llena» = tiene al menos una línea que no es título, comentario ni vacía (la plantilla vacía no cuenta).
+llena() { [ -s "$1" ] && grep -qvE '^[[:space:]]*($|#|<!--)' "$1"; }
+M="$T/memoria.md"
+llena "$M" || M="$T/perfil.md"
+if ! llena "$M"; then
   # Dijo «no guardar» en la bienvenida: no se le vuelve a sugerir en esta instalación del plugin.
   [ -f "$(dirname "$0")/../.no-guardar" ] && exit 0
-  echo "thw: esta persona todavía no tiene perfil (~/thw/perfil.md). Si saluda o no sabe por dónde empezar, sugiere una vez que escriba «bienvenida»."
+  echo "thw: esta persona todavía no tiene memoria (~/thw/memoria.md). Si saluda o no sabe por dónde empezar, sugiere una vez que escriba «bienvenida»."
   exit 0
 fi
 
 # El perfil va al contexto de Claude en cada conversación (tope: 4000 caracteres).
-echo "thw: perfil de la persona, de ~/thw/perfil.md. Úsalo para adaptar tus respuestas; no lo recites:"
-head -c 4000 "$T/perfil.md"
+echo "thw: memoria de la persona, de ~/thw/$(basename "$M"). Úsala para adaptar tus respuestas; no la recites:"
+head -c 4000 "$M"
 echo
-[ "$(wc -c < "$T/perfil.md")" -gt 4000 ] && echo "thw: el perfil pasa de 4000 caracteres y se cortó; sugiere una vez recortarlo pidiendo «bienvenida»."
+[ "$(wc -c < "$M")" -gt 4000 ] && echo "thw: la memoria pasa de 4000 caracteres y se cortó; sugiere una vez pasar el detalle a ~/thw/memoria/<tema>.md con «arma mi contexto»."
+[ "$M" = "$T/perfil.md" ] && echo "thw: la carpeta ~/thw tiene los nombres de antes (perfil.md). Al final de tu primera respuesta, en una línea, ofrece una vez ordenarla como marca The Helix Way con «prepara mis herramientas» (mueve, no borra)."
 
 # Siguiente paso de su ruta: el primero sin marcar en «## Siguientes pasos» de progreso.md;
 # si ya no queda ninguno, el primero de «## Después» (ruta corta). Solo texto seguro, máx. 200 caracteres.
@@ -65,8 +71,8 @@ fi
 
 # Revisión semanal: solo para quien ya puso sus reglas (recorrido, parada 3), sin revisión en 7 días,
 # y nunca el mismo día que el aviso de la ruta (un aviso a la vez).
-reciente=$(find "$T/revisiones" -name '*.md' -mtime -7 2>/dev/null | head -n 1)
-perfil_viejo=$(find "$T/perfil.md" -mtime +7 2>/dev/null)
+reciente=$(find "$T/bitacora" "$T/revisiones" -name '*.md' -mtime -7 2>/dev/null | grep -E '(-ciclo\.md|/revisiones/)' | head -n 1)
+perfil_viejo=$(find "$M" -mtime +7 2>/dev/null)
 if [ -z "$paso" ] && [ -d "$T/reglas" ] && [ -z "$reciente" ] && [ -n "$perfil_viejo" ]; then
   echo "thw: la revisión semanal tiene más de 7 días. Dilo en una línea al final de tu primera respuesta y ofrece: «revisión semanal» (15 minutos). No insistas si dice que no."
 fi

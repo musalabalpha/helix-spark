@@ -35,25 +35,49 @@ Si esa lista ya trae un servidor llamado `linear`, el paso 4 se salta: ya está 
 
 ## Paso 1 · Carpeta ~/thw
 
-Con «sí», crea:
+Con «sí», crea la carpeta con el orden de The Helix Way. Los archivos base están en `estructura/` (esta misma carpeta del plugin): cópialos tal cual, sin llenarlos.
 
 ```
 ~/thw/
-├── inbox/             (ideas y cosas sueltas)
-├── proyectos/         (archivos de cada proyecto; los acomoda «ordena mis archivos»)
-├── areas/             (archivos de lo que se mantiene: casa, salud, clientes)
-├── bitacora/
-├── planes/
-├── recursos/
-├── prompts/
-├── revisiones/
-├── reglas/            (tus reglas; las llena thw:bienvenida o thw:proyecto)
-├── learnings/
+├── LEEME.md           (dónde vive cada cosa; de estructura/)
+├── memoria.md         (de estructura/; la llena thw:bienvenida o thw:contexto)
+├── memoria/           (detalle por tema)
+├── memoria-archivo.md (con el título «# Memoria archivada»)
+├── ontologia.md       (áreas → iniciativas → proyectos; de estructura/)
+├── tablero.md         (de estructura/; con Linear, solo dice «el tablero vive en Linear»)
+├── registro.md        (Registro de Nivel, semáforo y permisos; de estructura/)
+├── bitacora/          (sesiones y ciclos semanales; solo crece)
+├── areas/
+├── proyectos/         (una carpeta por proyecto)
+├── biblioteca/        (indice.md de estructura/ y 7 carpetas: prompts, plantillas, marca-y-diseno, datos-publicos, estudios, normativa, lecturas)
+├── pedidos/           (tus recetas guardadas con nombre)
+├── aprendizajes/
+├── reglas/            (las llena thw:bienvenida o thw:proyecto)
+├── inbox/
 ├── archivo/
 └── SEGUIMIENTO.md     (con el título «# Seguimiento»)
 ```
 
-No crees `perfil.md`: lo crea `thw:bienvenida` o `thw:contexto`.
+Si un archivo ya existe, no lo reemplaces. Para que la bitácora muestre que solo crece, ofrece una vez guardar la carpeta en git (`git init` dentro de `~/thw`) o en una carpeta con historial de versiones (iCloud, Drive, Dropbox); si dice que no, sigue.
+
+### Paso 1b · Si ya tenías la carpeta con los nombres de antes
+
+Si `~/thw` trae alguno de estos, propón moverlo (una tabla origen → destino y un solo «sí»). Solo mover, nunca borrar; si el destino ya existe, junta el contenido sin perder nada; anota cada movimiento en `~/thw/archivo/AAAA-MM-DD-movimientos.md`.
+
+| Antes | Ahora |
+|---|---|
+| `perfil.md` | `memoria.md`: sus secciones van a «Quién soy» y «Reglas», cada línea con la fecha de hoy |
+| `perfil/` | `memoria/` |
+| `learnings/` | `aprendizajes/` |
+| `recursos/` | `biblioteca/<tipo>/`, con su fila en `biblioteca/indice.md` |
+| `prompts/` | `biblioteca/prompts/` |
+| `planes/AAAA-MM-DD-<nombre>.md` de un proyecto | `proyectos/<nombre>/proyecto.md` |
+| `planes/areas.md` | una sección por área en `ontologia.md` y `areas/<área>/area.md` |
+| otros archivos de `planes/` (planes, decisiones) | la carpeta de su proyecto; si no tiene, `inbox/` |
+| `revisiones/AAAA-MM-DD.md` | `bitacora/AAAA-MM-DD-ciclo.md` |
+| `semaforo.md` | sección 2 de `registro.md` |
+
+Luego crea lo que falte del Paso 1. Las carpetas viejas que queden vacías se dejan; la persona las quita si quiere.
 
 ## Paso 2 · Obsidian
 
@@ -118,9 +142,9 @@ Al terminar, dile en una línea: se usan desde una conversación nueva y se pide
 
 Enseña la tabla del Paso 0 actualizada (ya está / falta) y la siguiente acción: `thw:bienvenida` si todavía no tienes perfil; si ya lo tienes, el siguiente paso de `~/thw/progreso.md`.
 
-## Learnings
+## Aprendizajes
 
-Al arrancar, lee `~/thw/learnings/setup.md` si existe. Si algo falló o la persona corrigió un paso, con su «sí» añade:
+Al arrancar, lee `~/thw/aprendizajes/setup.md` si existe. Si algo falló o la persona corrigió un paso, con su «sí» añade:
 
 ```
 ## AAAA-MM-DD · título corto

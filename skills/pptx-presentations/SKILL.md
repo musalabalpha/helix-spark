@@ -54,9 +54,9 @@ Nunca esparzas colores o tamaños sueltos: todo sale de las constantes. Si tiene
 2. Renderiza a imagen (LibreOffice headless o similar) y revisa: nada encimado, nada cortado, 20pt o más.
 3. Checklist final: citas presentes, apéndice etiquetado, cierre en conclusiones.
 
-## Learnings
+## Aprendizajes
 
-- **Al arrancar:** si existe `~/thw/learnings/pptx-presentations.md`, léelo y aplícalo.
+- **Al arrancar:** si existe `~/thw/aprendizajes/pptx-presentations.md`, léelo y aplícalo.
 - **Si hubo una corrección tuya** (preferencia, regla que falló, patrón que funcionó): propón la entrada y, con tu «sí», añádela al mismo archivo:
 
 ```

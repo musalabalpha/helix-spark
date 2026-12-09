@@ -81,7 +81,7 @@ Cuando decidas, Claude propone (con tu «sí») guardar la decisión con `thw:pr
 
 ## Cómo aprende este skill
 
-- **Antes de empezar**, lee `~/thw/learnings/decidir.md` si existe y aplica lo que diga.
+- **Antes de empezar**, lee `~/thw/aprendizajes/decidir.md` si existe y aplica lo que diga.
 - **Al terminar**, si te corrigieron («así no, hazlo así») o algo funcionó y vale repetirlo, propón una entrada. Enséñala y añádela solo con tu «sí». Si el archivo no existe (o `~/thw/`), lo crea tras tu «sí», te dice la ruta y usa este formato:
   ```
   ## AAAA-MM-DD · título corto

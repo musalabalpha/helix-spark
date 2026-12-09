@@ -80,7 +80,7 @@ Si el brief ya trae la decisión tomada, puedes saltarte `decidir` y pasar direc
 
 ## Cómo aprende este skill
 
-- **Antes de empezar**, lee `~/thw/learnings/descargar.md` si existe y aplica lo que diga.
+- **Antes de empezar**, lee `~/thw/aprendizajes/descargar.md` si existe y aplica lo que diga.
 - **Al terminar**, si te corrigieron («así no, hazlo así») o algo funcionó y vale repetirlo, propón una entrada. Enséñala y añádela solo con tu «sí». Si el archivo no existe (o `~/thw/`), lo crea tras tu «sí», te dice la ruta y usa este formato:
   ```
   ## AAAA-MM-DD · título corto

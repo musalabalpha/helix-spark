@@ -23,7 +23,7 @@ Diseña, mejora y revisa prompts para que Claude entregue lo que quieres, en la 
 
 ### Modo rápido (el normal)
 
-Arma el prompt con lo que ya hay en la conversación y en tu perfil (`~/thw/perfil.md`). Antes de escribir, saca 4 cosas:
+Arma el prompt con lo que ya hay en la conversación y en tu perfil (`~/thw/memoria.md`). Antes de escribir, saca 4 cosas:
 
 1. **Objetivo:** qué debe producir Claude.
 2. **Para quién y dónde se usa.**
@@ -125,7 +125,7 @@ Entrega el prompt reescrito, **los 3 cambios que más pesan** y por qué. Si el 
 
 ## Cómo aprende este skill
 
-- **Antes de empezar**, lee `~/thw/learnings/prompt-engineer.md` si existe y aplica lo que diga.
+- **Antes de empezar**, lee `~/thw/aprendizajes/prompt-engineer.md` si existe y aplica lo que diga.
 - **Al terminar**, si te corrigieron («así no, hazlo así») o algo funcionó y vale repetirlo, propón una entrada. Enséñala y añádela solo con tu «sí». Si el archivo no existe (o `~/thw/`), lo crea tras tu «sí», te dice la ruta y usa este formato:
   ```
   ## AAAA-MM-DD · título corto

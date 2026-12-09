@@ -5,7 +5,7 @@ description: "Usar SIEMPRE que pidas un plan, propuesta, maqueta, prompt para ot
 
 # Flow: Entregables
 
-Orquesta la producción de un entregable: primero se alinea QUÉ se entrega, luego se construye, y al final se entrega algo que se puede abrir y que alguien revisa a los 7 días. Si existe `~/thw/learnings/flow-entregables.md`, léelo antes de empezar.
+Orquesta la producción de un entregable: primero se alinea QUÉ se entrega, luego se construye, y al final se entrega algo que se puede abrir y que alguien revisa a los 7 días. Si existe `~/thw/aprendizajes/flow-entregables.md`, léelo antes de empezar.
 
 ## Carril (elígelo antes de empezar)
 
@@ -126,4 +126,4 @@ Plantillas: `templates/tres-opciones.md` · `templates/writing-plan-skeleton.md`
 ## Cierre companion
 - **Revisor:** un subagente nuevo (no quien hizo el trabajo) revisa; recibe solo lo que recibiría el destinatario más la lista de decisiones tuyas que no puede revertir. Antes de aplicar, verifica la evidencia de sus 3 hallazgos principales. Cada hallazgo queda HECHO / NO APLICADO con motivo / DECISIÓN TOMADA. No engordes el resultado para subir la nota.
 - **Seguimiento:** con tu «sí», añade un renglón a `~/thw/SEGUIMIENTO.md`: `- [ ] AAAA-MM-DD (revisar) · qué · predicción observable` (entrega +7 días; decisión +30). Ejemplo: «sirvió si…». `thw:buenos-dias` lo pregunta cuando vence.
-- **Learnings:** si hubo corrección, con tu «sí» añade una entrada a `~/thw/learnings/flow-entregables.md` (`## AAAA-MM-DD · título` + Qué pasó / Qué aprendimos / Qué cambia). Léelo al arrancar si existe. Nunca anotes datos de clientes, nombres, montos, contraseñas ni código.
+- **Aprendizajes:** si hubo corrección, con tu «sí» añade una entrada a `~/thw/aprendizajes/flow-entregables.md` (`## AAAA-MM-DD · título` + Qué pasó / Qué aprendimos / Qué cambia). Léelo al arrancar si existe. Nunca anotes datos de clientes, nombres, montos, contraseñas ni código.

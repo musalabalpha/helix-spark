@@ -7,24 +7,25 @@ description: Úsalo para crear o registrar algo de trabajo con su plantilla — 
 
 ## Qué es
 
-Crea cinco cosas, cada una con su plantilla (carpeta `templates/` de este skill):
+Crea seis cosas, cada una con su plantilla (carpeta `templates/` de este skill):
 
 | Qué | Cuándo | Dónde queda |
 |---|---|---|
-| **Área** | Una parte de tu vida o trabajo que se mantiene y no termina (salud, clientes, estudios) | Linear: etiqueta `area:nombre` · sin Linear: una sección en `~/thw/planes/areas.md` |
-| **Proyecto** | Algo con meta y fecha de fin | Linear: proyecto · sin Linear: `~/thw/planes/AAAA-MM-DD-nombre.md` |
+| **Área** | Una parte de tu vida o trabajo que se mantiene y no termina (salud, clientes, estudios) | `~/thw/areas/<nombre>/area.md` y su sección en `~/thw/ontologia.md` · con Linear, además la etiqueta `area:nombre` |
+| **Iniciativa** | Una meta de meses con número: verbo, de cuánto a cuánto y para cuándo | Una línea bajo su área en `~/thw/ontologia.md` |
+| **Proyecto** | Algo con inicio, fin y dueño que sirve a una iniciativa | `~/thw/proyectos/<nombre>/proyecto.md` (con `bitacora.md` y `entregables/`), su línea en `ontologia.md` y su tarjeta en el tablero (Linear o `~/thw/tablero.md`) |
 | **Tarea** | Un paso con resultado que se puede comprobar | Linear: tarea dentro del proyecto · sin Linear: un bloque en el archivo del proyecto |
-| **Decisión** | Elegiste entre opciones y quieres acordarte por qué | `~/thw/planes/AAAA-MM-DD-decision-tema.md` |
-| **Recurso** | Un enlace, archivo, contacto o plantilla que vas a reutilizar | `~/thw/recursos/nombre.md` |
+| **Decisión** | Elegiste entre opciones y quieres acordarte por qué | `~/thw/proyectos/<proyecto>/AAAA-MM-DD-decision-tema.md`; si no es de un proyecto, en la carpeta de su área. Una línea en la bitácora del proyecto: qué se decidió y por qué |
+| **Recurso** | Algo de un tercero, o material que sirve en más de un proyecto | Una fila en `~/thw/biblioteca/indice.md` (ficha de 5 campos) y, si es archivo, en `~/thw/biblioteca/<tipo>/` |
 
-Nombres de archivo: la fecha es la del día en que se crea; el nombre va en minúsculas, sin acentos y con guiones (`2026-03-01-sitio-nuevo.md`). La línea `estado:` va solo en archivos, no en Linear.
+Nombres de carpetas y archivos: en minúsculas, sin acentos y con guiones (`proyectos/sitio-nuevo/`); los archivos sueltos llevan la fecha del día en que se crean (`2026-03-01-decision-hosting.md`). La línea `estado:` va solo en archivos, no en Linear.
 
 **Principio:** nada nace incompleto. Es más barato contestar una pregunta ahora que encontrar en tres semanas una tarea que nadie sabe qué era.
 
 ## Antes de crear
 
 1. Lee `~/thw/reglas/linear.md` y `~/thw/reglas/vault.md`. Si no existen, cópialas de la carpeta `reglas/` de este skill (con «sí») y di que traen los números recomendados y que se pueden cambiar.
-2. Lee `~/thw/learnings/proyecto.md` si existe.
+2. Lee `~/thw/aprendizajes/proyecto.md` si existe.
 3. Revisa si hay Linear: si las herramientas de Linear responden, se usa Linear. Si no, todo va a `~/thw` y dilo en una línea. No insistas en instalarlo.
 4. **Busca antes de crear.** Si ya existe un proyecto, tarea o recurso parecido, enséñalo y pregunta: usar ese / crear uno nuevo.
 
@@ -41,7 +42,8 @@ Antes de crear, revisa. Si algo falla, no lo crees: di cuál regla y ofrece el a
 | Al crear… | Debe tener | Si falta |
 |---|---|---|
 | Tarea | Proyecto, «hecho cuando…» con al menos una casilla comprobable, y tiempo que merece | Pregunta lo que falta. Si no hay resultado comprobable, es una idea: ofrece guardarla en `~/thw/inbox/` |
-| Proyecto | Área, meta comprobable, una métrica y fecha | Pregunta lo que falta. «Para qué», riesgo y fuera de alcance los propones tú; no se preguntan |
+| Proyecto | Área, iniciativa a la que sirve, dueño, entregable comprobable, KPI y fechas de inicio y fin | Pregunta lo que falta. Si no hay iniciativa, propón una en una línea (verbo, de cuánto a cuánto, para cuándo) y créala con su «sí». «Para qué», riesgo y fuera de alcance los propones tú; no se preguntan |
+| Iniciativa | Área, verbo y número (de cuánto a cuánto) y fecha | Propón el número y la fecha, marcados como sugeridos |
 | Proyecto nuevo en curso | Lugar bajo tu tope de proyectos en curso | Enseña los que están en curso y pregunta: cerrar uno / pausar uno / dejar el nuevo en espera |
 | Tarea urgente o alta | Lugar bajo tu tope de urgentes | Enseña las urgentes y pregunta cuál baja |
 | Área | Ritmo y una métrica | Propón un ritmo y una métrica, marcados como sugeridos, y pregunta si van |
@@ -60,8 +62,8 @@ Antes de crear, revisa. Si algo falla, no lo crees: di cuál regla y ofrece el a
 
 ## Crear sin Linear
 
-- Proyecto: un archivo en `~/thw/planes/` con la plantilla. Sus tareas van dentro, un bloque por tarea.
-- «En curso» es `Avance: en curso`; «urgente» es `urgente: sí` en el bloque de la tarea. Los topes se cuentan así.
+- Proyecto: la carpeta `~/thw/proyectos/<nombre>/` con `proyecto.md` (plantilla), `bitacora.md` vacía con su título y `entregables/`. Sus tareas van dentro de `proyecto.md`, un bloque por tarea. Añade su línea en `ontologia.md` y su fila en `tablero.md`.
+- «En curso» es `Madurez: Acordado` o `Midiendo la base`; «urgente» es `urgente: sí` en el bloque de la tarea. Los topes se cuentan así.
 - Al cerrar una tarea: marca la casilla y llena «Evidencia».
 
 ## Cerrar una tarea
@@ -74,9 +76,9 @@ Dos líneas: qué se creó y dónde (enlace o ruta), y la siguiente acción.
 
 Si se creó un proyecto o una decisión, propone con «sí» su revisión: en Linear, una tarea con fecha «Revisar si sirvió: …»; sin Linear, un renglón en `~/thw/SEGUIMIENTO.md` con este formato: `- AAAA-MM-DD · Revisar si sirvió: <qué> · pendiente`.
 
-## Learnings
+## Aprendizajes
 
-Si la persona corrigió una plantilla, un campo o una guardia, con su «sí» añade a `~/thw/learnings/proyecto.md`:
+Si la persona corrigió una plantilla, un campo o una guardia, con su «sí» añade a `~/thw/aprendizajes/proyecto.md`:
 
 ```
 ## AAAA-MM-DD · título corto

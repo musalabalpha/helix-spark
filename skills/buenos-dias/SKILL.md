@@ -67,11 +67,11 @@ Todo es una **propuesta**. Claude no manda nada: si quieres avisarle a alguien, 
 
 ## Misión del día
 
-Después del arranque, una línea más (no cuenta para los 10 renglones). Si `~/thw/progreso.md` tiene `## Misiones` con alguna `- [ ]`: «→ Misión de hoy (10 min): <nombre de la primera sin marcar> · escribe «siguiente misión»». Si existe `~/thw/perfil.md` pero no hay `## Misiones`: «→ Para aprender el método: «siguiente misión», 10 minutos con una tarea tuya». Si ya no quedan, no digas nada.
+Después del arranque, una línea más (no cuenta para los 10 renglones). Si `~/thw/progreso.md` tiene `## Misiones` con alguna `- [ ]`: «→ Misión de hoy (10 min): <nombre de la primera sin marcar> · escribe «siguiente misión»». Si existe `~/thw/memoria.md` pero no hay `## Misiones`: «→ Para aprender el método: «siguiente misión», 10 minutos con una tarea tuya». Si ya no quedan, no digas nada.
 
 ## Seguimiento
 
-Claude lee `~/thw/SEGUIMIENTO.md` (renglones `- [ ] AAAA-MM-DD (revisar) · qué · predicción observable`). Por cada renglón vencido pregunta: «¿sirvió? sí / a medias / no» y marca el renglón con tu respuesta. Si no sirvió, propone anotarlo en el learnings del skill que lo originó (`~/thw/learnings/<skill>.md`), con tu «sí».
+Claude lee `~/thw/SEGUIMIENTO.md` (renglones `- [ ] AAAA-MM-DD (revisar) · qué · predicción observable`). Por cada renglón vencido pregunta: «¿sirvió? sí / a medias / no» y marca el renglón con tu respuesta. Si no sirvió, propone anotarlo en el aprendizajes del skill que lo originó (`~/thw/aprendizajes/<skill>.md`), con tu «sí».
 
 ## Errores comunes
 
@@ -91,7 +91,7 @@ Claude lee `~/thw/SEGUIMIENTO.md` (renglones `- [ ] AAAA-MM-DD (revisar) · qué
 
 ## Cómo aprende este skill
 
-- **Antes de empezar**, lee `~/thw/learnings/buenos-dias.md` si existe y aplica lo que diga.
+- **Antes de empezar**, lee `~/thw/aprendizajes/buenos-dias.md` si existe y aplica lo que diga.
 - **Al terminar**, si te corrigieron («así no, hazlo así») o algo funcionó y vale repetirlo, propón una entrada. Enséñala y añádela solo con tu «sí». Si el archivo no existe (o `~/thw/`), lo crea tras tu «sí», te dice la ruta y usa este formato:
   ```
   ## AAAA-MM-DD · título corto

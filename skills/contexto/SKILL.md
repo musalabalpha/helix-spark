@@ -7,7 +7,7 @@ description: Úsalo cuando la IA no te conoce y tienes que re-explicarle en cada
 
 ## Qué es
 
-Tu perfil, escrito una vez, que la IA lee antes de trabajar. Vive en `~/thw/perfil.md`. Se levanta una vez y se mantiene vivo.
+Tu perfil, escrito una vez, que la IA lee antes de trabajar. Vive en `~/thw/memoria.md`. Se levanta una vez y se mantiene vivo.
 
 **Principio:** una IA sin contexto te da respuestas de manual. Con contexto te da respuestas para ti.
 
@@ -22,7 +22,7 @@ Tu perfil, escrito una vez, que la IA lee antes de trabajar. Vive en `~/thw/perf
 
 ## Antes de cargar nada: la regla de datos
 
-Todo lo que entra a `perfil.md` lo lee Claude en cada pedido.
+Todo lo que entra a `memoria.md` lo lee Claude en cada pedido.
 
 - **Entra:** lo público, tus procesos, vocabulario, plantillas y documentos propios.
 - **No entra:** datos de clientes, código fuente, contraseñas. Si la tarea los trae, van con corchetes: [CLIENTE], [MONTO], [CONTRATO].
@@ -49,8 +49,8 @@ Todo lo que entra a `perfil.md` lo lee Claude en cada pedido.
 4. **Marca lo que no sabes.** "No tengo proceso escrito de cobranza" es contexto útil: la IA deja de asumir que existe.
 5. **Actualízalo cuando cambie algo.** Precio nuevo, cliente nuevo, regla nueva.
 6. **Anota los choques.** Si un documento dice algo distinto de lo que haces hoy, vale lo de hoy y la diferencia va con `[CONFIRMAR]`. Entre dos documentos, vale el más reciente.
-7. **Guárdalo.** Enseña el cambio y, con tu «sí», va a `~/thw/perfil.md`. Si no existe `~/thw/`, la crea tras tu «sí» y te dice la ruta. Si el perfil crece, se parte por tema en `~/thw/perfil/<tema>.md` y `perfil.md` los importa.
-8. **Que Claude lo lea siempre.** En Claude Code no hay que hacer nada: el plugin le pasa el perfil a Claude al abrir cada conversación. En Codex pasa lo mismo si al abrir aprobaste el aviso de thw («Trust all and continue»); si no, con tu «sí», añade a `~/.codex/AGENTS.md` la línea «Al empezar cada conversación, lee ~/thw/perfil.md y úsalo para adaptar tus respuestas; no lo recites.»
+7. **Guárdalo.** Enseña el cambio y, con tu «sí», va a `~/thw/memoria.md`. Si no existe `~/thw/`, la crea tras tu «sí» y te dice la ruta. La memoria lleva 4 partes (Quién soy · Reglas · Decisiones vigentes · Pendientes), cada línea con su fecha, y máximo 30 líneas: lo demás va por tema a `~/thw/memoria/<tema>.md` y `memoria.md` lo enlaza en una línea («Precios: memoria/precios.md»). Una línea que ya no aplica no se borra: pasa a `~/thw/memoria-archivo.md` con la fecha de hoy.
+8. **Que Claude lo lea siempre.** En Claude Code no hay que hacer nada: el plugin le pasa el perfil a Claude al abrir cada conversación. En Codex pasa lo mismo si al abrir aprobaste el aviso de thw («Trust all and continue»); si no, con tu «sí», añade a `~/.codex/AGENTS.md` la línea «Al empezar cada conversación, lee ~/thw/memoria.md y úsala para adaptar tus respuestas; no lo recites.»
 
 **Criterio de suficiente:** la IA produce algo que tú reconocerías como "así trabajo yo". Si todavía suena a folleto genérico, falta contexto.
 
@@ -71,7 +71,7 @@ Todo lo que entra a `perfil.md` lo lee Claude en cada pedido.
 
 ## Cómo aprende este skill
 
-- **Antes de empezar**, lee `~/thw/learnings/contexto.md` si existe y aplica lo que diga.
+- **Antes de empezar**, lee `~/thw/aprendizajes/contexto.md` si existe y aplica lo que diga.
 - **Al terminar**, si te corrigieron («así no, hazlo así») o algo funcionó y vale repetirlo, propón una entrada. Enséñala y añádela solo con tu «sí». Si el archivo no existe, lo crea con este formato:
   ```
   ## AAAA-MM-DD · título corto

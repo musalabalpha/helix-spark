@@ -15,7 +15,7 @@ Una sola búsqueda en los tres lugares donde vive lo tuyo.
 
 | # | Dónde | Qué hay | Cómo |
 |---|---|---|---|
-| 1 | Tu vault, `~/thw` | Perfil, planes, decisiones, recursos, bitácora, revisiones | Busca el texto en los archivos. Incluye `archivo/`, marcado como archivado |
+| 1 | Tu vault, `~/thw` | Memoria, ontología, proyectos (planes y decisiones), áreas, biblioteca, bitácora y ciclos | Busca el texto en los archivos. Incluye `archivo/`, marcado como archivado |
 | 2 | Conversaciones pasadas | Lo que platicaste con Claude antes | Solo si tienes instalado claude-mem: usa su búsqueda. Si no, sáltalo y dilo en una línea |
 | 3 | Linear | Proyectos y tareas, abiertas y cerradas | Solo si está conectado. Incluye lo archivado |
 
@@ -34,9 +34,9 @@ Para en cuanto haya una respuesta clara; no hace falta recorrer los tres si el p
 3. Si las fuentes se contradicen (la nota dice «pendiente», la tarea está cerrada), dilo: gana lo más reciente, y ofrece corregir la otra.
 4. Si no se encontró: di dónde buscaste y dónde no se pudo (por ejemplo, «no tienes claude-mem instalado»).
 
-## Learnings
+## Aprendizajes
 
-Si la persona corrige dónde estaba algo («eso vive en…»), con su «sí» añade a `~/thw/learnings/buscar.md`:
+Si la persona corrige dónde estaba algo («eso vive en…»), con su «sí» añade a `~/thw/aprendizajes/buscar.md`:
 
 ```
 ## AAAA-MM-DD · título corto

@@ -5,7 +5,7 @@ description: "Investigación para decidir algo: «investiga a fondo», «necesit
 
 # Flow: Research para decisiones
 
-Úsalo cuando la investigación alimenta una decisión concreta y amerita más de una búsqueda rápida. NO para: preguntas factuales sueltas, leer una URL, reportes recurrentes con formato fijo. Si existe `~/thw/learnings/flow-research.md`, léelo antes de empezar.
+Úsalo cuando la investigación alimenta una decisión concreta y amerita más de una búsqueda rápida. NO para: preguntas factuales sueltas, leer una URL, reportes recurrentes con formato fijo. Si existe `~/thw/aprendizajes/flow-research.md`, léelo antes de empezar.
 
 ## Cuándo aplica
 - Pides «investiga a fondo», «necesito saber X antes de decidir Y», «compárame opciones de Z».
@@ -85,4 +85,4 @@ Plantillas: `templates/intake-decision.md` · `templates/matriz-alcance.md` · `
 ## Cierre companion
 - **Revisor:** el paso 4 ya es un revisor independiente. Además, un subagente nuevo (no quien hizo la investigación) revisa el reporte; recibe solo lo que recibirías tú más la lista de decisiones tuyas que no puede revertir. Antes de aplicar, verifica la evidencia de sus 3 hallazgos principales. Cada hallazgo queda HECHO / NO APLICADO con motivo / DECISIÓN TOMADA. No engordes el reporte para subir la nota.
 - **Seguimiento:** con tu «sí», añade un renglón a `~/thw/SEGUIMIENTO.md`: `- [ ] AAAA-MM-DD (revisar) · qué · predicción observable` (entrega +7 días; decisión +30). Ejemplo: «la decisión X se tomó usando este reporte». `thw:buenos-dias` lo pregunta cuando vence.
-- **Learnings:** si hubo corrección, con tu «sí» añade una entrada a `~/thw/learnings/flow-research.md` (`## AAAA-MM-DD · título` + Qué pasó / Qué aprendimos / Qué cambia). Léelo al arrancar si existe. Nunca anotes datos de clientes, nombres, montos, contraseñas ni código.
+- **Aprendizajes:** si hubo corrección, con tu «sí» añade una entrada a `~/thw/aprendizajes/flow-research.md` (`## AAAA-MM-DD · título` + Qué pasó / Qué aprendimos / Qué cambia). Léelo al arrancar si existe. Nunca anotes datos de clientes, nombres, montos, contraseñas ni código.

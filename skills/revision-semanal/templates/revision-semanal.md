@@ -14,7 +14,7 @@ estado: vigente
 | <regla> | <caso> | <hecho | pendiente | cambié la regla> |
 
 ## Qué aprendió Claude de mí
-- <lo que se repitió en los learnings y a dónde subió: perfil o reglas>
+- <lo que se repitió en los aprendizajes y a dónde subió: memoria o reglas>
 
 ## Las 3 de la semana que viene
 1. <tarea>

@@ -7,7 +7,7 @@ description: Úsalo cuando la persona pregunta qué es The Helix Way, o cómo se
 
 ## Reglas
 
-1. **Corto y a su nivel.** Máximo 5 líneas por mensaje. Usa su perfil (`~/thw/perfil.md`) para los ejemplos.
+1. **Corto y a su nivel.** Máximo 5 líneas por mensaje. Usa su perfil (`~/thw/memoria.md`) para los ejemplos.
 2. **Sin pompa ni venta.** Nada de «revolucionario», «transforma tu vida» ni urgencia. Datos y ejemplos.
 3. **Una pieza por mensaje** y pregunta si quiere la siguiente: sigue / ya.
 4. **Máximo un comando nuevo por mensaje.** Rutas completas (`/Users/nombre/thw`), nunca con `~`.

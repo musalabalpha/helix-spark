@@ -16,7 +16,7 @@ Son dos cosas distintas:
 2. **Nunca pidas ni recibas contraseñas ni códigos de acceso.** La persona entra en el navegador.
 3. **Rutas completas** (`/Users/nombre/...`), nunca con `~`.
 4. **Nunca uses `--force`** ni borres nada en GitHub o Vercel.
-5. Al arrancar, lee `~/thw/learnings/github.md` si existe.
+5. Al arrancar, lee `~/thw/aprendizajes/github.md` si existe.
 6. **Enseña mientras tanto.** Sigue `ensenanza.md` (carpeta `skills/setup` del plugin thw). Antes, lee `## Aprendido` y `## Ajustes` de `~/thw/progreso.md`. La primera vez que respalde o publique, da la mini-lección «Publicar» y anota su logro. La puerta a ayuda es la del tema «Conectar GitHub», con las reglas de `ensenanza.md`.
 
 ## Paso 0 · Qué carpeta
@@ -69,9 +69,9 @@ Si `## Ajustes` de `~/thw/progreso.md` no tiene la línea `Nivel 2:`, al termina
 
 Di qué pasó, por qué y un solo arreglo. Tras 3 intentos, para y di qué supuesto dudas. Con el paso detenido (no en medio de un arreglo), puedes ofrecer la puerta a ayuda según `ensenanza.md`; si dice que no, anótalo en `## Ajustes`.
 
-## Learnings
+## Aprendizajes
 
-Si la persona corrigió un paso o algo falló, con su «sí» añade a `~/thw/learnings/github.md`:
+Si la persona corrigió un paso o algo falló, con su «sí» añade a `~/thw/aprendizajes/github.md`:
 
 ```
 ## AAAA-MM-DD · título corto

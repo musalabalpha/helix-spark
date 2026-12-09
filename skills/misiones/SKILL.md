@@ -42,7 +42,7 @@ El método se aprende haciéndolo. Cada misión practica una pieza de The Helix 
 |---|---|---|---|---|---|
 | 1 | Preflight | Pedir | Pensar 30 segundos antes de pedir ahorra 3 vueltas después | Antes de un pedido real, una línea `PF:` con tres respuestas: quién lo usa y qué decide con eso · cómo sabrás que quedó bien · qué datos toca y de quién son | El pedido con su línea `PF:` está en la bitácora de hoy |
 | 2 | R-CORE | Pedir | Un pedido completo trae las 5 partes y sale bien a la primera | El mismo pedido (u otro) con **R**ol, **C**ontexto, **O**bjetivo, **R**esultado y **E**jemplo («sin ejemplo todavía» si no hay). Compáralo con lo que arma «hazme el prompt» | El pedido con sus 5 partes está en la bitácora |
-| 3 | Semáforo | Pedir | Saber qué puedes pegar en la IA y qué no | En `~/thw/semaforo.md`: 3 **tipos** de dato de tu trabajo por color (verde: público o de nadie · amarillo: tuyo o de tu equipo, solo en versión limpia · rojo: de clientes o familia, claves y cuentas, nunca sale de tu equipo) y la regla de cada color: sola · con permiso · nunca. Tipos, no datos reales | Existe `~/thw/semaforo.md` con 9 ejemplos y las 3 reglas |
+| 3 | Semáforo | Pedir | Saber qué puedes pegar en la IA y qué no | En la sección 2 de `~/thw/registro.md`: 3 **tipos** de dato de tu trabajo por color (verde: público o de nadie · amarillo: tuyo o de tu equipo, solo en versión limpia · rojo: de clientes o familia, claves y cuentas, nunca sale de tu equipo) y la regla de cada color: sola · con permiso · nunca. Tipos, no datos reales | La sección 2 de `registro.md` tiene 9 ejemplos y las 3 reglas |
 | 4 | Comprueba antes de usar | Visualizar | La IA se equivoca con seguridad; tú cazas el error | Toma una respuesta que vas a usar hoy, revisa un dato contra su fuente (documento, página, tu registro) y anota qué revisaste y contra qué | Una línea «Comprobé <dato> contra <fuente>: <bien o error>» en la bitácora |
 
 **Para el nivel Responde:** 5 pedidos distintos en una semana con Preflight y R-CORE, tu semáforo escrito y 3 respuestas comprobadas.
@@ -52,8 +52,8 @@ El método se aprende haciéndolo. Cada misión practica una pieza de The Helix 
 | # | Misión | Etapa | Para qué | Hoy haces | Listo cuando |
 |---|---|---|---|---|---|
 | 5 | Memoria | Automatizar | Que cada conversación empiece sabiendo quién eres | «arma mi contexto»: máximo 30 líneas en 4 partes (quién eres · reglas · decisiones vigentes · pendientes), con fecha. Luego abre una conversación nueva y pregunta «¿qué sabes de mí?» | La conversación nueva contesta con 3 líneas correctas |
-| 6 | Carpeta y tarjeta | Visualizar | Cada proyecto tiene un lugar y se ve en qué va | «nuevo proyecto» con un proyecto real tuyo: carpeta con bitácora y una tarjeta en tu tablero (Linear si lo tienes) con dueño y en qué va | Existen la carpeta y la tarjeta |
-| 7 | Ordenar lo que ya tienes | Visualizar | Lo que ya tienes regado queda en 4 cajones y lo encuentras | «ordena mis archivos» con la carpeta más revuelta (Descargas o Escritorio): proyectos, áreas, recursos y archivo. Solo se mueve con tu «sí» y nada se borra | La carpeta quedó vacía o casi, y existe la lista de movimientos en `~/thw/archivo/` |
+| 6 | Carpeta y tarjeta | Visualizar | Cada proyecto tiene un lugar y se ve en qué va | «nuevo proyecto» con un proyecto real tuyo: su carpeta en `proyectos/` con bitácora, colgado de un área y una iniciativa con número en `ontologia.md`, y una tarjeta en tu tablero (Linear o `tablero.md`) con dueño y madurez | Existen la carpeta, su línea en la ontología y la tarjeta |
+| 7 | Ordenar lo que ya tienes | Visualizar | Lo que ya tienes regado queda en su lugar: proyectos, áreas, biblioteca y archivo y lo encuentras | «ordena mis archivos» con la carpeta más revuelta (Descargas o Escritorio): proyectos, áreas, biblioteca y archivo. Solo se mueve con tu «sí» y nada se borra | La carpeta quedó vacía o casi, y existe la lista de movimientos en `~/thw/archivo/` |
 | 8 | Bitácora | Automatizar | Lo que decidiste hoy sigue ahí en un mes | Al terminar, «cierra el día»: 3 líneas con qué se decidió y por qué | La entrada de hoy en `~/thw/bitacora/` |
 | 9 | Ciclo semanal | Decidir | 5 minutos a la semana para soltar lo que no sirve | «revisión semanal» en versión de 5 minutos: ¿qué salió? (con un dato de la semana) · ¿qué apago? · ¿qué automatizo? · ¿algo dejó de funcionar? Una línea cada una | La entrada del ciclo en la bitácora |
 
@@ -90,7 +90,7 @@ Dilo en una línea: «✓ Terminaste las 16 misiones». Lo que sigue en el méto
 
 ## Cómo aprende este skill
 
-- **Antes de empezar**, lee `~/thw/learnings/misiones.md` si existe y aplica lo que diga.
+- **Antes de empezar**, lee `~/thw/aprendizajes/misiones.md` si existe y aplica lo que diga.
 - **Al terminar**, si una misión no se entendió o tardó mucho más de 10 minutos, propón una entrada. Enséñala y añádela solo con su «sí»:
   ```
   ## AAAA-MM-DD · título corto

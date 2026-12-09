@@ -9,7 +9,7 @@ description: Úsalo cuando la persona quiere saber qué puede hacer con thw — 
 
 1. **Un grupo por mensaje.** Máximo 5 líneas: para qué sirve el grupo y la frase de cada receta. Al final, en opciones numeradas: 1. Sigue · 2. Probar una ahora · 3. Ya.
 2. **Frases, no comandos.** Cada receta se nombra con su frase entre comillas. Igual en Claude Code y en Codex.
-3. **A su medida.** Si existe `~/thw/perfil.md`, empieza por el grupo que más le sirva y usa ejemplos de su perfil. Marca con ✓ las recetas que ya usó (`## Aprendido` de `~/thw/progreso.md`).
+3. **A su medida.** Si existe `~/thw/memoria.md`, empieza por el grupo que más le sirva y usa ejemplos de su perfil. Marca con ✓ las recetas que ya usó (`## Aprendido` de `~/thw/progreso.md`).
 4. **Probar ahora** = la persona elige una receta y la hacen con una tarea suya real, en esta conversación.
 
 ## Los grupos

@@ -58,9 +58,9 @@ Prerrequisito: outline y narrativa definidos con `thw:creating-presentations`.
 4. **Verifica visualmente:** recorre todos los slides en el navegador y toma screenshots (1280×720) si tienes una herramienta de navegador (por ejemplo playwright); si no, pide a la persona que la abra y revise cada slide. Un check de `scrollHeight` no detecta paneles encimados. Repite tras CADA cambio. Si un slide desborda, divídelo.
 5. **Entrega:** abre en el navegador, explica la navegación (flechas, espacio) y ofrece PDF vía print.
 
-## Learnings
+## Aprendizajes
 
-- **Al arrancar:** si existe `~/thw/learnings/html-presentations.md`, léelo y aplícalo.
+- **Al arrancar:** si existe `~/thw/aprendizajes/html-presentations.md`, léelo y aplícalo.
 - **Si hubo una corrección tuya** (preferencia, regla que falló, patrón que funcionó): propón la entrada y, con tu «sí», añádela al mismo archivo:
 
 ```

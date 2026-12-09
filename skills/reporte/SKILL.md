@@ -1,6 +1,6 @@
 ---
 name: reporte
-description: Úsalo cuando la persona quiere mandar lo que aprendió usando thw, sin datos privados — «manda mi reporte», «quiero mandar mis comentarios», «cómo le aviso qué falló». Arma un reporte con campos fijos a partir de ~/thw/learnings y ~/thw/progreso.md, se lo enseña completo y, con su «sí», le deja el texto listo para copiar. No manda nada por su cuenta. Frase para llamarlo: «manda mi reporte».
+description: Úsalo cuando la persona quiere mandar lo que aprendió usando thw, sin datos privados — «manda mi reporte», «quiero mandar mis comentarios», «cómo le aviso qué falló». Arma un reporte con campos fijos a partir de ~/thw/aprendizajes y ~/thw/progreso.md, se lo enseña completo y, con su «sí», le deja el texto listo para copiar. No manda nada por su cuenta. Frase para llamarlo: «manda mi reporte».
 ---
 
 # reporte
@@ -11,7 +11,7 @@ Un reporte corto para mejorar thw. Sale solo lo que dice **cómo funcionó thw**
 
 ## Pasos
 
-1. **Lee** solo esto, si existe: los archivos de `~/thw/learnings/` y las casillas de `~/thw/progreso.md`. No leas el perfil, las notas, los planes ni las conversaciones.
+1. **Lee** solo esto, si existe: los archivos de `~/thw/aprendizajes/` y las casillas de `~/thw/progreso.md`. No leas el perfil, las notas, los planes ni las conversaciones.
 2. **Convierte** cada nota en una fila con estos campos y nada más:
 
    | Campo | Qué va | Ejemplo |

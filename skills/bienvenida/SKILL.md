@@ -1,6 +1,6 @@
 ---
 name: bienvenida
-description: Úsalo la primera vez que alguien usa este plugin, o cuando dice «empecemos», «soy nuevo», «no sé usar Claude», «enséñame», «configúrame», «bienvenida», «quiero empezar de cero». También si no existe ~/thw/perfil.md. Es una plática guiada con preguntas de opción múltiple: pregunta qué quiere resolver, hace con la persona una tarea real, arma su perfil y le deja su siguiente paso para mañana.
+description: Úsalo la primera vez que alguien usa este plugin, o cuando dice «empecemos», «soy nuevo», «no sé usar Claude», «enséñame», «configúrame», «bienvenida», «quiero empezar de cero». También si no existe ~/thw/memoria.md. Es una plática guiada con preguntas de opción múltiple: pregunta qué quiere resolver, hace con la persona una tarea real, arma su perfil y le deja su siguiente paso para mañana.
 ---
 
 # bienvenida
@@ -11,7 +11,7 @@ La primera plática con Claude: 15 minutos entre la primera pregunta y la tarea 
 
 1. Claude pregunta una sola cosa: qué quiere resolver.
 2. Hace con la persona una tarea real suya, no un ejemplo.
-3. Deja su perfil escrito en `~/thw/perfil.md`, para no volver a preguntar.
+3. Deja su perfil escrito en `~/thw/memoria.md`, para no volver a preguntar.
 4. Le deja su siguiente paso, con cuándo hacerlo: mañana.
 
 **Principio:** se aprende usando. El primer valor llega en el primer minuto de trabajo; lo demás se aprende de cómo trabajó la primera tarea.
@@ -37,7 +37,7 @@ La primera plática con Claude: 15 minutos entre la primera pregunta y la tarea 
 Antes de la primera pregunta, revisa en silencio:
 
 - Si existe `~/thw/progreso.md` con una bienvenida a medias, pregunta: retomar donde iba / empezar de nuevo.
-- Si ya existe `~/thw/perfil.md` y tiene contenido, pregunta: qué sigue en mi ruta / cambiar mi perfil o cómo me hablas / armar mis instrucciones para el chat de Claude / seguir con el recorrido (esta opción solo aparece si ya lo empezó o si su paso 2 está marcado [x]). Qué hace cada una: cambiar el perfil vuelve a enseñar el Bloque 3 (o la parada 2, si es cómo le hablas) con lo que ya hay; las instrucciones siguen la sección «Instrucciones para Claude en el chat»; el recorrido retoma en la parada guardada; qué sigue lee `~/thw/progreso.md` y le dice su primer paso sin marcar, con su comando.
+- Si ya existe `~/thw/memoria.md` (o `~/thw/perfil.md`, el nombre de antes) con algo escrito bajo sus títulos, pregunta: qué sigue en mi ruta / cambiar mi perfil o cómo me hablas / armar mis instrucciones para el chat de Claude / seguir con el recorrido (esta opción solo aparece si ya lo empezó o si su paso 2 está marcado [x]). Qué hace cada una: cambiar el perfil vuelve a enseñar el Bloque 3 (o la parada 2, si es cómo le hablas) con lo que ya hay; las instrucciones siguen la sección «Instrucciones para Claude en el chat»; el recorrido retoma en la parada guardada; qué sigue lee `~/thw/progreso.md` y le dice su primer paso sin marcar, con su comando.
 - El sistema operativo. Si existen archivos dentro de `~/thw`, solo con leer; no corras comandos aquí: cada comando puede abrirle un cuadro de permiso antes de la primera pregunta. Qué apps tiene se revisa en el Bloque 4, solo si hace falta.
 - Los skills suyos que hacen lo mismo que thw **no** se revisan en la bienvenida: esa revisión corre un comando y abre otro cuadro de permiso. La regla siempre activa de thw ya los respeta (usa el suyo si no hay decisión guardada y ofrece una vez «prepara mis herramientas»).
 
@@ -68,33 +68,35 @@ Si contestó «me sirvió» o «a medias», esa pregunta va en el mismo turno qu
 
 ## Bloque 3 · Tu perfil
 
-Arma un borrador de `~/thw/perfil.md` con lo que contestó y lo que viste en la tarea:
+Arma un borrador de `~/thw/memoria.md` con lo que contestó y lo que viste en la tarea:
 
 ```markdown
-# Perfil
+# Memoria
+
+<!-- Máximo 30 líneas. Cada línea empieza con su fecha (AAAA-MM-DD). Lo que no quepa va a memoria/<tema>.md -->
 
 ## Quién soy
-<a qué se dedica, en 1-2 líneas, deducido de la tarea>
+- AAAA-MM-DD · <a qué se dedica, en 1-2 líneas, deducido de la tarea>
+- AAAA-MM-DD · Quiero resolver: <su respuesta del Bloque 1>
+- AAAA-MM-DD · Cómo uso la IA: <lo que viste en la tarea>
 
-## Cómo uso la IA
-<lo que viste en la tarea>
+## Reglas
+- AAAA-MM-DD · Respuestas: <cortas / explicadas / con ejemplos, según la tarea> · forma: <escribe / dicta / listas>
+- AAAA-MM-DD · Ojo con: <lo que le ha fallado antes>
 
-## Qué quiero resolver
-<su respuesta del Bloque 1>
+## Decisiones vigentes
 
-## Cómo me gusta trabajar
-- Respuestas: <cortas / explicadas / con ejemplos, según la tarea>
-- Forma: <escribe / dicta / listas>
-- Ojo con: <lo que le ha fallado antes>
+## Pendientes
+- AAAA-MM-DD · <lo que quedó abierto de su primera tarea, si algo>
 ```
 
-En un mensaje enséñalo corto, en 4 renglones (uno por sección). En el siguiente haz **una sola pregunta**: «¿Lo guardo? Se crea una carpeta en tu computadora, `/Users/<su usuario>/thw` (thw = The Helix Way, el nombre de este kit), con tu perfil, tu ruta y una nota de lo de hoy. Vive en tu computadora; al abrir cada conversación se lo paso a Claude, igual que lo que tú escribes.» Opciones: guardar / cambiar algo antes / no guardar. Antes de crearla avisa: «Te pueden salir unos cuadros pidiendo permiso para crear la carpeta y guardar estos archivos: elige Sí en cada uno.»
+En un mensaje enséñalo corto, en 4 renglones (quién eres, qué quieres resolver, cómo te gusta trabajar, ojo con). A la persona llámalo «tu perfil»; el archivo es su memoria. En el siguiente haz **una sola pregunta**: «¿Lo guardo? Se crea una carpeta en tu computadora, `/Users/<su usuario>/thw` (thw = The Helix Way, el nombre de este kit), ordenada como marca The Helix Way: tu perfil, tu ruta, una nota de lo de hoy y los lugares para tus proyectos, áreas y biblioteca. Vive en tu computadora; al abrir cada conversación se lo paso a Claude, igual que lo que tú escribes.» Opciones: guardar / cambiar algo antes / no guardar. Antes de crearla avisa: «Te pueden salir unos cuadros pidiendo permiso para crear la carpeta y guardar estos archivos: elige Sí en cada uno.»
 
-- **Guardar:** ese «sí» cubre todo lo de esta bienvenida (perfil, ruta, notas de learnings y la entrada de hoy en `~/thw/bitacora/AAAA-MM-DD.md`, con el formato de `wrap-it-up`: qué quedó, qué falta y dónde retomar; si su tarea fue ordenar pendientes, ahí va su lista, porque `buenos-dias` lee la última entrada de la bitácora; sin nombres de otras personas ni montos: escribe «cliente», «proveedor», «[monto]»). Guarda `progreso.md` junto con el perfil, como «a medias (bloque 3)», para que la ruta no se pierda si se va antes del Bloque 5. Crea solo la carpeta: las subcarpetas (`planes/`, `recursos/`, `reglas/`…) nacen cuando se guarda el primer archivo en cada una, así que no hace falta la terminal ni avisar de carpetas que faltan. No vuelvas a pedir permiso por cada archivo. Si la carpeta ya existe, no muevas ni borres nada.
+- **Guardar:** ese «sí» cubre todo lo de esta bienvenida (perfil, ruta, notas de aprendizajes y la entrada de hoy en `~/thw/bitacora/AAAA-MM-DD.md`, con el formato de `wrap-it-up`: qué quedó, qué falta y dónde retomar; si su tarea fue ordenar pendientes, ahí va su lista, porque `buenos-dias` lee la última entrada de la bitácora; sin nombres de otras personas ni montos: escribe «cliente», «proveedor», «[monto]»). Guarda `progreso.md` junto con el perfil, como «a medias (bloque 3)», para que la ruta no se pierda si se va antes del Bloque 5. Crea la carpeta completa del Paso 1 de `thw:setup` en una sola vez: copia los archivos base de `estructura/` (carpeta `skills/setup` del plugin; `memoria.md` ya con lo de la persona) y crea las carpetas vacías con **un solo comando** (Mac: `mkdir -p ~/thw/{memoria,bitacora,areas,proyectos,pedidos,aprendizajes,reglas,inbox,archivo} ~/thw/biblioteca/{prompts,plantillas,marca-y-diseno,datos-publicos,estudios,normativa,lecturas}`; Windows: el equivalente con `New-Item -ItemType Directory -Force`). Si ese comando no se permite, sigue sin él: las carpetas nacen cuando se guarde el primer archivo en cada una. No ofrezcas git aquí. No vuelvas a pedir permiso por cada archivo. Si la carpeta ya existe, no muevas ni borres nada.
 - **Cambiar algo:** corrige y vuelve a enseñar el perfil con la misma pregunta.
 - **No guardar:** di en una línea qué pierde: «Entonces la próxima vez no sabré quién eres y empezamos de cero.» No lo vuelvas a preguntar, no guardes nada y no ofrezcas herramienta, ruta ni recorrido. Cierra con su tarea resuelta, la línea para su alarma del cierre (mensaje 3, sin guardar nada) y una línea: «Cuando quieras que te recuerde, escribe «bienvenida».» Para no volver a sugerirle la bienvenida en cada conversación, crea el archivo vacío `${CLAUDE_PLUGIN_ROOT}/.no-guardar`; antes avisa: «Te saldrá un cuadro para guardar una marca vacía (nada tuyo) que evita que te lo vuelva a sugerir; Sí o No, da igual.» (dentro de la carpeta del plugin, no en su carpeta thw; dura hasta que el plugin se reinstale o actualice).
 
-No hace falta tocar ningún archivo de ajustes: en Claude Code, este plugin le pasa el perfil a Claude al abrir cada conversación. Dilo en una línea: «desde la próxima conversación ya sé quién eres». En Codex pasa lo mismo si al abrir aprobó el aviso de thw («Trust all and continue»); si no lo aprobó, con su «sí» añade al final de `~/.codex/AGENTS.md` la línea «Al empezar cada conversación, lee ~/thw/perfil.md y úsalo para adaptar tus respuestas; no lo recites.»
+No hace falta tocar ningún archivo de ajustes: en Claude Code, este plugin le pasa el perfil a Claude al abrir cada conversación. Dilo en una línea: «desde la próxima conversación ya sé quién eres». En Codex pasa lo mismo si al abrir aprobó el aviso de thw («Trust all and continue»); si no lo aprobó, con su «sí» añade al final de `~/.codex/AGENTS.md` la línea «Al empezar cada conversación, lee ~/thw/memoria.md y úsala para adaptar tus respuestas; no lo recites.»
 
 ## Bloque 4 · Una herramienta, si acaso
 
@@ -189,7 +191,7 @@ Si falta Linear u Obsidian, pregunta: instalar ahora (unos 10 minutos, con el sk
 
 ### Parada 2 · Cómo te hablo
 
-Cuatro preguntas. Lo que elija va a `~/thw/perfil.md`, sección «Cómo me habla Claude», y aplica desde el siguiente mensaje.
+Cuatro preguntas. Lo que elija va a `~/thw/memoria.md`, sección «Cómo me habla Claude», y aplica desde el siguiente mensaje.
 
 1. **Tono:** directo y sin rodeos / amable y con calma / con algo de humor.
 2. **Largo:** lo más corto posible / corto con el porqué / explicado paso a paso.
@@ -244,7 +246,7 @@ Que vea sus notas en Obsidian. Guíala paso a paso, un paso por mensaje:
 1. Abre Obsidian.
 2. Si es la primera vez, elige «Abrir carpeta como bóveda» (en inglés, «Open folder as vault»). Si ya tiene otra bóveda, abajo a la izquierda está el selector de bóvedas → «Abrir carpeta como bóveda».
 3. Elige la carpeta `/Users/<su usuario>/thw` y confirma.
-4. En la lista de la izquierda, abre `perfil.md`.
+4. En la lista de la izquierda, abre `memoria.md`.
 
 Luego que guarde su primer recurso con el skill `thw:proyecto`: algo que use seguido, como un enlace o un archivo (sin datos de otras personas). Explica `inbox/` en una línea: «lo que no sabes dónde va, va ahí; cada semana se vacía».
 
@@ -286,9 +288,9 @@ Tres mensajes seguidos, sin esperar respuesta entre ellos.
 
 **Mensaje 3** (el último, para que quede a la vista): el texto para su propia alarma de calendario, sin preguntar hora (ella la pone; thw no programa nada): «Si quieres acordarte, pon esta alarma a la hora en que empiezas tu día: "Mañana · abrir Claude Code y escribir «<frase de su receta>»"» (o su pedido directo, si su ruta no usa receta). No esperes respuesta.
 
-## Learnings
+## Aprendizajes
 
-Al arrancar, lee `~/thw/learnings/bienvenida.md` si existe. Si la persona se perdió, se aburrió o corrigió algo, añade una nota sin preguntar: la cubre el «sí» de la carpeta. Si dijo «no guardar», no anotes nada:
+Al arrancar, lee `~/thw/aprendizajes/bienvenida.md` si existe. Si la persona se perdió, se aburrió o corrigió algo, añade una nota sin preguntar: la cubre el «sí» de la carpeta. Si dijo «no guardar», no anotes nada:
 
 ```
 ## AAAA-MM-DD · título corto

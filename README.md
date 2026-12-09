@@ -2,7 +2,7 @@
 
 Plugin de Claude Code con **The Helix Way para uso personal**: 27 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
 
-Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`) que al abrir Claude le pasa tu perfil (`~/thw/perfil.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada.
+Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada.
 
 La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Claude te sugiere al final de su respuesta convertirlo en proyecto. Una vez por conversación, y si dices que no, no insiste.
 
@@ -55,7 +55,7 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 | Escribe | Para qué |
 |---|---|
 | «nuevo proyecto» | Crea un área, proyecto, tarea, decisión o recurso con su plantilla, y revisa tus reglas antes. |
-| «ordena mis archivos» | Tus archivos sueltos (Descargas, Escritorio) a 4 cajones: proyectos, áreas, recursos y archivo. Solo mueve con tu «sí», nunca borra y se puede deshacer. |
+| «ordena mis archivos» | Tus archivos sueltos (Descargas, Escritorio) a su lugar: proyectos, áreas, biblioteca y archivo. Solo mueve con tu «sí», nunca borra y se puede deshacer. |
 | «revisión semanal» | 15 minutos a la semana: revisa tus proyectos y notas contra tus reglas y arregla lo roto con tu «sí». |
 | «busca en mis notas» | Encuentra lo que ya hiciste: en tus notas, tus conversaciones pasadas y Linear. |
 | «qué puedo hacer» | Un recorrido por todo lo que hace thw, un grupo a la vez, con la frase de cada receta. |
@@ -96,21 +96,21 @@ Tus proyectos viven en Linear (una app de proyectos y tareas) y tus notas en `~/
 
 Lo tuyo queda en una carpeta de tu computadora, `~/thw/` (las auditorías de `fletcher` van junto al trabajo que revisan). Los archivos no se suben a ningún lado. Lo que sí viaja: lo que le escribes a Claude va a Claude, lo que pones en Linear va a Linear, y si dictas con Wispr Flow tu voz pasa por su servicio (Handy no). Antes de escribir, cada skill te enseña lo que va a guardar y espera tu «sí».
 
-| Archivo | Qué guarda |
+Tu carpeta nace con el orden de The Helix Way (el mapa completo queda en `~/thw/LEEME.md`):
+
+| Lugar | Qué guarda |
 |---|---|
-| `perfil.md` | Quién eres, cómo trabajas y cómo quieres que te hable Claude. Lo lee en cada conversación. |
-| `reglas/` | Tus reglas de Linear y de tus notas, con tus números. |
-| `inbox/` | Ideas y cosas sueltas. Se vacía cada semana. |
-| `recursos/` | Enlaces, archivos y contactos que reutilizas. |
-| `revisiones/` | Una revisión por semana. |
-| `archivo/` | Lo que ya no está vigente. Nada se borra. |
-| `bitacora/` | Un cierre por día. |
-| `prompts/` | Los prompts que repites. |
-| `planes/` | Planes, proyectos y decisiones. |
-| `instrucciones-claude.md` | Tus instrucciones para pegar en la app de chat de Claude. |
-| `progreso.md` | Dónde vas aprendiendo y tus siguientes 3 pasos. |
-| `SEGUIMIENTO.md` | Lo que hay que revisar después para ver si sirvió. `buenos-dias` te lo pregunta cuando vence. |
-| `learnings/` | Lo que cada skill aprende de tus correcciones. |
+| `memoria.md` | Lo que Claude sabe de ti al abrir cada conversación: quién eres, reglas, decisiones y pendientes. Máximo 30 líneas. |
+| `ontologia.md` · `tablero.md` | Tus áreas → iniciativas con número → proyectos, y en qué va cada uno (o en Linear). |
+| `areas/` · `proyectos/` | Una carpeta por área y por proyecto; cada proyecto con su bitácora, entregables, hoja de 30 días y ficha de caso. |
+| `biblioteca/` | Lo que consultas o reusas: prompts, plantillas, marca y diseño, datos públicos, estudios, normativa y lecturas. Con un índice. |
+| `bitacora/` | Lo que pasó y por qué: una entrada por día y una por revisión semanal. Solo crece. |
+| `pedidos/` · `aprendizajes/` | Tus recetas guardadas y lo que cada skill aprende de tus correcciones. |
+| `registro.md` | Tu nivel en el método, tu semáforo de datos y tus permisos. |
+| `inbox/` · `archivo/` | Lo suelto por acomodar, y lo que ya no está vigente. Nada se borra. |
+| `progreso.md` · `SEGUIMIENTO.md` · `reglas/` | Tu ruta en thw, lo que toca revisar si sirvió y tus números. |
+
+¿Ya tenías la carpeta con los nombres de antes (`perfil.md`, `planes/`, `recursos/`, `learnings/`)? Escribe «prepara mis herramientas»: te propone moverla al orden nuevo, sin borrar nada.
 
 ## Extras (opcionales)
 

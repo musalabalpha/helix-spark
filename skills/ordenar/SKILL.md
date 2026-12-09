@@ -1,6 +1,6 @@
 ---
 name: ordenar
-description: Úsalo cuando la persona quiere poner orden en sus archivos sueltos — «ordena mis archivos», «tengo un desmadre en Descargas», «organiza mi escritorio», «acomoda esto en proyectos y recursos», «no encuentro nada». Revisa una carpeta, propone a dónde va cada cosa (proyectos, áreas, recursos o archivo), mueve solo con su «sí», nunca borra y deja cómo deshacerlo. Frase para llamarlo: «ordena mis archivos».
+description: Úsalo cuando la persona quiere poner orden en sus archivos sueltos — «ordena mis archivos», «tengo un desmadre en Descargas», «organiza mi escritorio», «acomoda esto en proyectos y recursos», «arma mi biblioteca», «no encuentro nada». Revisa una carpeta, propone a dónde va cada cosa (proyectos, áreas, biblioteca o archivo), mueve solo con su «sí», nunca borra y deja cómo deshacerlo. Frase para llamarlo: «ordena mis archivos».
 ---
 
 # ordenar
@@ -13,7 +13,7 @@ Pasar de «todo suelto» a cuatro cajones, una carpeta a la vez:
 |---|---|---|
 | **Proyectos** | Lo de algo con meta y fecha de fin (una mudanza, una cotización, un curso que estás dando) | `~/thw/proyectos/<nombre>/` |
 | **Áreas** | Lo de algo que se mantiene y no termina (salud, casa, clientes, impuestos) | `~/thw/areas/<nombre>/` |
-| **Recursos** | Lo que vas a volver a consultar (plantillas, manuales, ideas, referencias) | `~/thw/recursos/<tema>/` |
+| **Biblioteca** | Lo de terceros o lo que sirve en más de un proyecto (plantillas, manuales, estudios, normas, lecturas) | `~/thw/biblioteca/<tipo>/` y una fila en `biblioteca/indice.md` |
 | **Archivo** | Lo que ya terminó o no tocas hace más de un año | `~/thw/archivo/<año>/` |
 
 Lo que no está claro va a `~/thw/inbox/`: mejor preguntar después que adivinar mal. Todo queda dentro de `~/thw`, así Obsidian lo ve.
@@ -31,10 +31,10 @@ Lo que no está claro va a `~/thw/inbox/`: mejor preguntar después que adivinar
 
 ## Pasos
 
-1. **Lee** `~/thw/learnings/ordenar.md` si existe. Lee también los proyectos y áreas que ya hay (`~/thw/proyectos/`, `~/thw/areas/`, `~/thw/planes/` y, si responde, Linear) para usar sus nombres.
+1. **Lee** `~/thw/aprendizajes/ordenar.md` si existe. Lee también los proyectos y áreas que ya hay (`~/thw/proyectos/`, `~/thw/areas/`, `~/thw/ontologia.md` y, si responde, Linear) para usar sus nombres.
 2. **Pregunta qué carpeta**: 1. Descargas · 2. Escritorio · 3. Documentos · 4. Otra (escribe la ruta). Si no existe `~/thw`, pide «sí» para crearla con las carpetas de `thw:setup` (Paso 1).
 3. **Lista** la carpeta (solo el primer nivel): nombre, tipo, tamaño y fecha de cambio.
-4. **Enseña el plan** en una tabla: archivo · cajón · carpeta destino · por qué (5 palabras). Agrupa: primero lo que va a proyectos, luego áreas, recursos, archivo, inbox y al final lo 🔴 y lo grande que se queda. Si propones una carpeta nueva de proyecto o área, dilo arriba de la tabla.
+4. **Enseña el plan** en una tabla: archivo · cajón · carpeta destino · por qué (5 palabras). Agrupa: primero lo que va a proyectos, luego áreas, biblioteca, archivo, inbox y al final lo 🔴 y lo grande que se queda. Si propones una carpeta nueva de proyecto o área, dilo arriba de la tabla.
 5. **Pregunta**: 1. Muévelo así · 2. Cambiar algunas filas (dime cuáles) · 3. No mover nada.
 6. **Mueve** con su «sí». Si ya existe un archivo con ese nombre en el destino, agrega la fecha al nombre; nunca lo reemplaces. Escribe la lista de movimientos (regla 3).
 7. **Comprueba**: cuenta los archivos que llegaron a cada cajón y que la carpeta de origen ya no los tiene. Di el resultado en 3 líneas: cuántos se movieron por cajón, cuántos quedan en inbox y cómo deshacerlo («deshaz el orden»).
@@ -48,7 +48,7 @@ Lo que no está claro va a `~/thw/inbox/`: mejor preguntar después que adivinar
 
 ## Cómo aprende este skill
 
-- **Antes de empezar**, lee `~/thw/learnings/ordenar.md` si existe y aplica lo que diga (por ejemplo, «los PDF de facturas van a áreas/impuestos»).
+- **Antes de empezar**, lee `~/thw/aprendizajes/ordenar.md` si existe y aplica lo que diga (por ejemplo, «los PDF de facturas van a áreas/impuestos»).
 - **Al terminar**, si la persona cambió filas del plan, propón una entrada con la regla que se repite. Enséñala y añádela solo con su «sí»:
   ```
   ## AAAA-MM-DD · título corto

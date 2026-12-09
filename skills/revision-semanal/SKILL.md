@@ -14,8 +14,8 @@ El mantenimiento del sistema: 15 minutos, una vez por semana. Sin esto, los proy
 ## Antes de empezar
 
 1. Lee `~/thw/reglas/linear.md` y `~/thw/reglas/vault.md` (si no existen, cópialas de `../proyecto/reglas/` con «sí»). Los números de «Mis números» mandan sobre los de este skill.
-2. Lee `~/thw/learnings/revision-semanal.md` y la revisión anterior en `~/thw/revisiones/`, si existen.
-3. Revisa si hay Linear. Sin Linear, la parte 1 se hace sobre los archivos de `~/thw/planes/` y `~/thw/SEGUIMIENTO.md`.
+2. Lee `~/thw/aprendizajes/revision-semanal.md` y la revisión anterior (`~/thw/bitacora/*-ciclo.md`), si existen.
+3. Revisa si hay Linear. Sin Linear, la parte 1 se hace sobre `~/thw/proyectos/*/proyecto.md`, `~/thw/tablero.md` y `~/thw/SEGUIMIENTO.md`.
 
 ## Parte 1 · Proyectos y tareas
 
@@ -36,7 +36,7 @@ Solo lectura. Busca estas fallas:
 
 El tiempo de una tarea se mide desde la fecha de creación, no desde el último cambio: editar una tarea no la rejuvenece.
 
-Sin Linear, lo mismo se lee de los archivos de `~/thw/planes/`: `Avance:` del proyecto y los bloques de tarea (fecha de creación, `tiempo:`, `urgente:`, «Hecho cuando» y «Evidencia»).
+Sin Linear, lo mismo se lee de `~/thw/proyectos/*/proyecto.md`: `Madurez:` del proyecto y los bloques de tarea (fecha de creación, `tiempo:`, `urgente:`, «Hecho cuando» y «Evidencia»).
 
 ## Parte 2 · Vault
 
@@ -46,8 +46,8 @@ Revisa `~/thw`:
 |---|---|---|---|
 | 1 | Inbox vencido | Archivos en `inbox/` sin cambios en más días que tu número | Uno por uno: tarea / nota / archivo |
 | 2 | Borrador abandonado | `estado: borrador` sin tocar en más días que tu número | Archivar, o marcar vigente |
-| 3 | Nota sin estado | Sin `estado:` en la primera línea. Solo aplica a `planes/` y `recursos/` | Ponerlo |
-| 4 | Fuera de lugar | Archivos sueltos en la raíz de `~/thw` (fuera de `perfil.md`, `progreso.md`, `SEGUIMIENTO.md` e `instrucciones-claude.md`) o en una carpeta que no toca (las que sí tocan son las de `thw:setup`, Paso 1, con `proyectos/` y `areas/`) | Moverlos; si son muchos, «ordena mis archivos» |
+| 3 | Nota sin estado | Sin `estado:` en la primera línea. Solo aplica a `proyectos/` y `areas/` | Ponerlo |
+| 4 | Fuera de lugar | Archivos sueltos en la raíz de `~/thw` (fuera de `memoria.md`, `progreso.md`, `SEGUIMIENTO.md` e `instrucciones-claude.md`) o en una carpeta que no toca (las que sí tocan son las de `thw:setup`, Paso 1, con `proyectos/` y `areas/`) | Moverlos; si son muchos, «ordena mis archivos» |
 | 5 | Nota zombie | Dice «pendiente» o «en curso» y su tarea o proyecto ya está cerrado | Actualizarla o archivarla |
 | 6 | Dato duplicado | Lo mismo escrito en dos notas | Dejar uno y enlazar |
 | 7 | Recurso vencido | «Vigente hasta» con fecha pasada | Renovar o archivar |
@@ -64,22 +64,22 @@ Una nota vieja no es una falla. Solo cuenta si ya no es cierta o ya no se usa.
 
 ## Parte 4 · Lo que Claude aprendió
 
-1. Lee las entradas de esta semana en `~/thw/learnings/`.
-2. Lo que se repite en dos skills o más, propón subirlo a `~/thw/perfil.md` («Cómo me gusta trabajar»), con «sí».
+1. Lee las entradas de esta semana en `~/thw/aprendizajes/`.
+2. Lo que se repite en dos skills o más, propón subirlo a `~/thw/memoria.md` («Cómo me gusta trabajar»), con «sí».
 3. **Regla rota tres semanas seguidas:** revisa las tres últimas revisiones. Si la misma regla aparece en las tres, no insistas. Pregunta: cambiar el número / quitar la regla / dejarla y probar otra semana. Las reglas que no son de la persona no se cumplen.
 4. Si pide cambiar un número, cámbialo en «Mis números» de `~/thw/reglas/` y anota la fecha junto al número.
 
 ## Parte 5 · La semana que viene
 
-Pregunta las 3 tareas de la semana que viene, sugiriendo de lo que hay en curso. Guarda la revisión en `~/thw/revisiones/AAAA-MM-DD.md` con la plantilla `templates/revision-semanal.md` (con «sí»). Ese archivo es lo que apaga el aviso de «revisión vencida».
+Pregunta las 3 tareas de la semana que viene, sugiriendo de lo que hay en curso. Guarda la revisión como entrada de ciclo en `~/thw/bitacora/AAAA-MM-DD-ciclo.md` con la plantilla `templates/revision-semanal.md` (con «sí»). Ese archivo es lo que apaga el aviso de «revisión vencida».
 
 ## Cierre
 
 Tres líneas: qué se arregló (número), qué quedó para la próxima, y las 3 de la semana.
 
-## Learnings
+## Aprendizajes
 
-Si la persona corrigió una detección («eso no es una falla») o un arreglo, con su «sí» añade a `~/thw/learnings/revision-semanal.md`:
+Si la persona corrigió una detección («eso no es una falla») o un arreglo, con su «sí» añade a `~/thw/aprendizajes/revision-semanal.md`:
 
 ```
 ## AAAA-MM-DD · título corto

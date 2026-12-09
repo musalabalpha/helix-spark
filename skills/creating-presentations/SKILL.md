@@ -62,9 +62,9 @@ Si tienes instalado el skill `pptx` de Anthropic, úsalo como apoyo para el arch
 - [ ] Cierre con conclusiones + siguiente paso
 - [ ] Verificado visualmente (render o screenshot), no solo el código
 
-## Learnings
+## Aprendizajes
 
-- **Al arrancar:** si existe `~/thw/learnings/creating-presentations.md`, léelo y aplícalo.
+- **Al arrancar:** si existe `~/thw/aprendizajes/creating-presentations.md`, léelo y aplícalo.
 - **Si hubo una corrección tuya** (preferencia, regla que falló, patrón que funcionó): propón la entrada y, con tu «sí», añádela al mismo archivo:
 
 ```
