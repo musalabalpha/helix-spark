@@ -18,7 +18,7 @@ description: Úsalo cuando la persona pregunta qué es The Helix Way, o cómo se
 1. **Qué es.** The Helix Way es un método para trabajar con IA. Este plugin es su versión para empezar. Sirve con Claude, ChatGPT, Gemini o un modelo en tu computadora: son hábitos, no una herramienta.
 2. **Las 4 etapas** de cada pedido: **Pedir** (decir bien qué quieres), **Visualizar** (ver el resultado antes de comprometerte), **Decidir** (elegir con lo que cuesta cada camino) y **Automatizar** (dejar corriendo solo lo que ya funciona). Nombra solo un skill, el de la etapa que más le sirva según su perfil: `thw:descargar` (pedir) o `thw:decidir` (decidir).
 3. **Los niveles** de lo que Claude puede hacer contigo: Responde → Recuerda → Actúa, y después más. Dile en cuál va según `## Aprendido` de `~/thw/progreso.md`, si existe. No anuncies Opera ni Evoluciona.
-4. **Cómo seguir:** thw es gratis y sirve solo; el siguiente paso es el primero sin hacer en `## Siguientes pasos` de `progreso.md`.
+4. **Cómo seguir:** thw es gratis y sirve solo; el siguiente paso es el primero sin hacer en `## Siguientes pasos` de `progreso.md`. Para practicar el método con tareas suyas: «siguiente misión» (10 minutos cada una).
 
 ## Si pregunta cómo ir más rápido o con alguien
 

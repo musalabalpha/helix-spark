@@ -1,6 +1,6 @@
 # helix-spark
 
-Plugin de Claude Code con **The Helix Way para uso personal**: 25 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
+Plugin de Claude Code con **The Helix Way para uso personal**: 26 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
 
 Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`) que al abrir Claude le pasa tu perfil (`~/thw/perfil.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada.
 
@@ -33,7 +33,7 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 
 **Actualizar:** `/plugin marketplace update helix-spark`. **Quitar:** `/plugin uninstall thw@helix-spark`.
 
-## Los 25 skills
+## Los 26 skills
 
 **Para el trabajo de todos los días**
 
@@ -48,6 +48,7 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 | «aterriza esto» | Ya dijiste que sí: pasos con fecha y cómo se mide. |
 | «buenos días» | Arrancas el día: tus 3 prioridades y lo que toca revisar. |
 | «cierra el día» | Terminas de trabajar: qué quedó, qué falta y dónde retomar. |
+| «siguiente misión» | Aprendes el método haciéndolo: 15 misiones de 10 minutos con tareas tuyas, de Responde a Actúa. «buenos días» te propone la de hoy. |
 
 **Para tener orden**
 

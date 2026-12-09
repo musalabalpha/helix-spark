@@ -16,7 +16,7 @@ description: Úsalo cuando la persona quiere saber qué puede hacer con thw — 
 
 | Grupo | Para qué | Frases |
 |---|---|---|
-| Tu día | Arrancar, cerrar y ordenar la semana | «buenos días» · «cierra el día» · «revisión semanal» |
+| Tu día | Arrancar, cerrar, ordenar la semana y practicar el método | «buenos días» · «cierra el día» · «revisión semanal» · «siguiente misión» |
 | Pedir y decidir | Convertir una idea en encargo, escoger camino y aterrizarlo | «descarga esta idea» · «hazme el prompt» · «ayúdame a decidir» · «aterriza esto» · «investiga a fondo» |
 | Tu sistema | Guardar proyectos y encontrar lo que ya hiciste | «nuevo proyecto» · «busca en mis notas» · «arma mi contexto» |
 | Crear | Presentaciones, subir el nivel de algo y publicarlo | «hazme una presentación» · «pásale un Fletcher» · «respalda mi proyecto» |
