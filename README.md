@@ -1,6 +1,6 @@
 # helix-spark
 
-Plugin de Claude Code con **The Helix Way para uso personal**: 24 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
+Plugin de Claude Code con **The Helix Way para uso personal**: 25 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
 
 Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`) que al abrir Claude le pasa tu perfil (`~/thw/perfil.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada.
 
@@ -33,7 +33,7 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 
 **Actualizar:** `/plugin marketplace update helix-spark`. **Quitar:** `/plugin uninstall thw@helix-spark`.
 
-## Los 24 skills
+## Los 25 skills
 
 **Para el trabajo de todos los días**
 
@@ -56,6 +56,7 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 | «nuevo proyecto» | Crea un área, proyecto, tarea, decisión o recurso con su plantilla, y revisa tus reglas antes. |
 | «revisión semanal» | 15 minutos a la semana: revisa tus proyectos y notas contra tus reglas y arregla lo roto con tu «sí». |
 | «busca en mis notas» | Encuentra lo que ya hiciste: en tus notas, tus conversaciones pasadas y Linear. |
+| «qué puedo hacer» | Un recorrido por todo lo que hace thw, un grupo a la vez, con la frase de cada receta. |
 | «manda mi reporte» | Le mandas a quien te compartió thw qué funcionó y qué falló, sin datos tuyos. Lo ves completo antes y tú lo envías. |
 | «qué es The Helix Way» | Qué es The Helix Way, las 4 etapas, en qué nivel vas y cómo seguir. 5 minutos. |
 | «respalda mi proyecto» | Respalda un proyecto en GitHub (privado) o publica una página en internet con Vercel, con tu «sí» antes de subir. |
@@ -111,25 +112,19 @@ Lo tuyo queda en una carpeta de tu computadora, `~/thw/` (las auditorías de `fl
 
 ## Extras (opcionales)
 
-No vienen en este plugin: son de otros autores. Instálalos solo si los vas a usar. Cada uno es un comando en Claude Code (o `claude plugin …` en la Terminal).
+No vienen en thw: son de otros autores. Escribe «instala extras» y thw te explica cada uno y lo instala con tu «sí», igual en Claude Code y en Codex.
 
-| Extra | Para qué | Instalar |
-|---|---|---|
-| frontend-design | Páginas y pantallas con mejor diseño | `/plugin install frontend-design@claude-plugins-official` |
-| impeccable | Pulir y revisar diseño | `/plugin marketplace add pbakaus/impeccable` y `/plugin install impeccable@impeccable` |
-| ui-ux-pro-max | Guías de diseño de interfaces | `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` y `/plugin install ui-ux-pro-max@ui-ux-pro-max-skill` |
-| playwright | Que Claude use un navegador (abrir páginas, llenar formularios) | `/plugin install playwright@claude-plugins-official` |
-| skill-creator | Hacer tus propios skills | `/plugin install skill-creator@claude-plugins-official` |
-| Documentos | Leer y crear PDF, Word, Excel y PowerPoint | `/plugin marketplace add anthropics/skills` y `/plugin install document-skills@anthropic-agent-skills` |
-| claude-mem | Que Claude recuerde tus conversaciones pasadas | `/plugin marketplace add thedotmack/claude-mem` y `/plugin install claude-mem@thedotmack` |
-| firecrawl | Leer páginas web difíciles | `/plugin install firecrawl@claude-plugins-official` |
-
-Antes de instalar:
-- **firecrawl** pide una cuenta y una llave de Firecrawl; después del cupo gratis, cobra.
-- **claude-mem** deja un proceso corriendo y guarda tus conversaciones en una base de datos en tu computadora.
-- Si `claude-plugins-official` no aparece, agrégalo una vez: `/plugin marketplace add anthropics/claude-plugins-official`.
-
-**Para después:** `superpowers` (`/plugin install superpowers@claude-plugins-official`). Es para cuando ya programas con Claude: planes, pruebas y revisión de código.
+| Extra | Para qué |
+|---|---|
+| impeccable | Pulir y revisar diseño |
+| frontend-design | Páginas y pantallas con mejor diseño |
+| ui-ux-pro-max | Guías de diseño de interfaces |
+| playwright | Que la IA use un navegador (abrir páginas, llenar formularios) |
+| documentos | Leer y crear PDF, Word, Excel y PowerPoint |
+| skill-creator | Hacer tus propios skills |
+| claude-mem | Que la IA recuerde tus conversaciones pasadas (deja un proceso corriendo y guarda tus conversaciones en tu computadora) |
+| firecrawl | Leer páginas web difíciles (pide cuenta y llave; después del cupo gratis, cobra) |
+| superpowers | Para quien ya programa: planes, pruebas y revisión de código |
 
 Regla de datos: no pegues contraseñas, datos bancarios ni datos de tus clientes. Si la tarea los trae, ponlos entre corchetes: [CLIENTE], [MONTO], [CUENTA].
 

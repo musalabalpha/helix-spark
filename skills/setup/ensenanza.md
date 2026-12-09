@@ -2,7 +2,7 @@
 
 Mientras thw configura, la persona aprende. Tres piezas, en este orden: **mini-lección → logro → puerta a ayuda** (la puerta, solo en lo difícil).
 
-Este archivo y `ayuda.md` viven en la carpeta `skills/setup` del plugin `thw`. Si no los encuentras, búscalos con `ls ~/.claude/plugins/cache/*/thw/*/skills/setup/`. Si aun así no están, sigue con el paso sin lecciones y no lo menciones.
+Este archivo y `ayuda.md` viven en la carpeta `skills/setup` del plugin `thw`. Si no los encuentras, búscalos con `find ~/.claude/plugins "${CODEX_HOME:-$HOME/.codex}/plugins" -path "*thw*/skills/setup" 2>/dev/null`. Si aun así no están, sigue con el paso sin lecciones y no lo menciones.
 
 ## Reglas
 

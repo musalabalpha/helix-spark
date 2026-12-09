@@ -155,7 +155,7 @@ Los pasos salen de lo que quiere resolver. El paso 1 ya lo hizo hoy: va marcado.
 Ajustes según lo que viste y contestó:
 
 - **Le ha fallado «dejo de usar las apps» o nunca ha usado IA (ruta corta):** en `## Siguientes pasos` solo van los pasos 1 y 2; los pasos 3 y 4 y el recorrido se escriben en `## Después` y no se mencionan hoy. Cuando marque el paso 2, el aviso al abrir Claude le ofrece el primero de `## Después`, una vez.
-- **Ya automatiza o programa:** cambia el paso 3 por `flow-entregables` y apunta a `superpowers` en los extras del README.
+- **Ya automatiza o programa:** cambia el paso 3 por `flow-entregables` y menciona que `superpowers` se instala con «instala extras».
 
 ## Recorrido · segunda parte
 
@@ -282,7 +282,7 @@ Tres mensajes seguidos, sin esperar respuesta entre ellos.
 2. Dónde quedó todo (`/Users/<su usuario>/thw`).
 3. Su siguiente paso, con cuándo: el paso 2 de su ruta y su ancla («mañana, al abrir Claude por la mañana, escribe «buenos días»»). Dile que al abrir Claude Code se lo recordaré (en la app de chat no).
 
-**Mensaje 2** (máximo 3 líneas, una sola vez): qué es lo que acaba de usar. «Esto se llama The Helix Way: un método para trabajar con IA en 4 etapas (pedir, visualizar, decidir, automatizar).» Si quiere saber más, puede escribir «qué es The Helix Way» (opcional; su siguiente paso sigue siendo el de su ruta). Sin venta. Si se despide o se va, no insistas.
+**Mensaje 2** (máximo 3 líneas, una sola vez): qué es lo que acaba de usar. «Esto se llama The Helix Way: un método para trabajar con IA en 4 etapas (pedir, visualizar, decidir, automatizar).» Si quiere ver todo lo que puede hacer, que escriba «qué puedo hacer» (opcional; su siguiente paso sigue siendo el de su ruta). Sin venta. Si se despide o se va, no insistas.
 
 **Mensaje 3** (el último, para que quede a la vista): el texto para su propia alarma de calendario, sin preguntar hora (ella la pone; thw no programa nada): «Si quieres acordarte, pon esta alarma a la hora en que empiezas tu día: "Mañana · abrir Claude Code y escribir «<frase de su receta>»"» (o su pedido directo, si su ruta no usa receta). No esperes respuesta.
 

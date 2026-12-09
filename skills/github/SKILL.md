@@ -63,7 +63,7 @@ Para actualizarla, otra vez con su «sí»: guarda, revisa y repite el paso 2.
 
 ## Después del primer proyecto: nivel 2
 
-Si `## Ajustes` de `~/thw/progreso.md` no tiene la línea `Nivel 2:`, al terminar su primer respaldo o publicación ofrece en una pregunta: instalar `superpowers` (un plugin que le enseña a Claude a programar con método: planear, probar y revisar antes de dar algo por hecho) / ahora no. Si acepta, que escriba `/plugin install superpowers@claude-plugins-official` y abra una conversación nueva. Anota la respuesta en `## Ajustes` (`Nivel 2: superpowers sí|no`); con esa línea, no se vuelve a ofrecer.
+Si `## Ajustes` de `~/thw/progreso.md` no tiene la línea `Nivel 2:`, al terminar su primer respaldo o publicación ofrece en una pregunta: instalar `superpowers` (un plugin que le enseña a Claude a programar con método: planear, probar y revisar antes de dar algo por hecho) / ahora no. Si acepta, instálalo con su «sí» siguiendo el Paso 5 de `thw:setup` (extras) y que abra una conversación nueva. Anota la respuesta en `## Ajustes` (`Nivel 2: superpowers sí|no`); con esa línea, no se vuelve a ofrecer.
 
 ## Si falla
 

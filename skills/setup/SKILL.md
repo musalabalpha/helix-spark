@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Úsalo la primera vez que instalas este plugin, o cuando quieras preparar tus herramientas para trabajar con The Helix Way — «prepárame la compu», «instala Obsidian», «quiero dictar en vez de escribir», «conecta Linear», «setup». Crea tu carpeta ~/thw, deja Obsidian abierto en ella, instala una app de dictado y conecta Linear. Paso por paso y con tu «sí» antes de descargar o conectar algo. Frase para llamarlo: «prepara mis herramientas».
+description: Úsalo la primera vez que instalas este plugin, o cuando quieras preparar tus herramientas para trabajar con The Helix Way — «prepárame la compu», «instala Obsidian», «quiero dictar en vez de escribir», «conecta Linear», «instala extras», «setup». Crea tu carpeta ~/thw, deja Obsidian abierto en ella, instala una app de dictado y conecta Linear. Paso por paso y con tu «sí» antes de descargar o conectar algo. Frase para llamarlo: «prepara mis herramientas».
 ---
 
 # setup
@@ -27,9 +27,9 @@ Prepara tu computadora para usar los skills de `thw`. Son cuatro piezas y cada u
 
 ## Paso 0 · Revisar qué hay
 
-Pregunta el sistema (Mac o Windows) o detéctalo. Revisa si ya existen `~/thw`, Obsidian, Wispr Flow, Handy y la conexión a Linear (`claude mcp list`). Enseña una tabla corta: ya está / falta.
+Pregunta el sistema (Mac o Windows) o detéctalo. Revisa si ya existen `~/thw`, Obsidian, Wispr Flow, Handy y la conexión a Linear (`claude mcp list` en Claude Code, `codex mcp list` en Codex). Enseña una tabla corta: ya está / falta.
 
-Si `claude mcp list` ya trae un servidor llamado `linear`, el paso 4 se salta: ya está conectado.
+Si esa lista ya trae un servidor llamado `linear`, el paso 4 se salta: ya está conectado. Si la persona pidió «instala extras», ve directo al Paso 5.
 
 **Skills que ya tiene.** Sigue `convivencia.md` (en esta misma carpeta): detecta los skills que hacen lo mismo que thw, recomienda el de thw y deja que la persona elija en cada uno; si ya decidió algunos (`~/thw/convivencia.md`), solo pregunta por los nuevos. Nunca borres un skill ajeno.
 
@@ -76,15 +76,41 @@ Al terminar, la persona abre la app, da los permisos de micrófono y accesibilid
 ## Paso 4 · Linear
 
 1. La persona crea su cuenta gratis en https://linear.app (en el navegador, no aquí).
-2. Con «sí», conecta Linear a Claude Code:
-   ```
-   claude mcp add --transport http --scope user linear https://mcp.linear.app/mcp
-   ```
-   En la app de Claude también se puede conectar desde la configuración de conectores.
-3. La persona abre una conversación nueva, escribe `/mcp` y autoriza Linear en el navegador.
+2. Con «sí», conecta Linear según la app donde corres:
+   - **Claude Code:** `"${CLAUDE_CODE_EXECPATH:-claude}" mcp add --transport http --scope user linear https://mcp.linear.app/mcp`. Después la persona abre una conversación nueva, escribe `/mcp` y autoriza Linear en el navegador.
+   - **Codex:** `codex mcp add linear --url https://mcp.linear.app/mcp` y luego `codex mcp login linear`, que abre el navegador para autorizar. Después, conversación nueva.
+3. Dile en una línea qué va a ver: «se abre tu navegador; da click en Autorizar».
 4. Prueba: pide «lista mis proyectos de Linear». Si responde, quedó. Si no, intenta un arreglo; si el segundo intento también falla, ofrece la puerta a ayuda de `ensenanza.md`.
 
 Para qué sirve después: `thw:aterrizar` puede crear los pasos del plan como tareas de Linear, siempre con tu «sí».
+
+## Paso 5 · Extras (opcional)
+
+Plugins de otros autores que le suman cosas a thw. Ofrécelos al final, o cuando la persona diga «instala extras». Enseña la lista numerada con una línea de para qué sirve cada uno, recomienda 1 o 2 según su perfil y deja que elija varios o ninguno.
+
+| # | Extra | Para qué | Antes de instalar |
+|---|---|---|---|
+| 1 | impeccable | Pulir y revisar el diseño de páginas y presentaciones | — |
+| 2 | frontend-design | Páginas y pantallas con mejor diseño | — |
+| 3 | ui-ux-pro-max | Guías de diseño de interfaces | — |
+| 4 | playwright | Que la IA use un navegador: abrir páginas, llenar formularios, tomar capturas | — |
+| 5 | documentos | Leer y crear PDF, Word, Excel y PowerPoint | — |
+| 6 | skill-creator | Hacer tus propios skills | — |
+| 7 | claude-mem | Que la IA recuerde tus conversaciones pasadas | Deja un proceso corriendo y guarda tus conversaciones en tu computadora |
+| 8 | firecrawl | Leer páginas web difíciles | Pide cuenta y llave de Firecrawl; después del cupo gratis, cobra |
+| 9 | superpowers | Para quien ya programa: planes, pruebas y revisión de código | — |
+
+Con su «sí», instala cada uno con dos comandos. **Claude Code:** `"${CLAUDE_CODE_EXECPATH:-claude}" plugin marketplace add <repo>` y luego `"${CLAUDE_CODE_EXECPATH:-claude}" plugin install <id>`. **Codex:** `codex plugin marketplace add <repo>` y luego `codex plugin add <id>`. Si el repo ya estaba agregado, salta el primer comando. Usa solo estos comandos: no busques otra vía (npm, npx, copiar archivos a mano). La descarga puede tardar hasta 5 minutos (impeccable es grande): avisa «esto tarda unos minutos» y espera. Si falla, di en una línea qué pasó y detente.
+
+| Extra | repo | id |
+|---|---|---|
+| impeccable | pbakaus/impeccable | impeccable@impeccable |
+| frontend-design, playwright, skill-creator, firecrawl, superpowers | anthropics/claude-plugins-official | <extra>@claude-plugins-official |
+| ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | ui-ux-pro-max@ui-ux-pro-max-skill |
+| documentos | anthropics/skills | document-skills@anthropic-agent-skills |
+| claude-mem | thedotmack/claude-mem | Claude Code: claude-mem@thedotmack · Codex: claude-mem@claude-mem-local |
+
+Al terminar, dile en una línea: se usan desde una conversación nueva y se piden con palabras («revisa el diseño de esta página», «abre esta página y llena el formulario»). En Codex, si instaló impeccable, claude-mem o superpowers, al reabrir verá «Hooks need review»: que elija «Trust all and continue».
 
 ## Cierre
 
