@@ -47,7 +47,7 @@ Revisa `~/thw`:
 | 1 | Inbox vencido | Archivos en `inbox/` sin cambios en más días que tu número | Uno por uno: tarea / nota / archivo |
 | 2 | Borrador abandonado | `estado: borrador` sin tocar en más días que tu número | Archivar, o marcar vigente |
 | 3 | Nota sin estado | Sin `estado:` en la primera línea. Solo aplica a `planes/` y `recursos/` | Ponerlo |
-| 4 | Fuera de lugar | Archivos sueltos en la raíz de `~/thw` (fuera de `perfil.md`, `progreso.md`, `SEGUIMIENTO.md` e `instrucciones-claude.md`) o en una carpeta que no toca | Moverlos |
+| 4 | Fuera de lugar | Archivos sueltos en la raíz de `~/thw` (fuera de `perfil.md`, `progreso.md`, `SEGUIMIENTO.md` e `instrucciones-claude.md`) o en una carpeta que no toca (las que sí tocan son las de `thw:setup`, Paso 1, con `proyectos/` y `areas/`) | Moverlos; si son muchos, «ordena mis archivos» |
 | 5 | Nota zombie | Dice «pendiente» o «en curso» y su tarea o proyecto ya está cerrado | Actualizarla o archivarla |
 | 6 | Dato duplicado | Lo mismo escrito en dos notas | Dejar uno y enlazar |
 | 7 | Recurso vencido | «Vigente hasta» con fecha pasada | Renovar o archivar |

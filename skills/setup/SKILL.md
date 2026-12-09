@@ -40,6 +40,8 @@ Con «sí», crea:
 ```
 ~/thw/
 ├── inbox/             (ideas y cosas sueltas)
+├── proyectos/         (archivos de cada proyecto; los acomoda «ordena mis archivos»)
+├── areas/             (archivos de lo que se mantiene: casa, salud, clientes)
 ├── bitacora/
 ├── planes/
 ├── recursos/

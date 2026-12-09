@@ -18,7 +18,7 @@ description: Úsalo cuando la persona quiere saber qué puede hacer con thw — 
 |---|---|---|
 | Tu día | Arrancar, cerrar, ordenar la semana y practicar el método | «buenos días» · «cierra el día» · «revisión semanal» · «siguiente misión» |
 | Pedir y decidir | Convertir una idea en encargo, escoger camino y aterrizarlo | «descarga esta idea» · «hazme el prompt» · «ayúdame a decidir» · «aterriza esto» · «investiga a fondo» |
-| Tu sistema | Guardar proyectos y encontrar lo que ya hiciste | «nuevo proyecto» · «busca en mis notas» · «arma mi contexto» |
+| Tu sistema | Guardar proyectos y encontrar lo que ya hiciste | «nuevo proyecto» · «ordena mis archivos» · «busca en mis notas» · «arma mi contexto» |
 | Crear | Presentaciones, subir el nivel de algo y publicarlo | «hazme una presentación» · «pásale un Fletcher» · «respalda mi proyecto» |
 | Solos | Se activan sin pedirlos: al armar un entregable, antes de mandar algo a otra persona y cuando una tarea larga se tuerce | (no hace falta frase) |
 | Ajustes | Herramientas, forma de respuesta y comentarios | «prepara mis herramientas» · «modo enfoque» · «manda mi reporte» · «qué es The Helix Way» |
