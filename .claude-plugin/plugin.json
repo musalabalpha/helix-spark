@@ -1,0 +1,8 @@
+{
+  "name": "thw",
+  "version": "1.8.0",
+  "description": "The Helix Way para uso personal: 24 skills para pedir, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.",
+  "author": { "name": "The Helix Way" },
+  "repository": "https://github.com/musalabalpha/helix-spark",
+  "keywords": ["metodologia", "productividad", "espanol", "skills"]
+}

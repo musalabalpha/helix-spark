@@ -1,0 +1,11 @@
+{
+  "name": "helix-spark",
+  "owner": { "name": "The Helix Way" },
+  "plugins": [
+    {
+      "name": "thw",
+      "source": "./",
+      "description": "The Helix Way para uso personal: 24 skills en español."
+    }
+  ]
+}

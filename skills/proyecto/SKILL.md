@@ -1,0 +1,88 @@
+---
+name: proyecto
+description: Úsalo para crear o registrar algo de trabajo con su plantilla — «nuevo proyecto», «crea una tarea», «quiero empezar X», «registra esta decisión», «guarda este recurso», «tengo un área nueva», «pon esto en Linear». Crea áreas, proyectos, tareas, decisiones y recursos completos y revisa tus reglas antes de crear. Con Linear conectado los crea ahí; sin Linear, en ~/thw.
+---
+
+# proyecto
+
+## Qué es
+
+Crea cinco cosas, cada una con su plantilla (carpeta `templates/` de este skill):
+
+| Qué | Cuándo | Dónde queda |
+|---|---|---|
+| **Área** | Una parte de tu vida o trabajo que se mantiene y no termina (salud, clientes, estudios) | Linear: etiqueta `area:nombre` · sin Linear: una sección en `~/thw/planes/areas.md` |
+| **Proyecto** | Algo con meta y fecha de fin | Linear: proyecto · sin Linear: `~/thw/planes/AAAA-MM-DD-nombre.md` |
+| **Tarea** | Un paso con resultado que se puede comprobar | Linear: tarea dentro del proyecto · sin Linear: un bloque en el archivo del proyecto |
+| **Decisión** | Elegiste entre opciones y quieres acordarte por qué | `~/thw/planes/AAAA-MM-DD-decision-tema.md` |
+| **Recurso** | Un enlace, archivo, contacto o plantilla que vas a reutilizar | `~/thw/recursos/nombre.md` |
+
+Nombres de archivo: la fecha es la del día en que se crea; el nombre va en minúsculas, sin acentos y con guiones (`2026-03-01-sitio-nuevo.md`). La línea `estado:` va solo en archivos, no en Linear.
+
+**Principio:** nada nace incompleto. Es más barato contestar una pregunta ahora que encontrar en tres semanas una tarea que nadie sabe qué era.
+
+## Antes de crear
+
+1. Lee `~/thw/reglas/linear.md` y `~/thw/reglas/vault.md`. Si no existen, cópialas de la carpeta `reglas/` de este skill (con «sí») y di que traen los números recomendados y que se pueden cambiar.
+2. Lee `~/thw/learnings/proyecto.md` si existe.
+3. Revisa si hay Linear: si las herramientas de Linear responden, se usa Linear. Si no, todo va a `~/thw` y dilo en una línea. No insistas en instalarlo.
+4. **Busca antes de crear.** Si ya existe un proyecto, tarea o recurso parecido, enséñalo y pregunta: usar ese / crear uno nuevo.
+
+## Cómo llenar la plantilla
+
+- Llena tú todo lo que se pueda deducir de la conversación y del perfil. Pregunta solo lo que falte, una pregunta por turno, de opción múltiple cuando se pueda.
+- Si la persona trae una idea sin forma, primero `thw:descargar`. Si todavía no decide, `thw:decidir`.
+- Enseña la plantilla llena y espera el «sí» antes de crear.
+
+## Guardias
+
+Antes de crear, revisa. Si algo falla, no lo crees: di cuál regla y ofrece el arreglo.
+
+| Al crear… | Debe tener | Si falta |
+|---|---|---|
+| Tarea | Proyecto, «hecho cuando…» con al menos una casilla comprobable, y tiempo que merece | Pregunta lo que falta. Si no hay resultado comprobable, es una idea: ofrece guardarla en `~/thw/inbox/` |
+| Proyecto | Área, meta comprobable, una métrica y fecha | Pregunta lo que falta. «Para qué», riesgo y fuera de alcance los propones tú; no se preguntan |
+| Proyecto nuevo en curso | Lugar bajo tu tope de proyectos en curso | Enseña los que están en curso y pregunta: cerrar uno / pausar uno / dejar el nuevo en espera |
+| Tarea urgente o alta | Lugar bajo tu tope de urgentes | Enseña las urgentes y pregunta cuál baja |
+| Área | Ritmo y una métrica | Propón un ritmo y una métrica, marcados como sugeridos, y pregunta si van |
+| Decisión | Qué se descartó y fecha para revisar si sirvió | Pregunta lo que falta |
+| Cualquier cosa | Sin contraseñas, cuentas ni datos de clientes | Cambia el dato por [CLIENTE], [MONTO] o [CUENTA] |
+
+«Meta comprobable» quiere decir que otra persona podría ver si se cumplió. «Mejorar mis ventas» no; «3 clientes nuevos antes del 30 de marzo» sí.
+
+## Crear en Linear
+
+- Área: crea la etiqueta `area:nombre` si no existe. La tarea que se repite va como tarea recurrente.
+- Proyecto: con la plantilla en la descripción (ahí va la línea «Área»). La meta va como milestone. La etiqueta `area:nombre` va en cada tarea del proyecto.
+- Tarea: dentro del proyecto, con la plantilla en la descripción y la etiqueta `tiempo:noche`, `tiempo:semana` o `tiempo:ciclo` (créalas si no existen). La fecha límite sale del tiempo que merece.
+- Un proyecto o un área nuevos siempre llevan su «sí». Para tareas dentro de un proyecto ya aprobado manda «Mis números» en `reglas/linear.md`: si dice «solo lee y propone», cada tarea lleva su «sí».
+- Al terminar, da el enlace de lo creado.
+
+## Crear sin Linear
+
+- Proyecto: un archivo en `~/thw/planes/` con la plantilla. Sus tareas van dentro, un bloque por tarea.
+- «En curso» es `Avance: en curso`; «urgente» es `urgente: sí` en el bloque de la tarea. Los topes se cuentan así.
+- Al cerrar una tarea: marca la casilla y llena «Evidencia».
+
+## Cerrar una tarea
+
+Una tarea se cierra con evidencia: pide el enlace, archivo o captura, márcalo en «cómo se comprueba» y luego ciérrala. Sin evidencia, pregunta: falta poco (se queda abierta) / ya no se va a hacer (se cancela, con una línea de por qué).
+
+## Cierre
+
+Dos líneas: qué se creó y dónde (enlace o ruta), y la siguiente acción.
+
+Si se creó un proyecto o una decisión, propone con «sí» su revisión: en Linear, una tarea con fecha «Revisar si sirvió: …»; sin Linear, un renglón en `~/thw/SEGUIMIENTO.md` con este formato: `- AAAA-MM-DD · Revisar si sirvió: <qué> · pendiente`.
+
+## Learnings
+
+Si la persona corrigió una plantilla, un campo o una guardia, con su «sí» añade a `~/thw/learnings/proyecto.md`:
+
+```
+## AAAA-MM-DD · título corto
+- Qué pasó: qué se pidió y qué salió
+- Qué aprendimos: qué funcionó o qué falló
+- Qué cambia: qué hacer distinto la próxima vez (una línea)
+```
+
+Nunca anota datos de clientes, nombres, montos, contraseñas ni código.

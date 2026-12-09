@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mapa · /thw:bienvenida</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<style>
+  body{font-family:-apple-system,system-ui,sans-serif;background:#111;color:#eee;margin:0;padding:24px 32px}
+  h1{font-size:28px;margin:0 0 4px} h2{font-size:20px;margin:36px 0 8px;color:#ffb347}
+  p.sub{color:#aaa;margin:0 0 16px}
+  .card{background:#fff;border-radius:10px;padding:16px;overflow-x:auto}
+  .ley{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:#ccc;margin:8px 0 0}
+  .ley span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+</style>
+</head>
+<body>
+<h1>/thw:bienvenida — mapa de decisiones</h1>
+<p class="sub">Fuente: <code>skills/bienvenida/SKILL.md</code> (Fletcher R5). Parte 1 ≈ 15 min · Recorrido opcional ≈ 30 min.</p>
+<div class="ley">
+  <span style="--c:#245d9e">Pregunta a la persona</span>
+  <span style="--c:#f5a623">Claude decide solo</span>
+  <span style="--c:#7ed321">Hace o guarda algo</span>
+  <span style="--c:#a3001a">Termina o pausa</span>
+</div>
+
+<h2>Parte 1 · Una pregunta, primera tarea, perfil y ruta (versión tras Fletcher R1)</h2>
+<div class="card"><pre class="mermaid">
+flowchart TD
+  classDef q fill:#245d9e,color:#fff,stroke:#123
+  classDef d fill:#f5a623,color:#000,stroke:#b37400
+  classDef a fill:#7ed321,color:#000,stroke:#4f8a10
+  classDef x fill:#a3001a,color:#fff,stroke:#600
+
+  S([Escribe /thw:bienvenida]) --> P0{"Paso 0 · revisa en silencio<br/>¿progreso.md a medias? ¿perfil.md?"}:::d
+  P0 -- "a medias" --> R1["¿Retomar o empezar de nuevo?"]:::q
+  P0 -- "ya tiene perfil" --> R2["¿Qué sigue en mi ruta / cambiar perfil /<br/>instrucciones del chat / recorrido?<br/>(recorrido solo si ya lo empezó o paso 2 ✓)"]:::q
+  P0 -- "nada" --> PLAN["Plan en 1 línea:<br/>unas preguntas cortas y resolvemos algo tuyo"]:::a
+  R1 -- "de nuevo" --> PLAN
+
+  PLAN --> Q2["Única pregunta · ¿Qué quieres resolver primero?"]:::q
+  Q2 --> T{"Bloque 2 · tarea real"}:::d
+  T -- "ordenar pendientes" --> T1["Suelta todo → las 3 de hoy<br/>(receta /thw:buenos-dias)"]:::a
+  T -- "escribir mejor" --> T2["Pega un texto → 3 mejoras<br/>(sin texto: lo escriben juntos)<br/>(directo, sin receta)"]:::a
+  T -- "decidir" --> T3["Una decisión que trae<br/>(receta /thw:decidir)"]:::a
+  T -- "aprender" --> T4["Tema a su nivel<br/>(sin tema: 3 opciones)<br/>(directo, sin receta)"]:::a
+  T1 & T2 & T3 & T4 --> OK["¿Te sirvió? · sí · a medias · no"]:::q
+  OK -- "no (máx. 2 intentos)" --> FIX["¿Qué faltó? → lo arregla"]:::a --> OK
+  OK -- "sí / a medias<br/>(si «no»: va con el 2.º intento)" --> Q3["(mismo turno) ¿Qué te ha fallado antes?<br/>dejo las apps · pierdo el hilo · olvido seguimiento · nada"]:::q
+
+  Q3 --> PQ["Bloque 3 · enseña el perfil:<br/>«Así quedaría. ¿Lo guardo?»<br/>guardar · cambiar · no guardar"]:::q
+  PQ -- "cambiar" --> PQ
+  PQ -- "no guardar" --> FIN0([Dice qué pierde, una vez.<br/>Cierra con su tarea resuelta.<br/>No se le vuelve a sugerir]):::x
+  PQ -- "guardar" --> H{"Bloque 4 · ¿1 herramienta?<br/>(lo deduce de la tarea)"}:::d
+  H -- "nunca usó IA / «dejo las apps»" --> H0["Nada"]:::a
+  H -- "dicta o escribe mucho" --> H1["Ofrece dictado"]:::q
+  H -- "pendientes + usa IA diario" --> H2["Ofrece Linear"]:::q
+  H0 & H1 & H2 --> RUTA
+
+  RUTA["Bloque 5 · ruta en progreso.md<br/>✓ paso 1 = lo de hoy<br/>□ paso 2 = lo mismo mañana, versión de 1 minuto, con ancla<br/>(si hoy no sirvió: otra opción)<br/>□ paso 3 y 4 (ruta corta: van a «Después»)<br/>□ extra: instrucciones del chat<br/>(skills que chocan: no se revisan hoy)"]:::a
+  RUTA --> REC{"¿Ofrecer recorrido?"}:::d
+  REC -- "usa IA diario / programa" --> RA["¿Ahora o mañana?"]:::q
+  REC -- "de vez en cuando" --> RB["Hoy no: va a «Después»"]:::a
+  REC -- "nunca usó IA" --> RC["Hoy no: va a «Después»,<br/>aparece tras el paso 2"]:::a
+  RA & RB & RC --> CIE([Cierre en 3 mensajes seguidos:<br/>1 qué funciona · dónde quedó · paso 2 con ancla<br/>2 qué es The Helix Way<br/>3 texto para su alarma, al final]):::x
+  CIE --> AV(["Al abrir Claude Code otro día:<br/>el aviso va al final de la 1.ª respuesta («→ Tu paso de hoy:»);<br/>+3 días sin avanzar: versión de 1 minuto;<br/>al cumplir el paso 2: ✓ logro y ofrece «Después»;<br/>ruta completa: cada 7 días, su receta favorita"]):::d
+
+  STOP(["Solo «para» / «hasta aquí» detienen.<br/>«ya», «ok», «va» = sigue"]):::x
+</pre></div>
+
+<h2>Parte 2 · Recorrido (opcional, 7 paradas, se puede partir en 1–4 y 5–7)</h2>
+<div class="card"><pre class="mermaid">
+flowchart TD
+  classDef q fill:#245d9e,color:#fff,stroke:#2c5f8f
+  classDef d fill:#f5a623,color:#000,stroke:#b37400
+  classDef a fill:#7ed321,color:#000,stroke:#4f8a10
+  classDef x fill:#a3001a,color:#fff,stroke:#800
+
+  P1{"1 · Dónde vive todo<br/>Linear · notas · Claude<br/>¿Falta Linear u Obsidian?"}:::d
+  P1 -- "falta" --> P1q["¿Instalar ahora (10 min)<br/>o dejarlo en la ruta?"]:::q
+  P1 -- "ya están" --> P2
+  P1q --> P2["2 · Cómo te hablo<br/>tono · largo · tú/usted ·<br/>¿modo enfoque?"]:::q
+  P2 --> P3["3 · Tus reglas<br/>tabla con números recomendados<br/>→ un solo «sí» (o cambiar uno)"]:::q
+  P3 --> P4["4 · Tus áreas<br/>sugiere 4–5, elige 2–3"]:::q
+  P4 --> P5["5 · Primer proyecto del mes<br/>meta, métrica, fecha, 3 tareas<br/>(un solo sí)"]:::q
+  P5 --> P6["6 · Tu vault<br/>Obsidian → «Abrir carpeta como bóveda»<br/>→ /Users/…/thw → perfil.md<br/>+ 1.er recurso"]:::a
+  P6 --> P7{"7 · Tu ritmo<br/>buenos-dias · wrap-it-up ·<br/>revisión semanal<br/>¿Tiene Linear?"}:::d
+  P7 -- "sí" --> L1["Tarea que se repite en Linear"]:::a
+  P7 -- "no" --> L2["Le da el texto para su calendario"]:::a
+  L1 & L2 --> F([Recorrido completo en progreso.md]):::x
+</pre></div>
+<script>mermaid.initialize({startOnLoad:true,theme:'default',flowchart:{htmlLabels:true,curve:'basis'}});</script>
+</body>
+</html>

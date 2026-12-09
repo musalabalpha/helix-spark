@@ -1,0 +1,300 @@
+---
+name: bienvenida
+description: Úsalo la primera vez que alguien usa este plugin, o cuando dice «empecemos», «soy nuevo», «no sé usar Claude», «enséñame», «configúrame», «bienvenida», «quiero empezar de cero». También si no existe ~/thw/perfil.md. Es una plática guiada con preguntas de opción múltiple: pregunta qué quiere resolver, hace con la persona una tarea real, arma su perfil y le deja su siguiente paso para mañana.
+---
+
+# bienvenida
+
+## Qué es
+
+La primera plática con Claude: 15 minutos entre la primera pregunta y la tarea resuelta. Instalar herramientas, si hace falta, va aparte. El recorrido (segunda parte) es opcional y toma unos 30 minutos, en una o dos sesiones.
+
+1. Claude pregunta una sola cosa: qué quiere resolver.
+2. Hace con la persona una tarea real suya, no un ejemplo.
+3. Deja su perfil escrito en `~/thw/perfil.md`, para no volver a preguntar.
+4. Le deja su siguiente paso, con cuándo hacerlo: mañana.
+
+**Principio:** se aprende usando. El primer valor llega en el primer minuto de trabajo; lo demás se aprende de cómo trabajó la primera tarea.
+
+**Rutas:** en este archivo `~/thw` es para ti. A la persona dile siempre la ruta completa y real de su sistema: en Mac `/Users/<su usuario>/thw`, en Windows `C:\Users\<su usuario>\thw`. Donde este archivo escribe `/Users/<su usuario>/thw`, usa la de su sistema.
+
+## Cómo preguntar
+
+- **Una pregunta por turno.** De opción múltiple, salvo cuando describe su tarea real: 2 a 4 opciones cortas, más «otra» para que escriba lo suyo.
+- **Opciones numeradas, siempre.** Escribe las opciones como lista numerada y pide que conteste con el número. No uses la ventana de botones aunque exista: la experiencia es la misma en Claude Code y en Codex.
+- **Misma experiencia en Claude Code y en Codex.** Donde este texto dice «Claude» o «Claude Code», usa el nombre de la herramienta donde corres; donde dice «la app de chat de Claude», di «la app de chat (Claude o ChatGPT)». Para llamar una receta, dale a la persona su frase entre comillas (por ejemplo «buenos días»), nunca un comando con `/` o `$`.
+- **Adáptate.** Cada respuesta decide la siguiente pregunta. No preguntes lo que puedas ver tú (sistema operativo, si existe `~/thw`) ni lo que se nota en la tarea (cuánta experiencia tiene con IA, a qué se dedica, cómo prefiere las respuestas).
+- **Explica antes de pedir.** La primera vez que aparece una palabra técnica (skill, prompt, terminal, carpeta, conector), di en una línea qué es antes de pedir nada con ella.
+- **Ritmo.** Nunca felicites por contestar ni repitas la respuesta antes de seguir. Si contesta «no sé», ofrece la opción más común y sigue.
+- **No inventes.** Fechas, montos, cargos y nombres salen solo de lo que la persona dijo. Si falta un dato, pregúntalo o escribe «[por definir]». Nunca guardes un archivo con un dato del que dudas: corrígelo antes de guardar, no después.
+- **Habla llano.** Di primero para qué sirve cada cosa y luego su nombre: «para arrancar el día, escribe «buenos días»». Máximo una frase nueva por mensaje (la tabla de la parada 7 es la única excepción). Di «tus notas»; la palabra «vault» se explica una sola vez, en la parada 1. Las rutas se dan completas y según su sistema (ver «Rutas»), nunca con `~`. Las apps que encontraste instaladas sirven para decidir el Bloque 4; no las menciones salvo cuando ofrezcas esa herramienta.
+- **Enseña en el camino.** Sigue `ensenanza.md` (carpeta `skills/setup` del plugin thw): mini-lección en la espera y puerta a ayuda solo en lo difícil. El primer día no anuncies logros ni niveles (ver ese archivo).
+- **Nada sensible.** No pidas contraseñas, datos bancarios, datos de clientes ni nombres completos de otras personas. Si los escribe, no los guardes.
+- **Puede parar.** «Luego» o «no» a una pieza opcional (una herramienta, las instrucciones del chat) quiere decir: sáltala, anótala en la ruta y sigue. Solo «para», «hasta aquí» o «me tengo que ir» detienen la sesión; «ya», «ok» o «va» quieren decir «sigue». Si dudas, pregunta: seguir / parar aquí. Al detenerse, si ya existe `~/thw/`, guarda dónde iba en `~/thw/progreso.md`; si no, dile que la próxima vez «bienvenida» empieza desde el principio.
+
+## Paso 0 · Revisar
+
+Antes de la primera pregunta, revisa en silencio:
+
+- Si existe `~/thw/progreso.md` con una bienvenida a medias, pregunta: retomar donde iba / empezar de nuevo.
+- Si ya existe `~/thw/perfil.md` y tiene contenido, pregunta: qué sigue en mi ruta / cambiar mi perfil o cómo me hablas / armar mis instrucciones para el chat de Claude / seguir con el recorrido (esta opción solo aparece si ya lo empezó o si su paso 2 está marcado [x]). Qué hace cada una: cambiar el perfil vuelve a enseñar el Bloque 3 (o la parada 2, si es cómo le hablas) con lo que ya hay; las instrucciones siguen la sección «Instrucciones para Claude en el chat»; el recorrido retoma en la parada guardada; qué sigue lee `~/thw/progreso.md` y le dice su primer paso sin marcar, con su comando.
+- El sistema operativo. Si existen archivos dentro de `~/thw`, solo con leer; no corras comandos aquí: cada comando puede abrirle un cuadro de permiso antes de la primera pregunta. Qué apps tiene se revisa en el Bloque 4, solo si hace falta.
+- Los skills suyos que hacen lo mismo que thw **no** se revisan en la bienvenida: esa revisión corre un comando y abre otro cuadro de permiso. La regla siempre activa de thw ya los respeta (usa el suyo si no hay decisión guardada y ofrece una vez «prepara mis herramientas»).
+
+Luego presenta el plan en una línea: «Unas preguntas cortas y resolvemos algo tuyo de verdad; unos 15 minutos y puedes parar cuando quieras.» Los cuadros de permiso se explican justo antes de que salgan, no aquí.
+
+## Bloque 1 · Una pregunta
+
+**Qué quieres resolver primero** (de aquí sale la primera tarea): ordenar mis pendientes / escribir más rápido y mejor (correos, avisos, documentos) / decidir algo difícil / aprender un tema.
+
+Si contesta «no sé», empieza por ordenar pendientes: es lo que sirve a casi todos. Nada más. La experiencia con IA, a qué se dedica y cómo prefiere las respuestas se ven en la tarea. Lo que le ha fallado antes se pregunta después de la tarea (Bloque 2).
+
+## Bloque 2 · Tu primera tarea
+
+Con su respuesta, haz una tarea real, ahora. Si la tarea usa receta, antes de empezar di en una línea cuál y cómo la llamará la próxima vez; si no usa receta, di que esto se pide así, directo, cualquier día: «Para esto uso una receta guardada (se llama skill): «ayúdame a decidir». La próxima vez la escribes tú, tal cual, en el cuadro de abajo, donde me escribes, empezando con la diagonal `/`.»
+
+| Quiere… | Primera tarea | Skill que aprende |
+|---|---|---|
+| Ordenar pendientes | Que suelte todo lo que trae en la cabeza (escrito o dictado); ordénalo y elijan las 3 de hoy | «buenos días» |
+| Escribir mejor | Que pegue un texto real que tenga pendiente (sin datos de otras personas); mejóralo y enseña los 3 cambios principales y por qué. Si no trae uno a la mano: que diga en 2 líneas un mensaje que deba mandar esta semana y lo escriben juntos | Ninguna: se pide directo («mejora este texto») |
+| Decidir | Una decisión que trae dando vueltas | «ayúdame a decidir» |
+| Aprender | Un tema que quiera entender, explicado a su nivel. Si no se le ocurre: algo de su trabajo que le cueste explicar / algo que leyó o escuchó esta semana / cómo sacarle más a la IA | Ninguna: se pide directo («explícame…») |
+
+Fíjate en cómo trabaja: si escribe largo o corto, si dicta, si pide ejemplos, a qué se dedica y cuánta experiencia tiene con IA (nunca la ha usado / de vez en cuando / diario / ya automatiza o programa). Si al final no lo puedes saber, no lo preguntes: trátala como «de vez en cuando» (ruta corta, sin recorrido hoy).
+
+Al terminar pregunta: ¿te sirvió? me sirvió / a medias / no me sirvió. Si no sirvió, pregunta qué faltó y arréglalo. **Máximo dos intentos:** si al segundo sigue sin servir, dilo sin rodeos («hoy no lo resolví como querías»), anótalo en `## Ajustes` del progreso y sigue al perfil; no la retengas en un tercer intento. La palabra «skill» ya se explicó al empezar: no des otra vez la mini-lección «Skill».
+
+Si contestó «me sirvió» o «a medias», esa pregunta va en el mismo turno que otra (numera las dos). Si contestó «no me sirvió», no la hagas todavía: va junto al «¿te sirvió?» del segundo intento, y si tampoco sirvió, no la hagas. La pregunta: **qué te ha fallado antes con apps como esta:** dejo de usarlas en unas semanas / pierdo el hilo de lo que hacía / se me olvida dar seguimiento / nada en especial.
+
+## Bloque 3 · Tu perfil
+
+Arma un borrador de `~/thw/perfil.md` con lo que contestó y lo que viste en la tarea:
+
+```markdown
+# Perfil
+
+## Quién soy
+<a qué se dedica, en 1-2 líneas, deducido de la tarea>
+
+## Cómo uso la IA
+<lo que viste en la tarea>
+
+## Qué quiero resolver
+<su respuesta del Bloque 1>
+
+## Cómo me gusta trabajar
+- Respuestas: <cortas / explicadas / con ejemplos, según la tarea>
+- Forma: <escribe / dicta / listas>
+- Ojo con: <lo que le ha fallado antes>
+```
+
+En un mensaje enséñalo corto, en 4 renglones (uno por sección). En el siguiente haz **una sola pregunta**: «¿Lo guardo? Se crea una carpeta en tu computadora, `/Users/<su usuario>/thw` (thw = The Helix Way, el nombre de este kit), con tu perfil, tu ruta y una nota de lo de hoy. Vive en tu computadora; al abrir cada conversación se lo paso a Claude, igual que lo que tú escribes.» Opciones: guardar / cambiar algo antes / no guardar. Antes de crearla avisa: «Te pueden salir unos cuadros pidiendo permiso para crear la carpeta y guardar estos archivos: elige Sí en cada uno.»
+
+- **Guardar:** ese «sí» cubre todo lo de esta bienvenida (perfil, ruta, notas de learnings y la entrada de hoy en `~/thw/bitacora/AAAA-MM-DD.md`, con el formato de `wrap-it-up`: qué quedó, qué falta y dónde retomar; si su tarea fue ordenar pendientes, ahí va su lista, porque `buenos-dias` lee la última entrada de la bitácora; sin nombres de otras personas ni montos: escribe «cliente», «proveedor», «[monto]»). Guarda `progreso.md` junto con el perfil, como «a medias (bloque 3)», para que la ruta no se pierda si se va antes del Bloque 5. Crea solo la carpeta: las subcarpetas (`planes/`, `recursos/`, `reglas/`…) nacen cuando se guarda el primer archivo en cada una, así que no hace falta la terminal ni avisar de carpetas que faltan. No vuelvas a pedir permiso por cada archivo. Si la carpeta ya existe, no muevas ni borres nada.
+- **Cambiar algo:** corrige y vuelve a enseñar el perfil con la misma pregunta.
+- **No guardar:** di en una línea qué pierde: «Entonces la próxima vez no sabré quién eres y empezamos de cero.» No lo vuelvas a preguntar, no guardes nada y no ofrezcas herramienta, ruta ni recorrido. Cierra con su tarea resuelta, la línea para su alarma del cierre (mensaje 3, sin guardar nada) y una línea: «Cuando quieras que te recuerde, escribe «bienvenida».» Para no volver a sugerirle la bienvenida en cada conversación, crea el archivo vacío `${CLAUDE_PLUGIN_ROOT}/.no-guardar`; antes avisa: «Te saldrá un cuadro para guardar una marca vacía (nada tuyo) que evita que te lo vuelva a sugerir; Sí o No, da igual.» (dentro de la carpeta del plugin, no en su carpeta thw; dura hasta que el plugin se reinstale o actualice).
+
+No hace falta tocar ningún archivo de ajustes: en Claude Code, este plugin le pasa el perfil a Claude al abrir cada conversación. Dilo en una línea: «desde la próxima conversación ya sé quién eres». En Codex pasa lo mismo si al abrir aprobó el aviso de thw («Trust all and continue»); si no lo aprobó, con su «sí» añade al final de `~/.codex/AGENTS.md` la línea «Al empezar cada conversación, lee ~/thw/perfil.md y úsalo para adaptar tus respuestas; no lo recites.»
+
+## Bloque 4 · Una herramienta, si acaso
+
+Máximo **una** herramienta hoy. Lo demás va a la ruta como pendiente extra, después de los pasos.
+
+- Si nunca ha usado IA, o le ha fallado «dejo de usar las apps», no ofrezcas nada: con la carpeta basta.
+- Si dictó en la tarea o escribe mucho, pregunta primero qué usa para dictar. Si no usa nada, ofrece dictado (Wispr Flow o Handy).
+- Si quiere ordenar pendientes o se le olvida dar seguimiento, ofrece Linear solo si ya usa IA a diario; si no, va a la ruta como pendiente extra.
+
+Si acepta, se instala con los pasos del skill `thw:setup`, con su «sí» en cada paso, y antes avisa cuánto tarda. Antes de instalar, guarda `progreso.md` como «a medias (bloque 4)»: conectar Linear pide abrir una conversación nueva.
+
+## Bloque 5 · Tu ruta
+
+Escribe `~/thw/progreso.md` (entra en el «sí» de la carpeta). Si ya existe, conserva tal cual lo que tenga en `## Aprendido` y `## Ajustes`:
+
+```markdown
+# Progreso
+
+## Bienvenida
+- Fecha: AAAA-MM-DD
+- Estado: completa | a medias (bloque N)
+- Herramientas: <instaladas> · después: <las que van en la ruta>
+
+## Siguientes pasos
+- [x] <paso 1: su primera tarea, con su receta o «directo»> · hecho en la bienvenida
+- [ ] <paso 2: versión de un minuto de lo mismo, con algo nuevo suyo> · cuándo: <ancla, p. ej. «mañana, al abrir Claude por la mañana»>
+- [ ] <paso 3>
+- [ ] <paso 4>
+
+## Después
+- [ ] <paso 3>          (un renglón por pieza; solo en la ruta corta o si el recorrido espera)
+- [ ] <paso 4>
+- [ ] Recorrido: dónde vive todo, tus reglas y tu primer proyecto («bienvenida», unos 30 min)
+
+## Pendientes extra
+- [ ] Instrucciones para el chat de Claude (5 min, «bienvenida»)
+- [ ] <una herramienta que dijo «luego» por renglón>
+
+## Aprendido
+- AAAA-MM-DD · <concepto> · <nivel o extra>
+
+## Ajustes
+- Lecciones: no      (solo si las pidió quitar)
+- Después: no AAAA-MM-DD  (si rechazó lo que ofreció el aviso)
+- Ayuda: no <tema>  (una línea por tema rechazado)
+
+## Recorrido
+- Parada: <0 a 7>
+```
+
+Los pasos salen de lo que quiere resolver. El paso 1 ya lo hizo hoy: va marcado. El paso 2 es repetir mañana lo mismo con algo nuevo suyo (la misma receta, o el mismo pedido directo), en versión de un minuto: «solo tus 3 pendientes de hoy», «un solo mensaje corto», «una decisión chica», «un tema en 3 líneas». La repetición es el hábito; lo chico hace que sí pase. Si la tarea de hoy no sirvió tras dos intentos, el paso 2 no la repite: toma otra de las cuatro opciones del Bloque 1, la más cercana a lo que pidió. Lleva siempre su ancla, el momento del día en que lo hará («mañana, al abrir Claude por la mañana»). El paso 3 es el skill nuevo, y `wrap-it-up` va como paso 4:
+
+- **Ordenar pendientes:** `buenos-dias` (hecho) → `buenos-dias` mañana → `aterrizar` → `wrap-it-up`.
+- **Escribir mejor:** mejorar un texto directo (hecho) → otro texto pendiente mañana («mejora este texto») → `descargar` (para cuando no sabes cómo pedir algo) → `wrap-it-up`.
+- **Decidir:** `decidir` (hecho) → `decidir` mañana → `aterrizar` → `wrap-it-up`.
+- **Aprender:** un tema explicado directo (hecho) → otro tema mañana («explícame…») → `flow-research` (cuando necesites investigar para decidir algo) → `wrap-it-up`.
+
+Ajustes según lo que viste y contestó:
+
+- **Le ha fallado «dejo de usar las apps» o nunca ha usado IA (ruta corta):** en `## Siguientes pasos` solo van los pasos 1 y 2; los pasos 3 y 4 y el recorrido se escriben en `## Después` y no se mencionan hoy. Cuando marque el paso 2, el aviso al abrir Claude le ofrece el primero de `## Después`, una vez.
+- **Ya automatiza o programa:** cambia el paso 3 por `flow-entregables` y apunta a `superpowers` en los extras del README.
+
+## Recorrido · segunda parte
+
+El recorrido enseña dónde vive cada cosa y deja a la persona con su sistema andando. Es el mismo hilo: una cosa por turno, opción múltiple, y en cada parada hace algo real. Sin disfraces ni juegos: plática normal.
+
+**Cuándo:** depende de lo que viste en la tarea.
+
+- Usa IA a diario, o ya automatiza o programa: ofrécelo al terminar el Bloque 5 (seguir ahora / mañana).
+- La usa de vez en cuando: no lo ofrezcas hoy. Va en `## Después` y el aviso lo ofrece cuando complete sus siguientes pasos.
+- Nunca la ha usado: no lo ofrezcas hoy. Va en `## Después` y aparece cuando ya completó el paso 2. Instalar más cosas el primer día hace que abandone.
+
+**Cuánto:** unos 30 minutos. Ofrece partirlo en dos: paradas 1 a 4 (entender y configurar) y 5 a 7 (primer proyecto y ritmo). Guarda en `progreso.md` en qué parada va.
+
+**Sugiere, no interrogues.** En reglas, áreas, proyecto y tareas, propón tú los valores (ritmo, métrica, «hecho cuando…», tiempo) marcados como sugeridos y pide un solo «sí» por bloque. Lo fino se ajusta en la primera revisión semanal.
+
+Antes de cada parada, di en una línea qué va a aprender y cuánto tarda. Desde el recorrido sí se anuncian logros y niveles (`ensenanza.md`).
+
+### Parada 1 · Dónde vive todo
+
+Explica con un esquema de tres cajas:
+
+```
+Linear            tus notas (carpeta thw en Obsidian)   Claude
+tus proyectos     tu perfil, tus recursos               lee los dos y
+y tareas                                                te ayuda a moverlos
+```
+
+«De ahora en adelante, tus proyectos viven en Linear: ahí se ve qué hay, en qué va y qué sigue. Tus notas viven en tu vault. Yo leo los dos.» Explica en una línea qué es cada uno (Linear: una app para llevar proyectos y tareas; vault: tu carpeta de notas, vista con la app Obsidian).
+
+Si falta Linear u Obsidian, pregunta: instalar ahora (unos 10 minutos, con el skill `thw:setup`) / seguir sin ellos y dejarlo en la ruta. Si instala, guarda antes la parada en `progreso.md`. Sin Linear todo sigue igual: sus proyectos vivirán en `~/thw/planes/`.
+
+### Parada 2 · Cómo te hablo
+
+Cuatro preguntas. Lo que elija va a `~/thw/perfil.md`, sección «Cómo me habla Claude», y aplica desde el siguiente mensaje.
+
+1. **Tono:** directo y sin rodeos / amable y con calma / con algo de humor.
+2. **Largo:** lo más corto posible / corto con el porqué / explicado paso a paso.
+3. **Trato:** de tú / de usted.
+4. **Modo enfoque:** «¿Quieres respuestas armadas para actuar? Lo siguiente primero, pasos numerados, sin rodeos y una sola acción al final.» sí / no / probar una semana.
+
+Con «sí» o «probar» en la 4, añade al perfil este bloque (no preguntes ni anotes diagnósticos; es una preferencia de estilo):
+
+```markdown
+## Modo enfoque
+1. Primero la respuesta o la siguiente acción; el contexto después.
+2. Varios pasos: lista numerada, una acción por paso.
+3. Cierra con UNA siguiente acción que tome menos de 2 minutos.
+4. Termina un tema antes de abrir otro.
+5. Di en qué paso vamos («paso 3 de 5 listo»).
+6. Tiempos en unidades concretas, nunca «un rato».
+7. Tras un cambio, di qué ya funciona.
+8. Errores: dónde, causa y arreglo.
+9. Máximo 5 elementos por lista.
+10. Sin preámbulo, sin recapitular, sin despedidas.
+```
+
+En ese mensaje dile solo cómo prenderlo a mano otro día: «modo enfoque». Cómo apagarlo («quita el modo enfoque») díselo en otro mensaje, solo si lo pide.
+
+### Parada 3 · Tus reglas
+
+«Las reglas son tuyas: tú pones los números. Te propongo estos; los ajustas en tu primera revisión semanal.» Enseña la tabla con los recomendados y pide **un solo «sí»**: así está bien / cambiar uno.
+
+| Regla | Recomendado | Otras opciones |
+|---|---|---|
+| Proyectos en curso a la vez | 3 | 1 · 5 |
+| Tareas urgentes a la vez | 5 | 3 |
+| Día de tu revisión semanal | viernes | domingo · lunes |
+| Lo que no empieza se archiva a los | 60 días | 30 · 90 |
+| Algo vive en el inbox máximo | 7 días | 3 · 14 |
+| Qué hago yo sin preguntarte | solo leer y proponer | también crear y mover tareas · nada sin tu «sí» |
+
+Si quiere cambiar uno, pregunta cuál y ofrece sus opciones. Copia las reglas de `../proyecto/reglas/` a `~/thw/reglas/` con sus números en «Mis números». Di las tres que no se negocian: se archiva y nunca se borra; lo que sale hacia otra persona siempre pide «sí»; datos sensibles no entran.
+
+### Parada 4 · Tus áreas
+
+Un área es una parte de tu vida o trabajo que se mantiene y no termina. Sugiere 4 o 5 según su perfil (clientes, salud, dinero, estudios, casa) y que elija 2 o 3. Créalas con el skill `thw:proyecto`: cada una con el ritmo y la métrica que tú sugieras, y su «sí».
+
+### Parada 5 · Tu primer proyecto
+
+Pregunta qué quiere lograr este mes (opciones sugeridas de su perfil y de su primera tarea). Créalo con el skill `thw:proyecto`: área, meta comprobable, métrica, fecha y 3 tareas, propuestas por ti y aprobadas con un «sí». Enséñale dónde quedó (el enlace de Linear o el archivo) y que lo abra.
+
+### Parada 6 · Tu vault
+
+Que vea sus notas en Obsidian. Guíala paso a paso, un paso por mensaje:
+
+1. Abre Obsidian.
+2. Si es la primera vez, elige «Abrir carpeta como bóveda» (en inglés, «Open folder as vault»). Si ya tiene otra bóveda, abajo a la izquierda está el selector de bóvedas → «Abrir carpeta como bóveda».
+3. Elige la carpeta `/Users/<su usuario>/thw` y confirma.
+4. En la lista de la izquierda, abre `perfil.md`.
+
+Luego que guarde su primer recurso con el skill `thw:proyecto`: algo que use seguido, como un enlace o un archivo (sin datos de otras personas). Explica `inbox/` en una línea: «lo que no sabes dónde va, va ahí; cada semana se vacía».
+
+### Parada 7 · Tu ritmo
+
+Tres momentos, en una tabla:
+
+| Cuándo | Qué | Para qué |
+|---|---|---|
+| Al empezar el día | «buenos días» | Tus 3 de hoy |
+| Al terminar | «cierra el día» | Dónde retomar mañana |
+| Su día de revisión | «revisión semanal» | 15 minutos para ordenar |
+
+El recordatorio de la revisión semanal: con Linear, ofrécelo como tarea que se repite. Sin Linear, tú no puedes ponerlo: dale el texto listo («Revisión semanal, 15 min, cada viernes») para que lo ponga en su calendario, y no ofrezcas hacerlo tú. Marca el recorrido como completo en `progreso.md`.
+
+## Instrucciones para Claude en el chat
+
+No van el primer día: quedan en los pendientes extra. Se arman cuando la persona elige «armar mis instrucciones para el chat de Claude» en el Paso 0.
+
+El perfil sirve aquí, pero en la app de chat de Claude (web, escritorio y celular) Claude no lo ve. Con el método del skill `thw:prompt-engineer`, convierte el perfil en unas instrucciones personalizadas listas para copiar:
+
+- Máximo 1,500 caracteres, en segunda persona («Soy…», «Respóndeme…»).
+- Cuatro partes: quién soy y a qué me dedico · qué quiero resolver con Claude · cómo quiero las respuestas (largo, formato, tono, ejemplos) · qué evitar (lo de «Ojo con» y lo que corrigió en la tarea).
+- Nada sensible: sin nombres de otras personas, clientes, montos ni datos de contacto.
+
+Enséñalas en un bloque de código y explica dónde pegarlas: en claude.ai, Configuración → preferencias personales. Sirven igual en las instrucciones personalizadas de otras apps de IA. Guárdalas también en `~/thw/instrucciones-claude.md` y marca el pendiente en `progreso.md`. Si no tiene cuenta en la app de chat, déjalo pendiente.
+
+## Cierre
+
+Tres mensajes seguidos, sin esperar respuesta entre ellos.
+
+**Mensaje 1** (tres líneas):
+
+1. Qué ya funciona (su primera tarea resuelta, su perfil, la herramienta si hubo).
+2. Dónde quedó todo (`/Users/<su usuario>/thw`).
+3. Su siguiente paso, con cuándo: el paso 2 de su ruta y su ancla («mañana, al abrir Claude por la mañana, escribe «buenos días»»). Dile que al abrir Claude Code se lo recordaré (en la app de chat no).
+
+**Mensaje 2** (máximo 3 líneas, una sola vez): qué es lo que acaba de usar. «Esto se llama The Helix Way: un método para trabajar con IA en 4 etapas (pedir, visualizar, decidir, automatizar).» Si quiere saber más, puede escribir «qué es The Helix Way» (opcional; su siguiente paso sigue siendo el de su ruta). Sin venta. Si se despide o se va, no insistas.
+
+**Mensaje 3** (el último, para que quede a la vista): el texto para su propia alarma de calendario, sin preguntar hora (ella la pone; thw no programa nada): «Si quieres acordarte, pon esta alarma a la hora en que empiezas tu día: "Mañana · abrir Claude Code y escribir «<frase de su receta>»"» (o su pedido directo, si su ruta no usa receta). No esperes respuesta.
+
+## Learnings
+
+Al arrancar, lee `~/thw/learnings/bienvenida.md` si existe. Si la persona se perdió, se aburrió o corrigió algo, añade una nota sin preguntar: la cubre el «sí» de la carpeta. Si dijo «no guardar», no anotes nada:
+
+```
+## AAAA-MM-DD · título corto
+- Qué pasó: qué se pidió y qué salió
+- Qué aprendimos: qué funcionó o qué falló
+- Qué cambia: qué hacer distinto la próxima vez (una línea)
+```
+
+Nunca anota datos de clientes, nombres, montos, contraseñas ni código.

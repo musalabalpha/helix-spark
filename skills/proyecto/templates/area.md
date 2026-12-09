@@ -1,0 +1,12 @@
+estado: vigente
+
+# Área: <nombre>
+
+- **Qué se mantiene bien:** <cómo se ve esta parte de tu vida o trabajo cuando va bien, en una línea>
+- **Ritmo:** <diario | semanal | mensual>
+- **Métrica:** <un solo número que dice si va bien. Ej.: sesiones de ejercicio por semana>
+- **Tarea que se repite:** <qué se hace en cada ritmo. Ej.: revisar gastos cada día 1>
+
+En Linear: etiqueta `area:<nombre>`, con el ritmo y la métrica en la descripción de la etiqueta, y la tarea que se repite como tarea recurrente.
+Sin Linear: todas las áreas van en `~/thw/planes/areas.md`, una sección `## Área: <nombre>` por cada una, con un solo `estado:` arriba.
+Un área no termina. Si tiene fecha de fin, es un proyecto.
