@@ -125,8 +125,9 @@ Plugins de otros autores que le suman cosas a thw. Ofrécelos al final, o cuando
 | 7 | claude-mem | Que la IA recuerde tus conversaciones pasadas | Deja un proceso corriendo y guarda tus conversaciones en tu computadora |
 | 8 | firecrawl | Leer páginas web difíciles | Pide cuenta y llave de Firecrawl; después del cupo gratis, cobra |
 | 9 | superpowers | Para quien ya programa: planes, pruebas y revisión de código | — |
+| 10 | agent-reach | Que la IA lea internet: buscar en la web, YouTube, GitHub | Gratis. Tus búsquedas pasan por servicios de terceros (Exa, Jina). Se instala para todas las IAs que tengas en la computadora |
 
-Con su «sí», instala cada uno con dos comandos. **Claude Code:** `"${CLAUDE_CODE_EXECPATH:-claude}" plugin marketplace add <repo>` y luego `"${CLAUDE_CODE_EXECPATH:-claude}" plugin install <id>`. **Codex:** `codex plugin marketplace add <repo>` y luego `codex plugin add <id>`. Si el repo ya estaba agregado, salta el primer comando. Usa solo estos comandos: no busques otra vía (npm, npx, copiar archivos a mano). La descarga puede tardar hasta 5 minutos (impeccable es grande): avisa «esto tarda unos minutos» y espera. Si falla, di en una línea qué pasó y detente.
+Con su «sí», instala cada uno con dos comandos. **Claude Code:** `"${CLAUDE_CODE_EXECPATH:-claude}" plugin marketplace add <repo>` y luego `"${CLAUDE_CODE_EXECPATH:-claude}" plugin install <id>`. **Codex:** `codex plugin marketplace add <repo>` y luego `codex plugin add <id>`. Si el repo ya estaba agregado, salta el primer comando. Usa solo estos comandos (agent-reach tiene los suyos, abajo): no busques otra vía (npm, npx, copiar archivos a mano). La descarga puede tardar hasta 5 minutos (impeccable es grande): avisa «esto tarda unos minutos» y espera. Si falla, di en una línea qué pasó y detente.
 
 | Extra | repo | id |
 |---|---|---|
@@ -135,6 +136,16 @@ Con su «sí», instala cada uno con dos comandos. **Claude Code:** `"${CLAUDE_C
 | ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | ui-ux-pro-max@ui-ux-pro-max-skill |
 | documentos | anthropics/skills | document-skills@anthropic-agent-skills |
 | claude-mem | thedotmack/claude-mem | Claude Code: claude-mem@thedotmack · Codex: claude-mem@claude-mem-local |
+
+**agent-reach** no es plugin: es un programa que se instala con `uv`. Si `agent-reach version` ya responde, salta al paso 5. Si no, con su «sí», corre estos comandos en orden, sin cambiar la versión ni la huella:
+
+1. Si `uv --version` falla: avisa «instalo uv, un programa chico que instala herramientas; no pide contraseña» y corre `curl -LsSf https://astral.sh/uv/install.sh | sh` (Windows: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`).
+2. Descarga y revisa la huella (si no coincide, NO instales: di en una línea que el archivo no es el esperado y detente). Mac: `curl -fsSL -o /tmp/agent-reach.zip https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip && shasum -a 256 /tmp/agent-reach.zip`. Windows: `Invoke-WebRequest https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip -OutFile $env:TEMP\agent-reach.zip; Get-FileHash $env:TEMP\agent-reach.zip`. Debe dar `51443d733bcb26064262442083a8f8abf6ba5e3e7df54beebafe98c88be04a60`.
+3. `uv tool install /tmp/agent-reach.zip` (Windows: `uv tool install $env:TEMP\agent-reach.zip`). Si después `agent-reach` no se encuentra: `uv tool update-shell` y abre una terminal nueva.
+4. `agent-reach setup`. Su reporte sale en chino: explícalo en español en 3 líneas, sin pegarlo.
+5. `agent-reach remove bilibili` (en v1.6.1 ese canal puede leer las cookies del navegador).
+
+Nunca lo instales desde PyPI ni con `pip install agent-reach`: ese paquete es de otra persona. No corras `agent-reach add` de canales con cuenta (reddit, linkedin, xiaohongshu, boss) ni `login`: copian la sesión de tu navegador. Si la persona los pide, explica eso y espera otro «sí». Prueba: pide «busca en YouTube un video de <tema> y resúmelo».
 
 Al terminar, dile en una línea: se usan desde una conversación nueva y se piden con palabras («revisa el diseño de esta página», «abre esta página y llena el formulario»). En Codex, si instaló impeccable, claude-mem o superpowers, al reabrir verá «Hooks need review»: que elija «Trust all and continue».
 
