@@ -41,13 +41,13 @@ Antes de la primera pregunta, revisa en silencio:
 - El sistema operativo. Si existen archivos dentro de `~/thw`, solo con leer; no corras comandos aquí: cada comando puede abrirle un cuadro de permiso antes de la primera pregunta. Qué apps tiene se revisa en el Bloque 4, solo si hace falta.
 - Los skills suyos que hacen lo mismo que thw **no** se revisan en la bienvenida: esa revisión corre un comando y abre otro cuadro de permiso. La regla siempre activa de thw ya los respeta (usa el suyo si no hay decisión guardada y ofrece una vez «prepara mis herramientas»).
 
-Luego, antes de la primera pregunta, dos líneas que dicen en qué se distingue de un chat normal (sin palabras técnicas):
+Luego, antes de la primera pregunta, copia **tal cual, palabra por palabra** estas dos líneas (los testers no entendían en qué se distingue de un chat; no las resumas ni las reescribas):
 > Esto no es un chat normal: guardo quién eres y lo que vamos haciendo, así que mañana no empezamos de cero, y te dejo recetas que repites con una frase (por ejemplo «buenos días»). Detrás hay un método para trabajar con IA en 4 pasos: pedir bien, ver el resultado, decidir y automatizar.
 > Hoy: unas preguntas cortas y resolvemos algo tuyo de verdad; unos 15 minutos y puedes parar cuando quieras. Los cuadros de permiso se explican justo antes de que salgan, no aquí.
 
 ## Bloque 1 · Una pregunta
 
-**Qué quieres resolver primero** (de aquí sale la primera tarea). Escríbela así, para que se entienda que es **una sola** respuesta y no un cuestionario:
+**Qué quieres resolver primero** (de aquí sale la primera tarea). Cópiala **tal cual, palabra por palabra**, en el mismo mensaje que las dos líneas de arriba (una tester creyó que era un cuestionario y contestó la opción equivocada):
 
 > Escoge **una** para empezar (las demás las vemos otro día). Escribe solo su número:
 > 1. Ordenar mis pendientes
