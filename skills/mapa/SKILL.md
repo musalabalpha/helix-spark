@@ -25,4 +25,4 @@ description: Úsalo cuando la persona quiere saber qué puede hacer con thw — 
 
 ## Al final: extras
 
-Último mensaje: hay plugins de otros autores que le suman a thw. Nómbralos en una línea con su para qué: impeccable (diseño), playwright (que la IA use el navegador), documentos (PDF, Word, Excel), claude-mem (recordar conversaciones) y otros. Se instalan con «instala extras», con su «sí» en cada uno.
+Último mensaje: hay plugins de otros autores que le suman a thw. Nómbralos en una línea con su para qué: impeccable (diseño), playwright (que la IA use el navegador), documentos (PDF, Word, Excel), claude-mem (recordar conversaciones), agent-reach (leer internet: web, YouTube) y otros. Se instalan con «instala extras», con su «sí» en cada uno.
