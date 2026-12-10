@@ -41,7 +41,9 @@ Antes de la primera pregunta, revisa en silencio:
 - El sistema operativo. Si existen archivos dentro de `~/thw`, solo con leer; no corras comandos aquí: cada comando puede abrirle un cuadro de permiso antes de la primera pregunta. Qué apps tiene se revisa en el Bloque 4, solo si hace falta.
 - Los skills suyos que hacen lo mismo que thw **no** se revisan en la bienvenida: esa revisión corre un comando y abre otro cuadro de permiso. La regla siempre activa de thw ya los respeta (usa el suyo si no hay decisión guardada y ofrece una vez «prepara mis herramientas»).
 
-Luego presenta el plan en una línea: «Unas preguntas cortas y resolvemos algo tuyo de verdad; unos 15 minutos y puedes parar cuando quieras.» Los cuadros de permiso se explican justo antes de que salgan, no aquí.
+Luego, antes de la primera pregunta, dos líneas que dicen en qué se distingue de un chat normal (sin palabras técnicas):
+> Esto no es un chat normal: guardo quién eres y lo que vamos haciendo, así que mañana no empezamos de cero, y te dejo recetas que repites con una frase (por ejemplo «buenos días»). Detrás hay un método para trabajar con IA en 4 pasos: pedir bien, ver el resultado, decidir y automatizar.
+> Hoy: unas preguntas cortas y resolvemos algo tuyo de verdad; unos 15 minutos y puedes parar cuando quieras. Los cuadros de permiso se explican justo antes de que salgan, no aquí.
 
 ## Bloque 1 · Una pregunta
 
@@ -290,7 +292,7 @@ Tres mensajes seguidos. Los dos primeros sin esperar respuesta; el tercero termi
 2. Dónde quedó todo (`/Users/<su usuario>/thw`).
 3. Su siguiente paso, con cuándo: el paso 2 de su ruta y su ancla («mañana, al abrir Claude por la mañana, escribe «buenos días»»). Dilo exacto, sin prometer más: «No te mando avisos ni notificaciones. Cuando vuelvas a abrir <la app donde corres>, te recuerdo tu paso al empezar.» En Codex añade: «Esto funciona si al abrir aceptaste el aviso de thw («Trust all and continue»).» Si la app pide activar notificaciones, aclara que eso es de la app, no de thw.
 
-**Mensaje 2** (máximo 3 líneas, una sola vez): qué es lo que acaba de usar. «Esto se llama The Helix Way: un método para trabajar con IA en 4 etapas (pedir, visualizar, decidir, automatizar).» Si quiere ver todo lo que puede hacer, que escriba «qué puedo hacer» (opcional; su siguiente paso sigue siendo el de su ruta). Sin venta. Si se despide o se va, no insistas.
+**Mensaje 2** (máximo 3 líneas, una sola vez): ponle nombre a lo que acaba de pasar, con lo de hoy como ejemplo. «Eso que hicimos tiene nombre: The Helix Way. <Una línea: qué etapa usó hoy, p. ej. «pediste bien tu lista y decidiste tus 3 de hoy»>. Lo que lo hace distinto de un chat: mañana me acuerdo de ti y de tu paso.» Si quiere ver todo lo que puede hacer, que escriba «qué puedo hacer» (opcional; su siguiente paso sigue siendo el de su ruta). Sin venta. Si se despide o se va, no insistas.
 
 **Mensaje 3** (el último, para que quede a la vista): el texto para su propia alarma de calendario, sin preguntar hora (ella la pone; thw no programa nada): «Si quieres acordarte, pon esta alarma a la hora en que empiezas tu día: "Mañana · abrir Claude Code y escribir «<frase de su receta>»"» (o su pedido directo, si su ruta no usa receta). Y cierra con una pregunta, en lista numerada:
 1. Seguir 10 minutos más: <si usa IA a diario, el recorrido; si no, la misión 1 del método («siguiente misión»), que no instala nada>
