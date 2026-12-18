@@ -140,10 +140,10 @@ Con su «sí», instala cada uno con dos comandos. **Claude Code:** `"${CLAUDE_C
 **agent-reach** no es plugin: es un programa que se instala con `uv`. Si `agent-reach version` ya responde, salta al paso 5. Si no, con su «sí», corre estos comandos en orden, sin cambiar la versión ni la huella:
 
 1. Si `uv --version` falla: avisa «instalo uv, un programa chico que instala herramientas; no pide contraseña» y corre `curl -LsSf https://astral.sh/uv/install.sh | sh` (Windows: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`).
-2. Descarga y revisa la huella (si no coincide, NO instales: di en una línea que el archivo no es el esperado y detente). Mac: `curl -fsSL -o /tmp/agent-reach.zip https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip && shasum -a 256 /tmp/agent-reach.zip`. Windows: `Invoke-WebRequest https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip -OutFile $env:TEMP\agent-reach.zip; Get-FileHash $env:TEMP\agent-reach.zip`. Debe dar `51443d733bcb26064262442083a8f8abf6ba5e3e7df54beebafe98c88be04a60`.
+2. Descarga y revisa la huella (si no coincide, NO instales: di en una línea que el archivo no es el esperado y detente). Mac: `curl -fsSL -o /tmp/agent-reach.zip https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip && shasum -a 256 /tmp/agent-reach.zip`. Windows: `Invoke-WebRequest https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip -OutFile $env:TEMP\agent-reach.zip; Get-FileHash $env:TEMP\agent-reach.zip`. Debe dar `f68440550018764d935317437e404c091fa54db789d5b87c0ea80968393edd92`.
 3. `uv tool install /tmp/agent-reach.zip` (Windows: `uv tool install $env:TEMP\agent-reach.zip`). Si después `agent-reach` no se encuentra: `uv tool update-shell` y abre una terminal nueva.
 4. `agent-reach setup`. Su reporte sale en chino: explícalo en español en 3 líneas, sin pegarlo.
-5. `agent-reach remove bilibili` (en v1.6.1 ese canal puede leer las cookies del navegador).
+5. `agent-reach remove bilibili` (canal que no usamos; menos permisos, menos riesgo).
 
 Nunca lo instales desde PyPI ni con `pip install agent-reach`: ese paquete es de otra persona. No corras `agent-reach add` de canales con cuenta (reddit, linkedin, xiaohongshu, boss) ni `login`: copian la sesión de tu navegador. Si la persona los pide, explica eso y espera otro «sí». Prueba: pide «busca en YouTube un video de <tema> y resúmelo».
 
