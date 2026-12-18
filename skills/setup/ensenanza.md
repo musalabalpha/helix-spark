@@ -12,6 +12,8 @@ Este archivo y `ayuda.md` viven en la carpeta `skills/setup` del plugin `thw`. S
 - **Sin examen.** No preguntes «¿entendiste?». Termina con lo que ya puede hacer.
 - **Respeta las reglas del skill que te llamó:** rutas completas (`/Users/nombre/thw`, nunca con `~`) y máximo un comando nuevo por mensaje. Si el mensaje ya trae un comando, la acción de la lección no puede ser otro.
 
+- **Si pregunta qué es una pieza** (área, proyecto, memoria, receta…): contesta con su ficha de `catalogo.md` (en `~/thw`; si no está, en `skills/setup/estructura` del plugin) y ofrece abrir `catalogo.html`.
+
 ## 1 · Mini-lecciones
 
 | Momento | Concepto | Idea en una línea | Cuenta para |

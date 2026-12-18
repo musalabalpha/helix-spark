@@ -44,6 +44,8 @@ Con «sí», crea la carpeta con el orden de The Helix Way. Los archivos base es
 ├── memoria/           (detalle por tema)
 ├── memoria-archivo.md (con el título «# Memoria archivada»)
 ├── ontologia.md       (áreas → iniciativas → proyectos; de estructura/)
+├── catalogo.md        (una ficha por pieza del método; de estructura/)
+├── catalogo.html      (el mismo catálogo para verlo en el navegador; de estructura/)
 ├── tablero.md         (de estructura/; con Linear, solo dice «el tablero vive en Linear»)
 ├── registro.md        (Registro de Nivel, semáforo y permisos; de estructura/)
 ├── bitacora/          (sesiones y ciclos semanales; solo crece)
