@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!--
+  Plantilla de «Tu presentación de The Helix Way» (skill bienvenida).
+  Look Helix «Consola narrativa»: fondo #121316, módulos #1d1e22 de 10 px,
+  Big Shoulders + Instrument Sans, palabra clave de cada titular en solar #FFD600,
+  etiquetas en azul galaxia #7d9cf0. Sin morado, sin monoespaciada.
+  Cómo usarla: copia el archivo completo y cambia SOLO los textos marcados con «…»
+  y las notas. No cambies colores, letras ni el script. Para que avance sola,
+  pon data-auto="7" en <body> (segundos por lámina); sin él avanza con clic o flechas.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Helix Way · …nombre…</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121316;--mod:#1d1e22;--mod2:#26272c;--bd:#34353b;--tx:#f1f1f3;--mut:#a3a4ad;--solar:#FFD600;--gold:#f5c451;--blue:#7d9cf0;--ok:#46e0a0;--lcd-bg:#0d1512;--lcd:#b9f3d5;
+--display:"Big Shoulders","Instrument Sans",system-ui,sans-serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--tx);font-family:var(--sans);overflow:hidden}
+.deck-viewport{position:fixed;inset:0}
+.deck-stage{position:absolute;top:0;left:0;width:1920px;height:1080px;transform-origin:0 0}
+.slide{position:absolute;inset:0;padding:110px 140px 120px;display:flex;flex-direction:column;justify-content:center;gap:44px;visibility:hidden;opacity:0;transition:opacity .35s;pointer-events:none}
+.slide.active{visibility:visible;opacity:1;pointer-events:auto}
+.ey{font-size:26px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+h1,h2{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+h1{font-size:150px}h2{font-size:96px;max-width:1500px}
+.k{color:var(--solar)}
+.lede{font-size:40px;line-height:1.35;color:var(--mut);max-width:1400px}
+p,li{font-size:36px;line-height:1.4}
+.grid{display:grid;gap:28px}.g2{grid-template-columns:1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}
+.mod{background:var(--mod);border:1px solid var(--bd);border-radius:10px;padding:36px;position:relative;overflow:hidden}
+.mod::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--solar);opacity:.85}
+.mod .tag{font-size:22px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.mod h3{font-family:var(--display);font-size:56px;font-weight:800;text-transform:uppercase;margin-bottom:14px}
+.mod p{font-size:28px;color:var(--mut)}
+.mod .ej{margin-top:18px;font-size:26px;color:var(--tx);border-top:1px solid var(--bd);padding-top:14px}
+.mod .ej b{color:var(--gold);font-weight:600}
+.lcd{display:inline-block;background:var(--lcd-bg);color:var(--lcd);border-radius:8px;padding:6px 18px;font-family:var(--display);font-size:40px;font-weight:700;letter-spacing:.05em}
+.steps{list-style:none;display:flex;flex-direction:column;gap:22px}
+.steps li{display:flex;gap:28px;align-items:baseline}
+.steps li span{font-family:var(--display);font-size:56px;font-weight:800;color:var(--solar);min-width:70px}
+.levels{display:flex;gap:24px}
+.levels .mod{flex:1}.levels .on{border-color:var(--solar)}
+.led{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--ok);margin-right:12px;vertical-align:middle}
+.led.off{background:#6b6d76;box-shadow:none}
+.cierre{background:var(--mod);border:1px solid var(--bd);border-radius:10px;padding:64px}
+.mark{width:120px;height:auto}
+.brand{display:flex;align-items:center;gap:22px;font-size:28px;color:var(--mut)}
+.brand b{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;color:var(--tx);letter-spacing:.02em}
+aside.notes{display:none}
+.counter{position:fixed;right:28px;bottom:22px;font-size:15px;color:var(--mut);font-family:var(--sans);z-index:5}
+.bar{position:fixed;left:0;bottom:0;height:4px;background:var(--solar);z-index:5;transition:width .35s}
+@media (prefers-reduced-motion:reduce){.slide,.bar{transition:none}}
+@media print{html,body{overflow:visible;height:auto}.deck-viewport{position:static}.deck-stage{transform:none!important;position:static;width:auto;height:auto}.slide{position:relative;visibility:visible;opacity:1;width:1920px;height:1080px;break-after:page}.counter,.bar{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="mk" viewBox="0 0 390 440"><g transform="translate(0,440) scale(0.1,-0.1)" fill="#FFD600"><path d="M1415 4139 l-430 -260 -485 -292 -485 -291 -7 -11 -8 -10 3 -1055 2 -1055 45 -28 45 -28 395 -236 395 -235 526 -314 527 -313 9 -3 10 -3 229 135 229 134 455 271 455 271 281 168 282 167 5 27 5 26 0 1042 1 1043 -13 11 -14 10 -283 171 -284 171 -535 321 -535 320 -87 54 -88 53 -107 -1 -108 -1 -430 -259z m984 -254 l401 -240 0 -657 0 -658 -847 2 -848 3 0 648 0 649 5 8 5 8 419 251 418 250 23 -12 22 -12 402 -240z m1039 -625 l191 -115 1 -917 0 -917 -276 -165 -275 -166 -10 0 -9 0 0 1243 0 1244 6 6 6 5 87 -51 88 -52 191 -115z m-2598 -1030 l0 -1240 -9 0 -9 0 -273 163 -274 164 -3 909 -2 909 277 167 278 167 8 1 7 0 0 -1240z m1960 -793 l0 -624 -417 -248 -416 -248 -12 0 -11 0 -400 238 -399 238 -20 12 -20 12 -2 574 -2 574 5 48 6 47 844 0 844 0 0 -623z"/></g></symbol></svg>
+<div class="deck-viewport"><div class="deck-stage" id="stage">
+
+<!-- 1 · Portada -->
+<section class="slide">
+ <div class="brand"><svg class="mark"><use href="#mk"/></svg><div><b>The Helix Way</b><br>…nombre… · …fecha…</div></div>
+ <h1>Trabajar con IA<br><span class="k">…como hábito…</span></h1>
+ <p class="lede">…Una línea: para quién es y qué se lleva.…</p>
+ <aside class="notes">…</aside>
+</section>
+
+<!-- 2 · Qué es -->
+<section class="slide">
+ <div class="ey">Qué es</div>
+ <h2>Un método, <span class="k">no una herramienta</span></h2>
+ <p class="lede">…Hábitos para trabajar con IA, con un ejemplo suyo.…</p>
+ <aside class="notes">…</aside>
+</section>
+
+<!-- 3 · Las 4 etapas -->
+<section class="slide">
+ <div class="ey">Las 4 etapas</div>
+ <h2>Pides bien, ves, decides <span class="k">y automatizas</span></h2>
+ <ol class="steps">
+  <li><span>1</span><div><b>Pedir.</b> …lo que pidió hoy…</div></li>
+  <li><span>2</span><div><b>Visualizar.</b> …lo que vio…</div></li>
+  <li><span>3</span><div><b>Decidir.</b> …lo que eligió…</div></li>
+  <li><span>4</span><div><b>Automatizar.</b> …lo que podría correr solo…</div></li>
+ </ol>
+ <aside class="notes">…</aside>
+</section>
+
+<!-- 4 · El mapa de tu trabajo (catálogo) -->
+<section class="slide">
+ <div class="ey">El mapa de tu trabajo</div>
+ <h2>Cuatro piezas, <span class="k">de grande a chica</span></h2>
+ <div class="grid g4">
+  <div class="mod"><div class="tag">No termina</div><h3>Área</h3><p>Lo que cuidas siempre.</p><div class="ej"><b>Tuya:</b> …</div></div>
+  <div class="mod"><div class="tag">Meses</div><h3>Iniciativa</h3><p>Una meta con fecha.</p><div class="ej"><b>Tuya:</b> …</div></div>
+  <div class="mod"><div class="tag">Semanas</div><h3>Proyecto</h3><p>Tiene inicio y fin.</p><div class="ej"><b>Tuyo:</b> …</div></div>
+  <div class="mod"><div class="tag">Un día o menos</div><h3>Tarea</h3><p>Se hace de una sentada.</p><div class="ej"><b>Tuya:</b> …</div></div>
+ </div>
+ <aside class="notes">…</aside>
+</section>
+
+<!-- 5 · Dónde vive cada cosa -->
+<section class="slide">
+ <div class="ey">Dónde vive cada cosa</div>
+ <h2>Lo escrito <span class="k">no se olvida</span></h2>
+ <div class="grid g2">
+  <div class="mod"><div class="tag">Tu carpeta</div><h3>thw</h3><p>…perfil, ruta y notas del día…</p></div>
+  <div class="mod"><div class="tag">Claude</div><h3>Lee al abrir</h3><p>…mañana no empiezas de cero…</p></div>
+ </div>
+ <aside class="notes">…</aside>
+</section>
+
+<!-- 6 · Niveles (marca con class="on" y led encendido el nivel de hoy) -->
+<section class="slide">
+ <div class="ey">Los niveles</div>
+ <h2>Hoy vas en <span class="k">…nivel…</span></h2>
+ <div class="levels">
+  <div class="mod on"><div class="tag"><i class="led"></i>Nivel 1</div><h3>Responde</h3><p>…</p></div>
+  <div class="mod"><div class="tag"><i class="led off"></i>Nivel 2</div><h3>Recuerda</h3><p>…</p></div>
+  <div class="mod"><div class="tag"><i class="led off"></i>Nivel 3</div><h3>Actúa</h3><p>…</p></div>
+ </div>
+ <aside class="notes">…</aside>
+</section>
+
+<!-- 7 · Tu siguiente paso -->
+<section class="slide">
+ <div class="ey">Mañana · <span class="lcd">…5 min…</span></div>
+ <h2>Tu siguiente paso: <span class="k">…verbo + cosa…</span></h2>
+ <p class="lede">…El paso 2 de su ruta, en una línea. Con «le pico», aquí va el reto de un minuto.…</p>
+ <aside class="notes">…</aside>
+</section>
+
+<!-- 8 · Cierre: módulo grafito, palabra clave en solar (regla de documentos de taller) -->
+<section class="slide">
+ <div class="cierre">
+  <div class="ey">Ya sabes pedir una presentación</div>
+  <h2 style="margin:22px 0 30px">Escribe <span class="k">«hazme una presentación»</span></h2>
+  <p class="lede">…y di de qué. Tu carpeta guarda esta en biblioteca/lecturas.…</p>
+ </div>
+ <div class="brand"><svg class="mark" style="width:64px"><use href="#mk"/></svg><b>The Helix Way</b></div>
+ <aside class="notes">…</aside>
+</section>
+
+</div></div>
+<div class="counter" id="ctr"></div><div class="bar" id="bar"></div>
+<script>
+(function(){
+ var slides=[].slice.call(document.querySelectorAll('.slide')),total=slides.length,i=0,stage=document.getElementById('stage');
+ var auto=parseFloat(document.body.dataset.auto||0),timer=null;
+ function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080),x=(innerWidth-1920*s)/2,y=(innerHeight-1080*s)/2;stage.style.transform='translate('+x+'px,'+y+'px) scale('+s+')'}
+ function go(n){i=Math.max(0,Math.min(total-1,n));slides.forEach(function(el,k){el.classList.toggle('active',k===i)});
+  document.getElementById('ctr').textContent=(i+1)+'/'+total;document.getElementById('bar').style.width=((i+1)/total*100)+'%'}
+ function play(){if(auto>0&&!timer)timer=setInterval(function(){if(i>=total-1){clearInterval(timer);timer=null}else go(i+1)},auto*1000)}
+ function pause(){if(timer){clearInterval(timer);timer=null}}
+ addEventListener('resize',fit);fit();go(0);play();
+ addEventListener('click',function(){if(auto>0){timer?pause():play()}else go(i+1)});
+ addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowRight'||k===' '||k==='PageDown'){pause();go(i+1)}else if(k==='ArrowLeft'||k==='PageUp'){pause();go(i-1)}});
+ var x0=null;addEventListener('touchstart',function(e){x0=e.touches[0].clientX});addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50){pause();go(i+(d<0?1:-1))}x0=null});
+})();
+</script>
+</body>
+</html>
