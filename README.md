@@ -127,6 +127,7 @@ No vienen en thw: son de otros autores. Escribe «instala extras» y thw te expl
 | claude-mem | Que la IA recuerde tus conversaciones pasadas (deja un proceso corriendo y guarda tus conversaciones en tu computadora) |
 | firecrawl | Leer páginas web difíciles (pide cuenta y llave; después del cupo gratis, cobra) |
 | superpowers | Para quien ya programa: planes, pruebas y revisión de código |
+| agent-reach | Que la IA lea internet: buscar en la web, YouTube y GitHub (gratis; tus búsquedas pasan por servicios de terceros) |
 
 Regla de datos: no pegues contraseñas, datos bancarios ni datos de tus clientes. Si la tarea los trae, ponlos entre corchetes: [CLIENTE], [MONTO], [CUENTA].
 
