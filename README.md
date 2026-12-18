@@ -131,3 +131,7 @@ No vienen en thw: son de otros autores. Escribe «instala extras» y thw te expl
 
 Regla de datos: no pegues contraseñas, datos bancarios ni datos de tus clientes. Si la tarea los trae, ponlos entre corchetes: [CLIENTE], [MONTO], [CUENTA].
 
+
+## Licencia
+
+MIT. Puedes usarlo, copiarlo y cambiarlo; ver [LICENSE](LICENSE). El skill `i-have-adhd` trae su propia licencia MIT, de su autor.
