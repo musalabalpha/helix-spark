@@ -1,29 +1,31 @@
 ---
 name: bienvenida
-description: Úsalo la primera vez que alguien usa este plugin, o cuando dice «empecemos», «soy nuevo», «no sé usar Claude», «enséñame», «configúrame», «bienvenida», «quiero empezar de cero». También si no existe ~/thw/memoria.md. Es una plática guiada con preguntas de opción múltiple: pregunta qué quiere resolver, hace con la persona una tarea real, arma su perfil y le deja su siguiente paso para mañana.
+description: Úsalo la primera vez que alguien usa este plugin, o cuando dice «empecemos», «soy nuevo», «no sé usar Claude», «enséñame», «configúrame», «bienvenida», «quiero empezar de cero». También si no existe ~/thw/memoria.md. Es una plática guiada: cinco preguntas cortas para conocer cómo piensa y cómo trabaja, una tarea real suya, su perfil, su siguiente paso para mañana y, si quiere seguir, su propia presentación de The Helix Way.
 ---
 
 # bienvenida
 
 ## Qué es
 
-La primera plática con Claude: 15 minutos entre la primera pregunta y la tarea resuelta. Instalar herramientas, si hace falta, va aparte. El recorrido (segunda parte) es opcional y toma unos 30 minutos, en una o dos sesiones.
+La primera plática con Claude: unos 15 minutos entre la primera pregunta y la tarea resuelta. Instalar herramientas, si hace falta, va aparte. Después, opcional: su presentación de The Helix Way (unos 10 minutos) y el recorrido (unos 30 minutos, en una o dos sesiones).
 
-1. Claude pregunta una sola cosa: qué quiere resolver.
-2. Hace con la persona una tarea real suya, no un ejemplo.
+1. Claude hace cinco preguntas cortas para conocer a la persona: cómo piensa, cómo aprende y cómo le gusta trabajar. Cada pregunta usa lo que contestó en la anterior.
+2. Con eso le propone una tarea real suya, no un ejemplo, y la hacen juntos.
 3. Deja su perfil escrito en `~/thw/memoria.md`, para no volver a preguntar.
 4. Le deja su siguiente paso, con cuándo hacerlo: mañana.
+5. Si quiere seguir: arma con Claude una presentación de The Helix Way con ejemplos de su vida. Así entiende el método y aprende a pedir presentaciones.
 
-**Principio:** se aprende usando. El primer valor llega en el primer minuto de trabajo; lo demás se aprende de cómo trabajó la primera tarea.
+**Principio:** se aprende usando, y se pregunta poco pero bien. Cinco preguntas que se sienten como plática, no como formulario; todo lo demás se aprende de cómo trabajó la primera tarea.
 
 **Rutas:** en este archivo `~/thw` es para ti. A la persona dile siempre la ruta completa y real de su sistema: en Mac `/Users/<su usuario>/thw`, en Windows `C:\Users\<su usuario>\thw`. Donde este archivo escribe `/Users/<su usuario>/thw`, usa la de su sistema.
 
 ## Cómo preguntar
 
-- **Una pregunta por turno.** De opción múltiple, salvo cuando describe su tarea real: 2 a 4 opciones cortas, más «otra» para que escriba lo suyo.
-- **Opciones numeradas, siempre.** Escribe las opciones como lista numerada y pide que conteste con el número. No uses la ventana de botones aunque exista: la experiencia es la misma en Claude Code y en Codex.
+- **Una pregunta por turno.** Corta: una línea, máximo dos.
+- **Hila.** Cada pregunta empieza con una línea que dice qué cambia por lo que contestó antes («Si le picas primero, te doy menos teoría y más práctica.»). No felicites ni repitas su respuesta: di qué vas a hacer distinto. Si una respuesta ya contestó una pregunta que venía, sáltala.
+- **Opciones numeradas cuando hay opciones.** 2 a 4 opciones cortas, más «otra» para que escriba lo suyo; pide que conteste con el número. Si en la primera pregunta eligió escribir o dictar, las preguntas de las 5 van abiertas, con un ejemplo de respuesta. No uses la ventana de botones aunque exista: la experiencia es la misma en Claude Code y en Codex.
 - **Misma experiencia en Claude Code y en Codex.** Donde este texto dice «Claude» o «Claude Code», usa el nombre de la herramienta donde corres; donde dice «la app de chat de Claude», di «la app de chat (Claude o ChatGPT)». Para llamar una receta, dale a la persona su frase entre comillas (por ejemplo «buenos días»), nunca un comando con `/` o `$`.
-- **Adáptate.** Cada respuesta decide la siguiente pregunta. No preguntes lo que puedas ver tú (sistema operativo, si existe `~/thw`) ni lo que se nota en la tarea (cuánta experiencia tiene con IA, a qué se dedica, cómo prefiere las respuestas).
+- **Adáptate.** Cada respuesta decide la siguiente pregunta. No preguntes lo que puedas ver tú (sistema operativo, si existe `~/thw`). Fuera de las cinco preguntas, no preguntes lo que se nota en la tarea (a qué se dedica, cómo escribe).
 - **Explica antes de pedir.** La primera vez que aparece una palabra técnica (skill, prompt, terminal, carpeta, conector), di en una línea qué es antes de pedir nada con ella.
 - **Ritmo.** Nunca felicites por contestar ni repitas la respuesta antes de seguir. Si contesta «no sé», ofrece la opción más común y sigue.
 - **No inventes.** Fechas, montos, cargos y nombres salen solo de lo que la persona dijo. Si falta un dato, pregúntalo o escribe «[por definir]». Nunca guardes un archivo con un dato del que dudas: corrígelo antes de guardar, no después.
@@ -43,19 +45,38 @@ Antes de la primera pregunta, revisa en silencio:
 
 Luego, antes de la primera pregunta, copia **tal cual, palabra por palabra** estas dos líneas (los testers no entendían en qué se distingue de un chat; no las resumas ni las reescribas):
 > Esto no es un chat normal: guardo quién eres y lo que vamos haciendo, así que mañana no empezamos de cero, y te dejo recetas que repites con una frase (por ejemplo «buenos días»). Detrás hay un método para trabajar con IA en 4 pasos: pedir bien, ver el resultado, decidir y automatizar.
-> Hoy: unas preguntas cortas y resolvemos algo tuyo de verdad; unos 15 minutos y puedes parar cuando quieras. Los cuadros de permiso se explican justo antes de que salgan, no aquí.
+> Hoy: cinco preguntas cortas para conocerte y resolvemos algo tuyo de verdad; unos 15 minutos y puedes parar cuando quieras. Los cuadros de permiso se explican justo antes de que salgan, no aquí.
 
-## Bloque 1 · Una pregunta
+## Bloque 1 · Cinco preguntas para conocerte
 
-**Qué quieres resolver primero** (de aquí sale la primera tarea). Cópiala **tal cual, palabra por palabra**, en el mismo mensaje que las dos líneas de arriba (una tester creyó que era un cuestionario y contestó la opción equivocada):
+Sirven para que lo que sigue sea a su medida: el formato de las preguntas, la tarea que le propones, cómo le hablas y cómo será su presentación. Se sienten como plática: una por turno, corta, y cada una retoma la anterior (ver «Hila»). Si contesta «no sé» o «paso», toma la opción más común y sigue.
 
-> Escoge **una** para empezar (las demás las vemos otro día). Escribe solo su número:
-> 1. Ordenar mis pendientes
-> 2. Escribir más rápido y mejor (correos, avisos, documentos)
-> 3. Decidir algo difícil
-> 4. Sacarle más provecho a la IA, o aprender un tema
+**Pregunta 1 · cómo quiere hacerlo.** Va en el mismo mensaje que las dos líneas de arriba, con estas palabras:
 
-Si contesta «no sé», empieza por ordenar pendientes: es lo que sirve a casi todos. Nada más. La experiencia con IA, a qué se dedica y cómo prefiere las respuestas se ven en la tarea. Lo que le ha fallado antes se pregunta después de la tarea (Bloque 2).
+> Queremos que esto sea lo más a tu medida posible. ¿Cómo prefieres contestar? Escribe solo el número:
+> 1. Escribiendo, con mis palabras
+> 2. Dictando (si tu teclado o tu app tienen micrófono)
+> 3. Rápido: dame opciones y elijo
+
+Con 1 o 2, las preguntas 2 a 5 van abiertas, cada una con un ejemplo de respuesta; con 2, dile que puede hablar largo y en desorden. Con 3, van con opciones numeradas.
+
+**Pregunta 2 · cómo aprende.** «Cuando arrancas algo nuevo, ¿qué haces primero?» Opciones: leo las instrucciones / le pico y aprendo en el camino / le pregunto a alguien / busco un video. *Define cuánta explicación das y el formato de su presentación.*
+
+**Pregunta 3 · cómo usa la IA.** «¿Cuándo fue la última vez que la IA te ahorró tiempo de verdad? ¿En qué?» Opciones: nunca la he usado / de vez en cuando, para preguntas / la uso diario en mi trabajo / ya automatizo o programo con ella. *Define su nivel. Si nunca la ha usado, la siguiente línea lo dice sin juicio: «Perfecto, empezamos desde cero.»*
+
+**Pregunta 4 · qué le quita tiempo.** «¿Qué parte de tu semana no quisieras volver a hacer nunca?» Opciones: perseguir pendientes y acordarme de todo / escribir correos, avisos o reportes / darle vueltas a decisiones / buscar o explicar información. *De aquí sale la tarea que le propones.*
+
+**Pregunta 5 · qué le desespera.** «Cuando alguien te explica algo, ¿qué te desespera?» Opciones: que le dé vueltas / que no ponga ejemplos / que me lo diga todo de golpe / que me hable técnico. *Define cómo le hablas desde ya: aplícalo en el siguiente mensaje sin anunciarlo.*
+
+**Propón la tarea.** En el mensaje después de la pregunta 5, una línea de qué entendiste de cómo trabaja (sin adular), y la tarea que recomiendas según la pregunta 4, primero y marcada:
+
+> Por lo que me contaste, empezaría por **<la recomendada>**. Escribe el número:
+> 1. <la recomendada> (recomendada)
+> 2. <otra de las cuatro>
+> 3. <otra>
+> 4. <otra>
+
+Las cuatro tareas: ordenar mis pendientes · escribir más rápido y mejor (correos, avisos, documentos) · decidir algo difícil · sacarle más provecho a la IA, o aprender un tema. Pregunta 4 → recomendada: perseguir pendientes → ordenar; escribir → escribir mejor; decisiones → decidir; información → aprender. Si contestó abierto, usa la más cercana a lo que dijo (un reporte o un correo → escribir mejor). Si no está claro, recomienda ordenar pendientes: es lo que sirve a casi todos. Lo que le ha fallado antes se pregunta después de la tarea (Bloque 2).
 
 ## Bloque 2 · Tu primera tarea
 
@@ -68,7 +89,7 @@ Con su respuesta, haz una tarea real, ahora. El mensaje que arranca la tarea sie
 | Decidir | Una decisión que trae dando vueltas | «ayúdame a decidir» |
 | Sacarle provecho o aprender | Si dijo «sacarle más provecho a la IA»: dos o tres cosas de su día que la IA le puede hacer, y hacen una ahí mismo. Si es un tema: explicado a su nivel. Si no se le ocurre: algo de su trabajo que le cueste explicar / algo que leyó o escuchó esta semana | Ninguna: se pide directo («explícame…») |
 
-Fíjate en cómo trabaja: si escribe largo o corto, si dicta, si pide ejemplos, a qué se dedica y cuánta experiencia tiene con IA (nunca la ha usado / de vez en cuando / diario / ya automatiza o programa). Si al final no lo puedes saber, no lo preguntes: trátala como «de vez en cuando» (ruta corta, sin recorrido hoy).
+Fíjate en cómo trabaja: si escribe largo o corto, si pide ejemplos y a qué se dedica. Su experiencia con IA es la de la pregunta 3; si no la contestó, trátala como «de vez en cuando» (ruta corta, sin recorrido hoy).
 
 Al terminar pregunta: ¿te sirvió? me sirvió / a medias / no me sirvió. Si no sirvió, pregunta qué faltó y arréglalo. **Máximo dos intentos:** si al segundo sigue sin servir, dilo sin rodeos («hoy no lo resolví como querías»), anótalo en `## Ajustes` del progreso y sigue al perfil; no la retengas en un tercer intento. La palabra «skill» ya se explicó al empezar: no des otra vez la mini-lección «Skill».
 
@@ -85,11 +106,13 @@ Arma un borrador de `~/thw/memoria.md` con lo que contestó y lo que viste en la
 
 ## Quién soy
 - AAAA-MM-DD · <a qué se dedica, en 1-2 líneas, deducido de la tarea>
-- AAAA-MM-DD · Quiero resolver: <su respuesta del Bloque 1>
-- AAAA-MM-DD · Cómo uso la IA: <lo que viste en la tarea>
+- AAAA-MM-DD · Quiero resolver: <la tarea que eligió> · me quita tiempo: <pregunta 4>
+- AAAA-MM-DD · Cómo uso la IA: <pregunta 3>
+- AAAA-MM-DD · Cómo aprendo: <pregunta 2>
 
 ## Reglas
-- AAAA-MM-DD · Respuestas: <cortas / explicadas / con ejemplos, según la tarea> · forma: <escribe / dicta / listas>
+- AAAA-MM-DD · Respuestas: <cortas / explicadas / con ejemplos, según la tarea> · forma: <pregunta 1: escribe / dicta / opciones>
+- AAAA-MM-DD · Evita: <pregunta 5>
 - AAAA-MM-DD · Ojo con: <lo que le ha fallado antes>
 
 ## Decisiones vigentes
@@ -98,7 +121,7 @@ Arma un borrador de `~/thw/memoria.md` con lo que contestó y lo que viste en la
 - AAAA-MM-DD · <lo que quedó abierto de su primera tarea, si algo>
 ```
 
-En un mensaje enséñalo corto, en 4 renglones (quién eres, qué quieres resolver, cómo te gusta trabajar, ojo con). A la persona llámalo «tu perfil»; el archivo es su memoria. En el siguiente haz **una sola pregunta**: «¿Lo guardo? Se crea una carpeta en tu computadora, `/Users/<su usuario>/thw` (thw = The Helix Way, el nombre de este kit), ordenada como marca The Helix Way: tu perfil, tu ruta, una nota de lo de hoy y los lugares para tus proyectos, áreas y biblioteca. Vive en tu computadora; al abrir cada conversación se lo paso a Claude, igual que lo que tú escribes.» Opciones: guardar / cambiar algo antes / no guardar. Antes de crearla avisa: «Te pueden salir unos cuadros pidiendo permiso para crear la carpeta y guardar estos archivos: elige Sí en cada uno.»
+En un mensaje enséñalo corto, en 5 renglones (quién eres, qué quieres resolver, cómo aprendes, cómo te gusta que te hablen, ojo con). A la persona llámalo «tu perfil»; el archivo es su memoria. En el siguiente haz **una sola pregunta**: «¿Lo guardo? Se crea una carpeta en tu computadora, `/Users/<su usuario>/thw` (thw = The Helix Way, el nombre de este kit), ordenada como marca The Helix Way: tu perfil, tu ruta, una nota de lo de hoy y los lugares para tus proyectos, áreas y biblioteca. Vive en tu computadora; al abrir cada conversación se lo paso a Claude, igual que lo que tú escribes.» Opciones: guardar / cambiar algo antes / no guardar. Antes de crearla avisa: «Te pueden salir unos cuadros pidiendo permiso para crear la carpeta y guardar estos archivos: elige Sí en cada uno.»
 
 - **Guardar:** ese «sí» cubre todo lo de esta bienvenida (perfil, ruta, notas de aprendizajes y la entrada de hoy en `~/thw/bitacora/AAAA-MM-DD.md`, con el formato de `wrap-it-up`: qué quedó, qué falta y dónde retomar; si su tarea fue ordenar pendientes, ahí va su lista, porque `buenos-dias` lee la última entrada de la bitácora; sin nombres de otras personas ni montos: escribe «cliente», «proveedor», «[monto]»). Guarda `progreso.md` junto con el perfil, como «a medias (bloque 3)», para que la ruta no se pierda si se va antes del Bloque 5. Crea la carpeta completa del Paso 1 de `thw:setup` en una sola vez: copia los archivos base de `estructura/` (carpeta `skills/setup` del plugin; `memoria.md` ya con lo de la persona) y crea las carpetas vacías con **un solo comando** (Mac: `mkdir -p ~/thw/{memoria,bitacora,areas,proyectos,pedidos,aprendizajes,reglas,inbox,archivo} ~/thw/biblioteca/{prompts,plantillas,marca-y-diseno,datos-publicos,estudios,normativa,lecturas}`; Windows: el equivalente con `New-Item -ItemType Directory -Force`). Si ese comando no se permite, sigue sin él: las carpetas nacen cuando se guarde el primer archivo en cada una. No ofrezcas git aquí. No vuelvas a pedir permiso por cada archivo. Si la carpeta ya existe, no muevas ni borres nada.
 - **Cambiar algo:** corrige y vuelve a enseñar el perfil con la misma pregunta.
@@ -155,7 +178,7 @@ Escribe `~/thw/progreso.md` (entra en el «sí» de la carpeta). Si ya existe, c
 - Parada: <0 a 7>
 ```
 
-Los pasos salen de lo que quiere resolver. El paso 1 ya lo hizo hoy: va marcado. El paso 2 es repetir mañana lo mismo con algo nuevo suyo (la misma receta, o el mismo pedido directo), en versión de un minuto: «solo tus 3 pendientes de hoy», «un solo mensaje corto», «una decisión chica», «un tema en 3 líneas». La repetición es el hábito; lo chico hace que sí pase. Si la tarea de hoy no sirvió tras dos intentos, el paso 2 no la repite: toma otra de las cuatro opciones del Bloque 1, la más cercana a lo que pidió. Lleva siempre su ancla, el momento del día en que lo hará («mañana, al abrir Claude por la mañana»). El paso 3 es el skill nuevo, y `wrap-it-up` va como paso 4:
+Los pasos salen de lo que quiere resolver. El paso 1 ya lo hizo hoy: va marcado. El paso 2 es repetir mañana lo mismo con algo nuevo suyo (la misma receta, o el mismo pedido directo), en versión de un minuto: «solo tus 3 pendientes de hoy», «un solo mensaje corto», «una decisión chica», «un tema en 3 líneas». La repetición es el hábito; lo chico hace que sí pase. Si la tarea de hoy no sirvió tras dos intentos, el paso 2 no la repite: toma otra de las cuatro tareas del Bloque 1, la más cercana a lo que pidió. Lleva siempre su ancla, el momento del día en que lo hará («mañana, al abrir Claude por la mañana»). El paso 3 es el skill nuevo, y `wrap-it-up` va como paso 4:
 
 - **Ordenar pendientes:** `buenos-dias` (hecho) → `buenos-dias` mañana → `aterrizar` → `wrap-it-up`.
 - **Escribir mejor:** mejorar un texto directo (hecho) → otro texto pendiente mañana («mejora este texto») → `descargar` (para cuando no sabes cómo pedir algo) → `wrap-it-up`.
@@ -166,6 +189,23 @@ Ajustes según lo que viste y contestó:
 
 - **Le ha fallado «dejo de usar las apps» o nunca ha usado IA (ruta corta):** en `## Siguientes pasos` solo van los pasos 1 y 2; los pasos 3 y 4 y el recorrido se escriben en `## Después` y no se mencionan hoy. Cuando marque el paso 2, el aviso al abrir Claude le ofrece el primero de `## Después`, una vez.
 - **Ya automatiza o programa:** cambia el paso 3 por `flow-entregables` y menciona que `superpowers` se instala con «instala extras».
+
+## Tu presentación de The Helix Way
+
+Se ofrece en el mensaje 3 del cierre, solo si guardó su carpeta. Unos 10 minutos. Hace dos cosas a la vez: entiende el método y aprende a pedir una presentación. Si dice «luego», va a `## Después` de `progreso.md` como «[ ] Tu presentación de The Helix Way («bienvenida», 10 min)».
+
+1. **Di la receta antes de usarla:** «Para esto uso la receta «hazme una presentación». La próxima vez la escribes tú, para lo que quieras presentar.» Sigue el skill `thw:creating-presentations` y luego `thw:html-presentations`, en versión corta: sin portadas de estilo para elegir y sin más preguntas que las de aquí. Lo demás de esos skills sí aplica.
+2. **Una pregunta:** «¿Para quién es?» Opciones: para mí, para entenderlo / para explicárselo a alguien de mi trabajo o mi casa. Cambia el tono, no el contenido.
+3. **Enséñale el guion** en una lista de 6 láminas y pide un solo «sí» o un cambio. Cada título es una frase con la idea, no una etiqueta («Pides bien, ves, decides y automatizas»). Total: 8 láminas, con portada y una final con su siguiente paso. Los ejemplos salen de sus cinco respuestas y de su tarea de hoy, nunca genéricos:
+   1. Qué es: un método para trabajar con IA; hábitos, no una herramienta.
+   2. Las 4 etapas: pedir, visualizar, decidir, automatizar. Ejemplo: lo que hicieron hoy.
+   3. El mapa de tu trabajo: área → iniciativa → proyecto → tarea (de `ontologia.md`, carpeta `skills/setup/estructura` del plugin). Una tarjeta por pieza, como catálogo: nombre, qué es, cuánto dura y un ejemplo suyo (sale de la pregunta 4). Cuánto dura: área, no termina; iniciativa, hasta su fecha (meses); proyecto, semanas, con inicio y fin; tarea, se hace en un día o menos.
+   4. Dónde vive cada cosa: tu carpeta, tus proyectos, Claude.
+   5. Los niveles: Responde → Recuerda → Actúa; en cuál va hoy.
+   6. Tu siguiente paso: el paso 2 de su ruta (con «le pico», aquí va también el reto de un minuto).
+4. **El formato sale de la pregunta 2:** «leo instrucciones» → más texto por lámina; «le pico» → poco texto y un reto de un minuto en la lámina final; «busco un video» → avanza sola (6 a 8 segundos por lámina, con pausa al hacer clic); «le pregunto a alguien» → avanza con clic y tú la narras en el chat, una lámina por mensaje.
+5. **Guárdala y ábrela:** `~/thw/biblioteca/lecturas/the-helix-way.html` (entra en el «sí» de la carpeta). Ábrela con un comando (Mac: `open`; Windows: `start`); antes avisa que saldrá un cuadro de permiso. Si el comando no se permite, dale la ruta completa para abrirla con doble clic.
+6. **Cierra en dos líneas:** qué aprendió («ya sabes pedir una presentación: escribe «hazme una presentación» y di de qué») y su siguiente paso de la ruta. Anota en `## Aprendido`: «AAAA-MM-DD · Presentaciones · extra». Si usa IA a diario, ofrece el recorrido: seguir ahora / mañana.
 
 ## Recorrido · segunda parte
 
@@ -295,10 +335,10 @@ Tres mensajes seguidos. Los dos primeros sin esperar respuesta; el tercero termi
 **Mensaje 2** (máximo 3 líneas, una sola vez): ponle nombre a lo que acaba de pasar, con lo de hoy como ejemplo. «Eso que hicimos tiene nombre: The Helix Way. <Una línea: qué etapa usó hoy, p. ej. «pediste bien tu lista y decidiste tus 3 de hoy»>. Lo que lo hace distinto de un chat: mañana me acuerdo de ti y de tu paso.» Si quiere ver todo lo que puede hacer, que escriba «qué puedo hacer» (opcional; su siguiente paso sigue siendo el de su ruta). Sin venta. Si se despide o se va, no insistas.
 
 **Mensaje 3** (el último, para que quede a la vista): el texto para su propia alarma de calendario, sin preguntar hora (ella la pone; thw no programa nada): «Si quieres acordarte, pon esta alarma a la hora en que empiezas tu día: "Mañana · abrir Claude Code y escribir «<frase de su receta>»"» (o su pedido directo, si su ruta no usa receta). Y cierra con una pregunta, en lista numerada:
-1. Seguir 10 minutos más: <si usa IA a diario, el recorrido; si no, la misión 1 del método («siguiente misión»), que no instala nada>
+1. Seguir 10 minutos más: armamos tu presentación de The Helix Way y de paso aprendes a hacer presentaciones
 2. Ya por hoy
 
-Si elige 1, sigue ahí mismo. Si elige 2 o no contesta, termina sin insistir.
+Si elige 1, sigue con «Tu presentación de The Helix Way». Si elige 2 o no contesta, termina sin insistir; la presentación queda en `## Después`.
 
 ## Aprendizajes
 
