@@ -17,7 +17,7 @@ Orden del trabajo: área → iniciativa → proyecto → tarea.
 - **Qué es:** una meta con número y fecha: de cuánto a cuánto, para cuándo.
 - **Cuánto dura:** meses, hasta su fecha.
 - **Vive en:** `ontologia.md`.
-- **Se conecta con:** cuelga de un área; la persiguen uno o más proyectos.
+- **Se conecta con:** cuelga de un área; la trabajan uno o más proyectos.
 - **Ejemplo:** Subir clientes activos de 20 a 30 para junio.
 
 ### Proyecto
@@ -65,7 +65,7 @@ Orden del trabajo: área → iniciativa → proyecto → tarea.
 - **Ejemplo:** «18-dic: armé el reporte; falta el dato de ventas».
 
 ### Biblioteca
-- **Qué es:** la repisa de tus recursos, en 7 tipos.
+- **Qué es:** donde guardas tus recursos, en 7 tipos.
 - **Cuánto dura:** no termina.
 - **Vive en:** `biblioteca/`, con su lista en `indice.md`.
 - **Se conecta con:** guarda recursos; Claude la busca antes de pedirte algo.
