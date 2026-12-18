@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Catálogo de piezas de The Helix Way. Mismo contenido que catalogo.md: si cambias una ficha, cambia las dos. Look Helix «Consola». -->
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo · The Helix Way</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121316;--mod:#1d1e22;--bd:#34353b;--tx:#f1f1f3;--mut:#a3a4ad;--solar:#FFD600;--gold:#f5c451;--blue:#7d9cf0;
+--display:"Big Shoulders","Instrument Sans",system-ui,sans-serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font-family:var(--sans);font-size:17px;line-height:1.45;padding:clamp(20px,4vw,44px)}
+.wrap{max-width:1180px;margin:0 auto}
+header{display:flex;align-items:center;gap:18px;margin-bottom:28px}
+header svg{width:56px;height:64px}
+header b{font-family:"Helvetica Neue",Arial,sans-serif;display:block}
+header span{color:var(--mut);font-size:15px}
+h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(48px,8vw,88px);line-height:.95;margin-bottom:18px}
+.k{color:var(--solar)}
+.orden{color:var(--mut);margin-bottom:26px}
+.orden b{color:var(--tx)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.bar button{font:inherit;font-size:15px;font-weight:600;background:var(--mod);color:var(--tx);border:1px solid var(--bd);border-radius:999px;padding:8px 16px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--solar);color:#121316;border-color:var(--solar)}
+.bar input{font:inherit;font-size:15px;flex:1;min-width:180px;background:var(--mod);color:var(--tx);border:1px solid var(--bd);border-radius:999px;padding:8px 16px}
+.bar :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.ficha{background:var(--mod);border:1px solid var(--bd);border-top:3px solid var(--solar);border-radius:10px;padding:22px}
+.ficha .tag{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.ficha h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:40px;line-height:1;margin:6px 0 14px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+dt{color:var(--mut);font-size:14px;padding-top:2px;white-space:nowrap}
+dd{font-size:16px;min-width:0;overflow-wrap:anywhere}
+dt:last-of-type{color:var(--gold)}
+code{font-family:inherit;color:var(--gold)}
+.vacio{color:var(--mut);display:none;margin-top:12px}
+@media print{.bar{display:none}.ficha{break-inside:avoid}}
+</style></head><body><div class="wrap">
+<svg width="0" height="0" style="position:absolute"><symbol id="mk" viewBox="0 0 390 440"><g transform="translate(0,440) scale(0.1,-0.1)" fill="#FFD600"><path d="M1415 4139 l-430 -260 -485 -292 -485 -291 -7 -11 -8 -10 3 -1055 2 -1055 45 -28 45 -28 395 -236 395 -235 526 -314 527 -313 9 -3 10 -3 229 135 229 134 455 271 455 271 281 168 282 167 5 27 5 26 0 1042 1 1043 -13 11 -14 10 -283 171 -284 171 -535 321 -535 320 -87 54 -88 53 -107 -1 -108 -1 -430 -259z m984 -254 l401 -240 0 -657 0 -658 -847 2 -848 3 0 648 0 649 5 8 5 8 419 251 418 250 23 -12 22 -12 402 -240z m1039 -625 l191 -115 1 -917 0 -917 -276 -165 -275 -166 -10 0 -9 0 0 1243 0 1244 6 6 6 5 87 -51 88 -52 191 -115z m-2598 -1030 l0 -1240 -9 0 -9 0 -273 163 -274 164 -3 909 -2 909 277 167 278 167 8 1 7 0 0 -1240z m1960 -793 l0 -624 -417 -248 -416 -248 -12 0 -11 0 -400 238 -399 238 -20 12 -20 12 -2 574 -2 574 5 48 6 47 844 0 844 0 0 -623z"/></g></symbol></svg>
+<header><svg><use href="#mk"/></svg><div><b>The Helix Way</b><span>Catálogo de piezas</span></div></header>
+<h1>Las <span class="k">piezas</span></h1>
+<p class="orden">Orden del trabajo: <b>área → iniciativa → proyecto → tarea</b>.</p>
+<div class="bar" role="toolbar" aria-label="Filtrar fichas">
+<button aria-pressed="true" data-f="todo">Todo</button><button aria-pressed="false" data-f="trabajo">Tu trabajo</button><button aria-pressed="false" data-f="carpeta">Tu carpeta</button>
+<input type="search" placeholder="Buscar: proyecto, memoria…" aria-label="Buscar ficha">
+</div>
+<div class="grid">
+<article class="ficha" data-g="trabajo" data-t="área lo que cuidas siempre, en tu vida o tu trabajo. no termina. `ontologia.md` y `areas/&lt;área&gt;/`. tiene iniciativas. clientes. salud."><div class="tag">Tu trabajo</div><h3>Área</h3><dl><dt>Qué es</dt><dd>lo que cuidas siempre, en tu vida o tu trabajo.</dd><dt>Cuánto dura</dt><dd>no termina.</dd><dt>Vive en</dt><dd><code>ontologia.md</code> y <code>areas/&lt;área&gt;/</code>.</dd><dt>Se conecta con</dt><dd>tiene iniciativas.</dd><dt>Ejemplo</dt><dd>Clientes. Salud.</dd></dl></article>
+<article class="ficha" data-g="trabajo" data-t="iniciativa una meta con número y fecha: de cuánto a cuánto, para cuándo. meses, hasta su fecha. `ontologia.md`. cuelga de un área; la persiguen uno o más proyectos. subir clientes activos de 20 a 30 para junio."><div class="tag">Tu trabajo</div><h3>Iniciativa</h3><dl><dt>Qué es</dt><dd>una meta con número y fecha: de cuánto a cuánto, para cuándo.</dd><dt>Cuánto dura</dt><dd>meses, hasta su fecha.</dd><dt>Vive en</dt><dd><code>ontologia.md</code>.</dd><dt>Se conecta con</dt><dd>cuelga de un área; la persiguen uno o más proyectos.</dd><dt>Ejemplo</dt><dd>Subir clientes activos de 20 a 30 para junio.</dd></dl></article>
+<article class="ficha" data-g="trabajo" data-t="proyecto trabajo con inicio, fin y un dueño. semanas. `proyectos/&lt;nombre&gt;/proyecto.md`. sirve a una iniciativa; tiene tareas y entregables. reporte semanal automático."><div class="tag">Tu trabajo</div><h3>Proyecto</h3><dl><dt>Qué es</dt><dd>trabajo con inicio, fin y un dueño.</dd><dt>Cuánto dura</dt><dd>semanas.</dd><dt>Vive en</dt><dd><code>proyectos/&lt;nombre&gt;/proyecto.md</code>.</dd><dt>Se conecta con</dt><dd>sirve a una iniciativa; tiene tareas y entregables.</dd><dt>Ejemplo</dt><dd>Reporte semanal automático.</dd></dl></article>
+<article class="ficha" data-g="trabajo" data-t="tarea algo que se puede hacer ya. un día o menos. `tablero.md`, o en linear si lo usas. es parte de un proyecto; si no tiene, va a `inbox/`. mandar el reporte del lunes."><div class="tag">Tu trabajo</div><h3>Tarea</h3><dl><dt>Qué es</dt><dd>algo que se puede hacer ya.</dd><dt>Cuánto dura</dt><dd>un día o menos.</dd><dt>Vive en</dt><dd><code>tablero.md</code>, o en Linear si lo usas.</dd><dt>Se conecta con</dt><dd>es parte de un proyecto; si no tiene, va a <code>inbox/</code>.</dd><dt>Ejemplo</dt><dd>Mandar el reporte del lunes.</dd></dl></article>
+<article class="ficha" data-g="trabajo" data-t="entregable lo que un proyecto produce y se puede ver. se queda; cuando ya no sirve, va a `archivo/`. `proyectos/&lt;nombre&gt;/entregables/`. cierra un proyecto; casi siempre lo hace un skill. el reporte de la semana en pdf."><div class="tag">Tu trabajo</div><h3>Entregable</h3><dl><dt>Qué es</dt><dd>lo que un proyecto produce y se puede ver.</dd><dt>Cuánto dura</dt><dd>se queda; cuando ya no sirve, va a <code>archivo/</code>.</dd><dt>Vive en</dt><dd><code>proyectos/&lt;nombre&gt;/entregables/</code>.</dd><dt>Se conecta con</dt><dd>cierra un proyecto; casi siempre lo hace un skill.</dd><dt>Ejemplo</dt><dd>El reporte de la semana en PDF.</dd></dl></article>
+<article class="ficha" data-g="trabajo" data-t="recurso algo de otra persona, o que sirve en más de un proyecto. mientras siga vigente. `biblioteca/&lt;tipo&gt;/`, con su fila en `biblioteca/indice.md`. lo usan varios proyectos; se guarda en la biblioteca. tu plantilla de cotización."><div class="tag">Tu trabajo</div><h3>Recurso</h3><dl><dt>Qué es</dt><dd>algo de otra persona, o que sirve en más de un proyecto.</dd><dt>Cuánto dura</dt><dd>mientras siga vigente.</dd><dt>Vive en</dt><dd><code>biblioteca/&lt;tipo&gt;/</code>, con su fila en <code>biblioteca/indice.md</code>.</dd><dt>Se conecta con</dt><dd>lo usan varios proyectos; se guarda en la biblioteca.</dd><dt>Ejemplo</dt><dd>Tu plantilla de cotización.</dd></dl></article>
+<article class="ficha" data-g="carpeta" data-t="memoria lo que la ia sabe de ti al empezar. máximo 30 líneas, cada una con fecha. cada línea, hasta que deja de ser cierta; entonces pasa a `memoria-archivo.md`. `memoria.md`; el detalle por tema, en `memoria/`. claude la lee al abrir cada conversación. «prefiero respuestas cortas, con opciones»."><div class="tag">Tu carpeta</div><h3>Memoria</h3><dl><dt>Qué es</dt><dd>lo que la IA sabe de ti al empezar. Máximo 30 líneas, cada una con fecha.</dd><dt>Cuánto dura</dt><dd>cada línea, hasta que deja de ser cierta; entonces pasa a <code>memoria-archivo.md</code>.</dd><dt>Vive en</dt><dd><code>memoria.md</code>; el detalle por tema, en <code>memoria/</code>.</dd><dt>Se conecta con</dt><dd>Claude la lee al abrir cada conversación.</dd><dt>Ejemplo</dt><dd>«Prefiero respuestas cortas, con opciones».</dd></dl></article>
+<article class="ficha" data-g="carpeta" data-t="bitácora lo que pasó y por qué. solo crece; nada se borra. `bitacora/` y `proyectos/&lt;nombre&gt;/bitacora.md`. una entrada por sesión y una por semana. «18-dic: armé el reporte; falta el dato de ventas»."><div class="tag">Tu carpeta</div><h3>Bitácora</h3><dl><dt>Qué es</dt><dd>lo que pasó y por qué.</dd><dt>Cuánto dura</dt><dd>solo crece; nada se borra.</dd><dt>Vive en</dt><dd><code>bitacora/</code> y <code>proyectos/&lt;nombre&gt;/bitacora.md</code>.</dd><dt>Se conecta con</dt><dd>una entrada por sesión y una por semana.</dd><dt>Ejemplo</dt><dd>«18-dic: armé el reporte; falta el dato de ventas».</dd></dl></article>
+<article class="ficha" data-g="carpeta" data-t="biblioteca la repisa de tus recursos, en 7 tipos. no termina. `biblioteca/`, con su lista en `indice.md`. guarda recursos; claude la busca antes de pedirte algo. `biblioteca/lecturas/the-helix-way.html`."><div class="tag">Tu carpeta</div><h3>Biblioteca</h3><dl><dt>Qué es</dt><dd>la repisa de tus recursos, en 7 tipos.</dd><dt>Cuánto dura</dt><dd>no termina.</dd><dt>Vive en</dt><dd><code>biblioteca/</code>, con su lista en <code>indice.md</code>.</dd><dt>Se conecta con</dt><dd>guarda recursos; Claude la busca antes de pedirte algo.</dd><dt>Ejemplo</dt><dd><code>biblioteca/lecturas/the-helix-way.html</code>.</dd></dl></article>
+<article class="ficha" data-g="carpeta" data-t="receta un pedido que guardaste con nombre para repetirlo igual. mientras lo uses. `pedidos/`. claude la sigue cuando la nombras. «hazme el reporte de la semana»."><div class="tag">Tu carpeta</div><h3>Receta</h3><dl><dt>Qué es</dt><dd>un pedido que guardaste con nombre para repetirlo igual.</dd><dt>Cuánto dura</dt><dd>mientras lo uses.</dd><dt>Vive en</dt><dd><code>pedidos/</code>.</dd><dt>Se conecta con</dt><dd>Claude la sigue cuando la nombras.</dd><dt>Ejemplo</dt><dd>«Hazme el reporte de la semana».</dd></dl></article>
+<article class="ficha" data-g="carpeta" data-t="skill una receta que claude sigue igual cada vez, con sus pasos y reglas. se queda y mejora con tus correcciones. el plugin; lo que aprende de ti, en `aprendizajes/`. produce entregables. «hazme una presentación»."><div class="tag">Tu carpeta</div><h3>Skill</h3><dl><dt>Qué es</dt><dd>una receta que Claude sigue igual cada vez, con sus pasos y reglas.</dd><dt>Cuánto dura</dt><dd>se queda y mejora con tus correcciones.</dd><dt>Vive en</dt><dd>el plugin; lo que aprende de ti, en <code>aprendizajes/</code>.</dd><dt>Se conecta con</dt><dd>produce entregables.</dd><dt>Ejemplo</dt><dd>«Hazme una presentación».</dd></dl></article>
+<article class="ficha" data-g="carpeta" data-t="nivel qué tanto hace la ia por ti: responde → recuerda → actúa. subes cuando ya cumples lo del nivel. `registro.md`. cambia lo que claude te ofrece. recuerda: claude ya lee tu carpeta al empezar."><div class="tag">Tu carpeta</div><h3>Nivel</h3><dl><dt>Qué es</dt><dd>qué tanto hace la IA por ti: Responde → Recuerda → Actúa.</dd><dt>Cuánto dura</dt><dd>subes cuando ya cumples lo del nivel.</dd><dt>Vive en</dt><dd><code>registro.md</code>.</dd><dt>Se conecta con</dt><dd>cambia lo que Claude te ofrece.</dd><dt>Ejemplo</dt><dd>Recuerda: Claude ya lee tu carpeta al empezar.</dd></dl></article>
+</div>
+<p class="vacio" id="vacio">Ninguna ficha tiene esa palabra.</p>
+</div>
+<script>
+(function(){var f='todo',q=document.querySelector('.bar input'),fichas=[].slice.call(document.querySelectorAll('.ficha'));
+function pinta(){var t=q.value.trim().toLowerCase(),n=0;fichas.forEach(function(el){var ok=(f==='todo'||el.dataset.g===f)&&(!t||el.dataset.t.indexOf(t)>-1);el.hidden=!ok;if(ok)n++});document.getElementById('vacio').style.display=n?'none':'block'}
+document.querySelectorAll('.bar button').forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;document.querySelectorAll('.bar button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});pinta()})});
+q.addEventListener('input',pinta)})();
+</script></body></html>
