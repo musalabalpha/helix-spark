@@ -7,6 +7,9 @@
   Cómo usarla: copia el archivo completo y cambia SOLO los textos marcados con «…»
   y las notas. No cambies colores, letras ni el script. Para que avance sola,
   pon data-auto="7" en <body> (segundos por lámina); sin él avanza con clic o flechas.
+  POCO TEXTO (Helix es poco texto): título de 2 a 5 palabras; en amarillo (.k) solo
+  1 o 2 palabras; línea de apoyo de 8 palabras como máximo; tarjeta: 3 a 5 palabras
+  y su ejemplo de 1 a 3. Lo que no cabe va en las notas, nunca en la lámina.
 -->
 <html lang="es">
 <head>
@@ -64,29 +67,28 @@ aside.notes{display:none}
 
 <!-- 1 · Portada -->
 <section class="slide">
- <div class="brand"><svg class="mark"><use href="#mk"/></svg><div><b>The Helix Way</b><br>…nombre… · …fecha…</div></div>
- <h1>Trabajar con IA<br><span class="k">…como hábito…</span></h1>
- <p class="lede">…Una línea: para quién es y qué se lleva.…</p>
+ <div class="brand"><svg class="mark"><use href="#mk"/></svg><div><b>The Helix Way</b><br>…nombre…</div></div>
+ <h1>Trabajar con IA,<br><span class="k">a diario</span></h1>
  <aside class="notes">…</aside>
 </section>
 
 <!-- 2 · Qué es -->
 <section class="slide">
  <div class="ey">Qué es</div>
- <h2>Un método, <span class="k">no una herramienta</span></h2>
- <p class="lede">…Hábitos para trabajar con IA, con un ejemplo suyo.…</p>
+ <h2>Hábitos, no <span class="k">herramientas</span></h2>
+ <p class="lede">…máx. 8 palabras, su ejemplo…</p>
  <aside class="notes">…</aside>
 </section>
 
 <!-- 3 · Las 4 etapas -->
 <section class="slide">
  <div class="ey">Las 4 etapas</div>
- <h2>Pides bien, ves, decides <span class="k">y automatizas</span></h2>
+ <h2>Cuatro <span class="k">pasos</span></h2>
  <ol class="steps">
-  <li><span>1</span><div><b>Pedir.</b> …lo que pidió hoy…</div></li>
-  <li><span>2</span><div><b>Visualizar.</b> …lo que vio…</div></li>
-  <li><span>3</span><div><b>Decidir.</b> …lo que eligió…</div></li>
-  <li><span>4</span><div><b>Automatizar.</b> …lo que podría correr solo…</div></li>
+  <li><span>1</span><div><b>Pedir</b> · …1–3 palabras…</div></li>
+  <li><span>2</span><div><b>Ver</b> · …1–3 palabras…</div></li>
+  <li><span>3</span><div><b>Decidir</b> · …1–3 palabras…</div></li>
+  <li><span>4</span><div><b>Automatizar</b> · …1–3 palabras…</div></li>
  </ol>
  <aside class="notes">…</aside>
 </section>
@@ -94,7 +96,7 @@ aside.notes{display:none}
 <!-- 4 · El mapa de tu trabajo (catálogo) -->
 <section class="slide">
  <div class="ey">El mapa de tu trabajo</div>
- <h2>Cuatro piezas, <span class="k">de grande a chica</span></h2>
+ <h2>Tu <span class="k">mapa</span></h2>
  <div class="grid g4">
   <div class="mod"><div class="tag">No termina</div><h3>Área</h3><p>Lo que cuidas siempre.</p><div class="ej"><b>Tuya:</b> …</div></div>
   <div class="mod"><div class="tag">Meses</div><h3>Iniciativa</h3><p>Una meta con fecha.</p><div class="ej"><b>Tuya:</b> …</div></div>
@@ -107,10 +109,10 @@ aside.notes{display:none}
 <!-- 5 · Dónde vive cada cosa -->
 <section class="slide">
  <div class="ey">Dónde vive cada cosa</div>
- <h2>Lo escrito <span class="k">no se olvida</span></h2>
+ <h2>Lo escrito <span class="k">queda</span></h2>
  <div class="grid g2">
-  <div class="mod"><div class="tag">Tu carpeta</div><h3>thw</h3><p>…perfil, ruta y notas del día…</p></div>
-  <div class="mod"><div class="tag">Claude</div><h3>Lee al abrir</h3><p>…mañana no empiezas de cero…</p></div>
+  <div class="mod"><div class="tag">Tu carpeta</div><h3>thw</h3><p>Tu perfil y tu ruta.</p></div>
+  <div class="mod"><div class="tag">Claude</div><h3>Lee al abrir</h3><p>Mañana no empiezas de cero.</p></div>
  </div>
  <aside class="notes">…</aside>
 </section>
@@ -120,9 +122,9 @@ aside.notes{display:none}
  <div class="ey">Los niveles</div>
  <h2>Hoy vas en <span class="k">…nivel…</span></h2>
  <div class="levels">
-  <div class="mod on"><div class="tag"><i class="led"></i>Nivel 1</div><h3>Responde</h3><p>…</p></div>
-  <div class="mod"><div class="tag"><i class="led off"></i>Nivel 2</div><h3>Recuerda</h3><p>…</p></div>
-  <div class="mod"><div class="tag"><i class="led off"></i>Nivel 3</div><h3>Actúa</h3><p>…</p></div>
+  <div class="mod on"><div class="tag"><i class="led"></i>Nivel 1</div><h3>Responde</h3><p>Le pides.</p></div>
+  <div class="mod"><div class="tag"><i class="led off"></i>Nivel 2</div><h3>Recuerda</h3><p>Lee tu carpeta.</p></div>
+  <div class="mod"><div class="tag"><i class="led off"></i>Nivel 3</div><h3>Actúa</h3><p>Lo hace solo.</p></div>
  </div>
  <aside class="notes">…</aside>
 </section>
@@ -130,8 +132,8 @@ aside.notes{display:none}
 <!-- 7 · Tu siguiente paso -->
 <section class="slide">
  <div class="ey">Mañana · <span class="lcd">…5 min…</span></div>
- <h2>Tu siguiente paso: <span class="k">…verbo + cosa…</span></h2>
- <p class="lede">…El paso 2 de su ruta, en una línea. Con «le pico», aquí va el reto de un minuto.…</p>
+ <h2><span class="k">…verbo…</span> …cosa…</h2>
+ <p class="lede">…máx. 8 palabras; con «le pico», el reto de un minuto…</p>
  <aside class="notes">…</aside>
 </section>
 
@@ -139,8 +141,7 @@ aside.notes{display:none}
 <section class="slide">
  <div class="cierre">
   <div class="ey">Ya sabes pedir una presentación</div>
-  <h2 style="margin:22px 0 30px">Escribe <span class="k">«hazme una presentación»</span></h2>
-  <p class="lede">…y di de qué. Tu carpeta guarda esta en biblioteca/lecturas.…</p>
+  <h2 style="margin:22px 0 0">«Hazme una <span class="k">presentación</span>»</h2>
  </div>
  <div class="brand"><svg class="mark" style="width:64px"><use href="#mk"/></svg><b>The Helix Way</b></div>
  <aside class="notes">…</aside>
