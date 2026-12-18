@@ -25,7 +25,7 @@ La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Clau
    /plugin install thw@helix-spark
    ```
 
-4. Abre una conversación nueva y escribe «bienvenida». Claude te pregunta qué quieres resolver, hace contigo una tarea real tuya, arma tu perfil y te deja tu siguiente paso para mañana. Tarda unos 15 minutos. Más adelante te ofrece un recorrido opcional de unos 30 minutos, que se puede partir en dos.
+4. Abre una conversación nueva y escribe «bienvenida». Claude te hace cinco preguntas cortas para conocerte, hace contigo una tarea real tuya, arma tu perfil y te deja tu siguiente paso para mañana. Tarda unos 15 minutos. Si quieres seguir, armas con Claude tu propia presentación de The Helix Way (unos 10 minutos) y de paso aprendes a hacer presentaciones. Más adelante te ofrece un recorrido opcional de unos 30 minutos, que se puede partir en dos.
 
 Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin marketplace add musalabalpha/helix-spark` y luego `claude plugin install thw@helix-spark`.
 
