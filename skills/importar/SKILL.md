@@ -101,7 +101,7 @@ Cierra en tres líneas: qué entró (con números), qué quedó pendiente de rev
 
 ## Cómo se conecta
 
-`importar` → `contexto` (si el perfil quedó corto) → elegir proyectos → `proyecto`
+`importar` → `contexto` (si el perfil quedó corto) → `elegir-proyectos`
 
 ## Cómo aprende este skill
 
