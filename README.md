@@ -1,6 +1,6 @@
 # helix-spark
 
-Plugin de Claude Code con **The Helix Way para uso personal**: 28 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
+Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
 
 Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada.
 
@@ -33,7 +33,7 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 
 **Actualizar:** `/plugin marketplace update helix-spark`. **Quitar:** `/plugin uninstall thw@helix-spark`.
 
-## Los 28 skills
+## Los 29 skills
 
 **Para el trabajo de todos los días**
 
@@ -42,6 +42,7 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 | «bienvenida» | Empieza aquí: te conoce, arma tu perfil y hace contigo tu primera tarea. |
 | «prepara mis herramientas» | Solo herramientas: carpeta `~/thw`, Obsidian, dictado y Linear. Paso por paso. |
 | «importa lo que tengo en Claude» | Ya usabas Claude: trae tu perfil, tus proyectos y lo que decidiste a tu carpeta. Solo agrega. |
+| «revisa mis proyectos importados» | Después de importar: eliges qué proyectos activas, juntas, pausas o archivas, y haces hoy el primer paso de uno. |
 | «arma mi contexto» | Que Claude te conozca: a qué te dedicas, tus proyectos, cómo llamas a las cosas. |
 | «descarga esta idea» | Traes una idea sin forma: te hace hasta 3 preguntas y la deja como un encargo claro. |
 | «hazme el prompt» | Necesitas un buen prompt, o tienes uno que no funciona. |
