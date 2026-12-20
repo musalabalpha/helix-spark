@@ -2,13 +2,9 @@
 
 Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pedir bien, decidir, aterrizar, presentar, cerrar el día y revisar si lo que hiciste sirvió.
 
-Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada.
-
-La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Claude te sugiere al final de su respuesta convertirlo en proyecto. Una vez por conversación, y si dices que no, no insiste.
-
 ## Instalar
 
-**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en Claude Code. Claude instala el plugin y empieza tu bienvenida.
+**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en la pestaña **Code** de la app de Claude (o en Codex). Te va a pedir permiso una vez para bajar thw de `github.com/musalabalpha/helix-spark`: di que sí; si el cuadro muestra otra dirección, di que no. Claude instala el plugin y empieza tu bienvenida.
 
 **Paso por paso:**
 
@@ -31,7 +27,13 @@ Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin market
 
 **En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
 
-**Actualizar:** `/plugin marketplace update helix-spark`. **Quitar:** `/plugin uninstall thw@helix-spark`.
+**Actualizar:** vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md); te dice qué versión quedó. A mano: `/plugin marketplace update helix-spark` y luego `/plugin update thw@helix-spark`. **Quitar:** `/plugin uninstall thw@helix-spark`.
+
+## Qué es y qué toca
+
+Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`, que en Windows corre con Git for Windows) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada.
+
+La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Claude te sugiere al final de su respuesta convertirlo en proyecto. Una vez por conversación, y si dices que no, no insiste.
 
 ## Los 29 skills
 
