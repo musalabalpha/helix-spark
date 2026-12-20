@@ -5,6 +5,8 @@ description: Úsalo cuando arrancas el día y tienes agenda, pendientes y correo
 
 # buenos-dias
 
+> **Si la carpeta en la que trabajas tiene `contexto.md` o `NOTAS.md`** (un proyecto armado con kit), lee y guarda ahí lo de ese proyecto: es lo que se carga al abrirlo. `~/thw/` queda para lo personal que no es de ese proyecto.
+
 ## Qué es
 
 Arranca el día: con tu agenda y tus pendientes, te devuelve **3 prioridades** y qué puedes **soltar, delegar o automatizar**. Es el espejo de `wrap-it-up`: ese cierra el día en la noche, este lo abre en la mañana.

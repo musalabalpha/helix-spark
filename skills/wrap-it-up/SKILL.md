@@ -5,6 +5,8 @@ description: Úsalo cuando terminas una sesión de trabajo y quieres poder retom
 
 # wrap-it-up
 
+> **Si la carpeta en la que trabajas tiene `contexto.md` o `NOTAS.md`** (un proyecto armado con kit), lee y guarda ahí lo de ese proyecto: es lo que se carga al abrirlo. `~/thw/` queda para lo personal que no es de ese proyecto.
+
 ## Qué es
 
 Guarda el estado del trabajo para que tú mañana (o Claude en otra sesión) arranques sin volver a contar la historia.

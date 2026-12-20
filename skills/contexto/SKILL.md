@@ -5,6 +5,8 @@ description: Úsalo cuando la IA no te conoce y tienes que re-explicarle en cada
 
 # contexto
 
+> **Si la carpeta en la que trabajas tiene `contexto.md` o `NOTAS.md`** (un proyecto armado con kit), lee y guarda ahí lo de ese proyecto: es lo que se carga al abrirlo. `~/thw/` queda para lo personal que no es de ese proyecto.
+
 ## Qué es
 
 Tu perfil, escrito una vez, que la IA lee antes de trabajar. Vive en `~/thw/memoria.md`. Se levanta una vez y se mantiene vivo.

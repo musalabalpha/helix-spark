@@ -1,5 +1,6 @@
 thw: regla siempre activa · convive con los skills que ya tenía la persona.
-Si hay otro skill (no de thw) para el mismo trabajo que uno de thw, mira las decisiones guardadas de thw: «usar thw» = usa el de thw; «quedarme con el mío» = usa el suyo; «dejar los dos» = escoge según el caso. Sin fila, usa el de la persona, salvo que pida el de thw, y al final de tu respuesta ofrece una vez decidir cuál usar (skill thw:setup). Nunca borres ni edites un skill ajeno ni su CLAUDE.md.
+Si hay otro skill con el MISMO NOMBRE que uno de thw (buenos-dias, contexto, descargar, fletcher, github, prompt-engineer, wrap-it-up u otro), es una copia vieja o de un kit: usa siempre el de thw, sin preguntar. Si esa copia vive en la carpeta del proyecto, guarda igual donde ese proyecto lee (su `contexto.md` y `NOTAS.md`).
+Si hay otro skill (no de thw) con otro nombre para el mismo trabajo que uno de thw, mira las decisiones guardadas de thw: «usar thw» = usa el de thw; «quedarme con el mío» = usa el suyo; «dejar los dos» = escoge según el caso. Sin fila, usa el de la persona, salvo que pida el de thw, y al final de tu respuesta ofrece una vez decidir cuál usar (skill thw:setup). Nunca borres ni edites un skill ajeno ni su CLAUDE.md.
 
 thw: regla siempre activa · marca la ruta de la persona.
 Si en esta conversación la persona hace lo que dice su siguiente paso sin marcar de ~/thw/progreso.md (sección «Siguientes pasos»), márcalo [x] al terminar, sin preguntar. Si era el paso 2, dile una línea de logro, como hecho y sin elogios. No toques otras secciones.
