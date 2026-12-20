@@ -19,7 +19,7 @@ Si el entregable salió de `thw:flow-entregables`, su paso 3 ya acordó forma, a
 - **«Al nivel de X» o «lo mismo que con X»:** se audita el producto final (lo que ve el lector), no el plan ni el prompt; la R1 abre con la brecha medida contra X. Copia la receta que funcionó con X; no inventes otro proceso.
 - En qué aparato lo usa el lector (celular o computadora).
 - **Rondas previas:** revisa `auditorias/` junto al entregable. Si ya hay rondas del mismo tema, dilo y sigue desde la última.
-- **Compuerta de datos (obligatoria).** Fletcher pule; no sustituye datos que faltan. Lista todo lo que el entregable afirma como hecho (certificaciones, «fabricamos», «nuestro taller», años, cifras, plazos, clientes, fotos) y pregunta cuáles son ciertos **antes** de la R1. Lo falso se corrige o se quita primero: el tribunal califica lo que ve y no sabe qué es verdad. Con hechos faltantes, 1 o 2 rondas como máximo.
+- **Compuerta de datos (obligatoria).** Fletcher pule; no sustituye datos que faltan. Lista todo lo que el entregable afirma como hecho (certificaciones, «fabricamos», «nuestro taller», años, cifras, plazos, clientes, fotos) y pregunta cuáles son ciertos **antes** de la R1. Lo falso se corrige o se quita primero: el tribunal califica lo que ve y no sabe qué es verdad. Con hechos faltantes, 1 o 2 rondas como máximo; después, aunque esté bajo 85, pasa a las preguntas para ti del paso 7 (meseta) en vez de otra ronda.
 
 Si quieres mejorar otra cosa que el entregable nombrado, acláralo aquí. Sobre un método abstracto el loop optimiza para el juez.
 
@@ -62,7 +62,7 @@ Perfiles autorizados, con su marco y justificación. Cada hallazgo debe cambiar 
 <constraints>
 - Tono Fletcher dirigido al trabajo: frases cortas, sin insultos. Cada crítica termina en lo que exige.
 - Evidencia obligatoria: captura, archivo:línea o comando con salida real. Sin evidencia, no existe. No inventar estudios ni cifras.
-- Antes de medir detalles, haz la tarea más básica del lector real (ej.: pedir una cotización) y di si se puede.
+- Antes de medir detalles, haz la tarea más básica del lector real hasta antes de enviar (ej.: llenar la cotización sin mandarla) y di si se puede.
 - Separa lo planeado de lo medido: un «tarda 5 minutos» escrito en el texto no es una medición.
 - Lo que ya es élite se reconoce en una línea.
 - SOLO LECTURA fuera de la carpeta de la ronda: no editar, no correr scripts con efectos, no enviar mensajes ni escribir en servicios externos.
@@ -81,7 +81,7 @@ Respuesta final de máximo 20 líneas: ruta, calificaciones, top 3 y qué no se 
 Antes de escribir: ¿qué hallazgos se repiten entre maestros? ¿Cuál hace más daño al lector real? ¿Qué ya está a nivel élite?
 ```
 
-Repite «solo lectura» en el mensaje al agente, no solo en `PROMPT.md`: los agentes a veces corren cosas aunque se les prohíba en un archivo. Mientras el tribunal trabaja, no corras pruebas en el mismo servidor o puerto. Si lo auditado son instrucciones (un skill, un prompt), el tribunal califica el resultado de correrlas de verdad, no solo el texto.
+Repite «solo lectura» en el mensaje al agente, no solo en `PROMPT.md`: los agentes a veces corren cosas aunque se les prohíba en un archivo. Mientras el tribunal trabaja, no corras pruebas en el mismo servidor o puerto. Si lo auditado son instrucciones (un skill, un prompt), antes de la ronda el hilo principal las corre de verdad en un entorno aislado y el tribunal califica ese resultado, no solo el texto.
 
 ## Paso 5. Verificar al auditor y entregar
 - Reproduce las cifras y la evidencia del top 3 antes de actuar (mejor, los 10). Un «no existe» se prueba leyendo la sección completa, no buscando una palabra.
@@ -110,7 +110,7 @@ Agente nuevo, mismos perfiles, carpeta `-rN+1`. Cada ronda dice qué quedó sin 
 3. Si más de la mitad son de estructura (no detalles): propón 3 direcciones distintas maquetadas con datos reales y elige viendo capturas. Si son menos, rediseñar no mueve la nota.
 4. Si lo que falta solo se ve con uso real, propón eso: una persona real ve en un minuto lo que varias rondas no vieron.
 
-**Versión contra versión (desde R2).** Antes de re-auditar, comprueba que el arreglo mejoró el entregable. Los 5 votantes son agentes: van en la misma pregunta del paso 2.
+**Versión contra versión (desde R2).** Antes de re-auditar, comprueba que el arreglo mejoró el entregable. Los 5 votantes son agentes: pide su «sí» junto con los perfiles en la pregunta del paso 2.
 1. Prepara el par: la copia congelada y la versión arreglada, como A y B, sin fechas, autor, notas ni metadatos que digan cuál es nueva. Sortea qué es A para cada votante y guarda la clave en `CLAVE.json`, fuera de los paquetes; con 5 votantes, la nueva es A en 2 o 3.
 2. Lanza 5 agentes nuevos, en paralelo y solo lectura. Reciben lector, tarea y candados; no reciben «Ya sabido», notas, rondas ni bitácora. Cada uno elige A o B (sin empate), da su evidencia y dice qué empeoró en la ganadora.
 3. La nueva gana con 4 de 5 votos o más. Con menos, pausa la re-auditoría: di qué señalaron los votos en contra y pregunta si se corrige o se regresa. El agente nunca regresa la versión por su cuenta.

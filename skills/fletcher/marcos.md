@@ -8,7 +8,7 @@ Catálogo para armar revisores (paso 2). No es completo: agrega uno cuando lo us
 |---|---|---|
 | ¿Se entiende al llegar? | Steve Krug, *Don't Make Me Think* | Prueba del maletero, autoevidencia, escaneo, ruido |
 | ¿La historia lleva a actuar? | Donald Miller, *Building a StoryBrand* (SB7) | Héroe, problema, guía, plan, llamado a la acción, éxito |
-| ¿Confío para comprar? | Robert Cialdini, *Influence* | Autoridad, prueba social, simpatía, reciprocidad, compromiso, unidad |
+| ¿Confío para comprar? | Robert Cialdini, *Influence* (ed. ampliada; «unidad» viene de *Pre-Suasion*) | Autoridad, prueba social, simpatía, reciprocidad, compromiso, unidad |
 | ¿Funciona en el celular? | Luke Wroblewski, *Mobile First* | Prioridad en pantalla chica, zonas de toque |
 | ¿El formulario se llena sin batallar? | Luke Wroblewski, *Web Form Design*; Caroline Jarrett, *Forms that Work* | Etiquetas, campos, errores, botón, mensaje de éxito |
 | ¿Lo puede usar cualquiera? | Horton y Quesenbery, *A Web for Everyone* + WCAG 2.2 AA | Contraste, teclado, lector de pantalla |
