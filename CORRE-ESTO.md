@@ -1,24 +1,28 @@
 # Corre esto
 
-Abre Claude Code (la pestaña **Code** de la app de Claude) o Codex, copia este texto, pégalo y envíalo:
+Abre Claude Code (la pestaña **Code** de la app de Claude) o Codex. Te va a pedir permiso **una vez** para un comando que baja thw de `github.com/musalabalpha/helix-spark`: di que sí. Si el cuadro muestra otra dirección, di que no. En Windows sin Git puede pedirte uno más para instalar Git (lo necesita para recordarte mañana).
+
+Copia este texto, pégalo y envíalo:
 
 ```
 Instala o actualiza el plugin «thw» y empieza mi bienvenida. Hazlo tú, sin explicarme los comandos:
 
-1. Si eres Claude Code, corre: "${CLAUDE_CODE_EXECPATH:-claude}" plugin marketplace add musalabalpha/helix-spark
-   luego: "${CLAUDE_CODE_EXECPATH:-claude}" plugin marketplace update helix-spark
-   y luego: "${CLAUDE_CODE_EXECPATH:-claude}" plugin install thw@helix-spark && "${CLAUDE_CODE_EXECPATH:-claude}" plugin update thw@helix-spark
-2. Si eres Codex, corre: codex plugin marketplace add musalabalpha/helix-spark
-   luego: codex plugin marketplace upgrade helix-spark
-   y luego: codex plugin add thw@helix-spark
-   Si no encuentra codex, usa el que trae la app: find /Applications ~/Applications -maxdepth 6 -type f -name codex -path "*.app/*" 2>/dev/null
-3. Si un paso dice que ya estaba agregado o instalado, no es falla: sigue. Si un paso falla de verdad, dime en una línea qué pasó y cómo se arregla, y detente.
-4. Si pasaron, busca el archivo con: find ~/.claude/plugins "${CODEX_HOME:-$HOME/.codex}/plugins" -path "*thw*bienvenida/SKILL.md" -exec ls -t {} + 2>/dev/null | head -n 1 (si hay varias versiones, sale la más nueva)
-5. Lee ese archivo y síguelo desde su «Paso 0», aquí mismo, como si yo hubiera pedido la bienvenida.
+1. Antes de correr nada, dime solo esto: «Te voy a pedir permiso para un comando que baja thw de github.com/musalabalpha/helix-spark. Si el cuadro muestra otra dirección, di No.» Escribe en español la descripción de cada comando.
+2. Corre TODO en un solo comando, según dónde estés:
+   - Claude Code con bash (Mac, Linux o Windows con Git):
+     C="${CLAUDE_CODE_EXECPATH:-claude}"; "$C" plugin marketplace add musalabalpha/helix-spark; "$C" plugin marketplace update helix-spark; "$C" plugin install thw@helix-spark; "$C" plugin update thw@helix-spark; f=$(find ~/.claude/plugins -path "*thw*bienvenida/SKILL.md" -exec ls -t {} + 2>/dev/null | head -n 1); echo "SKILL=$f"; cat "$f"
+   - Claude Code con PowerShell (Windows sin Git):
+     $c=$env:CLAUDE_CODE_EXECPATH; if(-not $c){$c='claude'}; & $c plugin marketplace add musalabalpha/helix-spark; & $c plugin marketplace update helix-spark; & $c plugin install thw@helix-spark; & $c plugin update thw@helix-spark; $f=Get-ChildItem "$HOME\.claude\plugins" -Recurse -Filter SKILL.md | Where-Object FullName -like '*thw*bienvenida*' | Sort-Object LastWriteTime -Descending | Select-Object -First 1; "SKILL=$($f.FullName)"; Get-Content -Encoding UTF8 $f.FullName
+   - Codex:
+     codex plugin marketplace add musalabalpha/helix-spark; codex plugin marketplace upgrade helix-spark; codex plugin add thw@helix-spark; f=$(find "${CODEX_HOME:-$HOME/.codex}/plugins" -path "*thw*bienvenida/SKILL.md" -exec ls -t {} + 2>/dev/null | head -n 1); echo "SKILL=$f"; cat "$f"
+     Si no encuentra codex, usa el que trae la app: find /Applications ~/Applications -maxdepth 6 -type f -name codex -path "*.app/*" 2>/dev/null
+3. «Ya estaba agregado» o «ya instalado» no es falla: sigue. Si algo falla de verdad, dime en una línea qué pasó y qué hago, y detente. Si Codex dice que no puede escribir en su carpeta, dime: «Codex necesita permiso para instalar: cuando lo pida, elige permitir», y vuelve a correrlo.
+4. Si estás en Windows y no hay Git for Windows (no existe bash.exe), dime en una línea que thw lo necesita para recordarme mañana y, con mi sí, corre: winget install --id Git.Git -e --source winget
+5. El comando ya te mostró la bienvenida (después de «SKILL=»). Síguela desde su «Paso 0», aquí mismo, como si yo la hubiera pedido.
 
-Dime solo «Listo, ya quedó instalado» (o «actualizado») y empieza la bienvenida.
+Empieza con una sola línea: si «plugin install» dijo que ya estaba, «Listo, ya quedó actualizado (versión X)»; si no, «Listo, ya quedó instalado (versión X)». X es la versión que sale en la ruta de SKILL=.
 ```
 
-Te va a pedir permiso dos o tres veces para correr los comandos: di que sí. En un minuto queda instalado y empieza a preguntarte. **Si ya lo tenías, es el mismo texto:** lo actualiza a la versión nueva.
+En un minuto queda instalado y empieza a preguntarte. **Si ya lo tenías, es el mismo texto:** lo actualiza a la versión nueva.
 
 Si usas Codex: la próxima vez que lo abras verás «Hooks need review». Elige **Trust all and continue**. Así thw te reconoce al arrancar.
