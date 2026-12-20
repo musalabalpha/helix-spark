@@ -5,6 +5,8 @@ description: Úsalo cuando terminas una sesión de trabajo y quieres poder retom
 
 # wrap-it-up
 
+> **Proyecto de kit**: la carpeta en la que trabajas tiene un `contexto.md` que dice «Lo llena la skill `contexto`». Ahí el cierre va a `NOTAS.md` de esa carpeta: los mismos cuatro bloques, al final, con una línea `SIGUE:` que diga dónde retomar. No escribas también en `~/thw/bitacora/`.
+
 ## Qué es
 
 Guarda el estado del trabajo para que tú mañana (o Claude en otra sesión) arranques sin volver a contar la historia.

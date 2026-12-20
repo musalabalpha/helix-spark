@@ -5,6 +5,8 @@ description: Úsalo cuando arrancas el día y tienes agenda, pendientes y correo
 
 # buenos-dias
 
+> **Proyecto de kit**: la carpeta en la que trabajas tiene un `contexto.md` que dice «Lo llena la skill `contexto`». Ahí «dónde nos quedamos» sale de `NOTAS.md` de esa carpeta (su línea `SIGUE:`), no de `~/thw/bitacora/`. Lo demás de `~/thw/` úsalo solo si existe.
+
 ## Qué es
 
 Arranca el día: con tu agenda y tus pendientes, te devuelve **3 prioridades** y qué puedes **soltar, delegar o automatizar**. Es el espejo de `wrap-it-up`: ese cierra el día en la noche, este lo abre en la mañana.

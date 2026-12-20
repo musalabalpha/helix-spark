@@ -5,6 +5,8 @@ description: Úsalo cuando la IA no te conoce y tienes que re-explicarle en cada
 
 # contexto
 
+> **Proyecto de kit**: la carpeta en la que trabajas tiene un `contexto.md` que dice «Lo llena la skill `contexto`». Ahí haz las mismas preguntas pero guarda en ese `contexto.md` (es el que carga el proyecto al abrirlo) y no en `~/thw/memoria.md`. Fuera de esa carpeta no se verá: dilo en una línea.
+
 ## Qué es
 
 Tu perfil, escrito una vez, que la IA lee antes de trabajar. Vive en `~/thw/memoria.md`. Se levanta una vez y se mantiene vivo.

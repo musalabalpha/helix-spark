@@ -6,9 +6,9 @@ thw no borra nada de nadie. Detecta, pregunta y apaga solo con «sí», de forma
 
 Corre `sh "${CLAUDE_PLUGIN_ROOT}/skills/setup/skills-ajenos.sh"` (si la variable no existe, busca el script dentro de la carpeta del plugin thw). Cada línea trae origen, nombre, carpeta y descripción de un skill que no es de thw.
 
-Hay **choque** cuando un skill ajeno hace el mismo trabajo que uno de thw:
+Hay **choque** cuando un skill ajeno con otro nombre hace el mismo trabajo que uno de thw. Un skill con el mismo nombre que uno de thw no se pregunta: es copia vieja y gana el de thw (regla siempre activa); con el «sí» de la persona, muévelo a `skills-viejos/` junto a donde estaba.
 
-- mismo nombre (`wrap-it-up` y `thw:wrap-it-up`), o
+
 - nombre distinto pero la descripción dice lo mismo (un «cierre de sesión» frente a `thw:wrap-it-up`, «arranque del día» frente a `thw:buenos-dias`).
 
 Juzga por la descripción, no solo por el nombre. Ante la duda, no es choque. Si ya existe `~/thw/convivencia.md`, omite los skills que ya tienen fila: solo se pregunta por los nuevos. Lee también `~/.claude/CLAUDE.md` y el `CLAUDE.md` del proyecto si existen: anota las líneas que contradigan una regla de thw. No los edites.
