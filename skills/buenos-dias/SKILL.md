@@ -5,7 +5,7 @@ description: Úsalo cuando arrancas el día y tienes agenda, pendientes y correo
 
 # buenos-dias
 
-> **Si la carpeta en la que trabajas tiene `contexto.md` o `NOTAS.md`** (un proyecto armado con kit), lee y guarda ahí lo de ese proyecto: es lo que se carga al abrirlo. `~/thw/` queda para lo personal que no es de ese proyecto.
+> **Proyecto de kit**: la carpeta en la que trabajas tiene un `contexto.md` que dice «Lo llena la skill `contexto`». Ahí «dónde nos quedamos» sale de `NOTAS.md` de esa carpeta (su línea `SIGUE:`), no de `~/thw/bitacora/`. Lo demás de `~/thw/` úsalo solo si existe.
 
 ## Qué es
 

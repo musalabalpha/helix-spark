@@ -5,7 +5,7 @@ description: Úsalo cuando la IA no te conoce y tienes que re-explicarle en cada
 
 # contexto
 
-> **Si la carpeta en la que trabajas tiene `contexto.md` o `NOTAS.md`** (un proyecto armado con kit), lee y guarda ahí lo de ese proyecto: es lo que se carga al abrirlo. `~/thw/` queda para lo personal que no es de ese proyecto.
+> **Proyecto de kit**: la carpeta en la que trabajas tiene un `contexto.md` que dice «Lo llena la skill `contexto`». Ahí haz las mismas preguntas pero guarda en ese `contexto.md` (es el que carga el proyecto al abrirlo) y no en `~/thw/memoria.md`. Fuera de esa carpeta no se verá: dilo en una línea.
 
 ## Qué es
 
