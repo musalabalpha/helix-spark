@@ -29,7 +29,7 @@ Si `/plugin` no responde en tu app, abre la Terminal (en Windows, PowerShell) y 
 
 ### Actualizar
 
-Vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md): instala la versión que ahí aparece (hoy v1.14.5) y te dice cuál quedó.
+Vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md): instala la versión que ahí aparece (hoy v1.14.5) y te dice cuál quedó. A mano: `/plugin marketplace remove helix-spark` y luego los pasos 2 y 3 de arriba.
 
 ### Qué versión tengo
 
