@@ -30,6 +30,8 @@ P0="$PATH"; caso() (
     singit) solo; prog "$b";;
     macsingit) # Mac sin herramientas de desarrollo: git existe, pero solo imprime un aviso y sale con 1
       solo; prog "$b"; printf '#!/bin/sh\necho "xcode-select: error: No developer tools were found" >&2; exit 1\n' > "$H/bin/git"; chmod +x "$H/bin/git";;
+    gitroto) # git sale con 1 fuera de Mac: no debe hablar de un programa de Apple
+      solo; prog "$b"; printf '#!/bin/sh\nexit 1\n' > "$H/bin/git"; chmod +x "$H/bin/git"; rm "$H/bin/uname"; printf '#!/bin/sh\necho Linux\n' > "$H/bin/uname"; chmod +x "$H/bin/uname";;
     otracarpeta) export CLAUDE_CONFIG_DIR="$H/otra";;
     sinprograma) solo; export CLAUDE_CODE_EXECPATH=/no/existe; sed 's|find /Applications|find /no|' "$f" > "$l";;
   esac
@@ -40,6 +42,11 @@ P0="$PATH"; caso() (
   [ "$n" = "$5" ] || mal="$mal, plugin $n y esperaba $5"
   q=$("$b" plugin marketplace list 2>/dev/null | grep -c helix-spark); [ "$q" -gt 0 ] && q=1; [ "$q" = "$5" ] || mal="$mal, origen $q y esperaba $5"
   [ $3 = otracarpeta ] && { grep -q 'Read(~/thw' "$H/otra/settings.json" && [ ! -e "$H/.claude/settings.json" ] || mal="$mal, reglas en otra carpeta"; }
+  if [ $m-$3-$4 = claude-no-LISTO ]; then # las dos reglas, una vez cada una, aunque se corra dos veces
+    PATH="$PB" "$sh_" "$l" > "$H/salida2" 2>&1; grep -q 'ya estaban' "$H/salida2" || mal="$mal, la segunda vez no dijo «ya estaban»"
+    for g in 'Read(~/thw/' 'cache/helix-spark/thw/'; do [ "$(grep -cF "$g" "$H/.claude/settings.json")" = 1 ] || mal="$mal, regla $g mal"; done
+    [ -f "$H/.claude/settings.json.antes-de-thw" ] || mal="$mal, sin respaldo"
+  fi
   [ "$(cat "$H/thw/memoria.md")" = mio ] || mal="$mal, tocó ~/thw"
   [ $4 != LISTO ] && grep -q '^SKILL=' "$H/salida" && mal="$mal, mostró la bienvenida"
   [ $4 = LISTO ] && ! grep -q '^SKILL=' "$H/salida" && mal="$mal, faltó la bienvenida"
@@ -67,6 +74,9 @@ claude suelto macsingit mac 1 zsh
 claude nada sinred red 0 bash
 claude fijo sinred LISTO 1 bash
 claude fijo etiqueta version 1 bash
+claude suelto gitroto red 1 bash
+claude suelto gitroto red 1 zsh
+codex suelto gitroto red 1 bash
 claude nada singit git 0 bash
 claude nada otracarpeta LISTO 1 bash
 codex nada no LISTO 1 bash
