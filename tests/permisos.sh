@@ -38,6 +38,10 @@ for m in mac py ps; do
   caso "reglas solo en deny" '{"permissions":{"deny":["Read(~/thw/**)","Read(~/.claude/plugins/cache/helix-spark/thw/**)"]}}' $m
   caso "allow null" '{"permissions":{"allow":null},"x":1}' $m
 done
+# otra carpeta de configuración: las reglas caen ahí y no en ~/.claude
+for m in mac py ps; do H="$W/otra-$m"; mkdir -p "$H/cfg"
+  case $m in mac) HOME="$H" CLAUDE_CONFIG_DIR="$H/cfg" sh "$R/scripts/permisos.sh";; py) HOME="$H" CLAUDE_CONFIG_DIR="$H/cfg" sh -c 'uname(){ echo Linux; }; . "$0"' "$R/scripts/permisos.sh";; ps) HOME="$H" CLAUDE_CONFIG_DIR="$H/cfg" pwsh -NoProfile -File "$R/scripts/permisos.ps1";; esac >/dev/null
+  grep -qF "Read(/$H/cfg/plugins/cache/helix-spark/thw/**)" "$H/cfg/settings.json" && [ ! -e "$H/.claude" ] && echo "otra carpeta [$m]: ok" || echo "otra carpeta [$m]: MAL"; done
 # JSON roto: no se toca
 for m in mac py ps; do H="$W/roto-$m"; mkdir -p "$H/.claude"; printf '{roto' > "$H/.claude/settings.json"
   case $m in mac) o=$(HOME="$H" sh "$R/scripts/permisos.sh" 2>/dev/null);; py) o=$(HOME="$H" sh -c 'uname(){ echo Linux; }; . "$0"' "$R/scripts/permisos.sh" 2>/dev/null);; ps) o=$(HOME="$H" pwsh -NoProfile -File "$R/scripts/permisos.ps1");; esac
