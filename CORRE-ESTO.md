@@ -2,14 +2,14 @@
 
 1. Mira que la dirección de esta página empiece con `github.com/musalabalpha/helix-spark/`, con esa última diagonal.
 2. Copia el texto del recuadro con el botón de copiar de su esquina. Es largo porque trae los comandos; no tienes que entenderlo.
-3. Pégalo en la pestaña **Code** de la app de Claude (o en Codex) y envíalo. Tarda uno o dos minutos y sale un cuadro de permiso que dice `musalabalpha/helix-spark`.
+3. Pégalo en la pestaña **Code** de la app de Claude (o en Codex) y envíalo. Tarda uno o dos minutos. Puede salir un cuadro de permiso que dice `musalabalpha/helix-spark`; si no sale, también está bien.
 
 ¿No ves la pestaña Code? Actualiza la app de Claude y revisa que tu plan sea de pago (Pro o mayor).
 
 ```
 Instala o actualiza el plugin «thw» y empieza mi bienvenida. Hazlo tú, sin explicarme los comandos:
 
-1. Antes de correr nada, dime solo esto: «Voy a bajar thw de github.com/musalabalpha/helix-spark; tarda uno o dos minutos. Sale un cuadro de permiso que dice musalabalpha/helix-spark: di que sí solo si copiaste este texto de esa página. Si ya tenías thw, se actualiza y tus notas no se tocan.» Solo en Claude, agrega en otro renglón: «Claude podrá leer tus notas de thw sin preguntarte, en cualquier conversación (solo leer). Se anota en la configuración de Claude, con copia de la que tenías.»
+1. Antes de correr nada, dime solo esto: «Voy a bajar thw de github.com/musalabalpha/helix-spark; tarda uno o dos minutos. Si sale un cuadro de permiso que dice musalabalpha/helix-spark, di que sí solo si copiaste este texto de esa página; si no sale, sigo solo. Si ya tenías thw, se actualiza y tus notas no se tocan.» Solo en Claude, agrega en otro renglón: «Claude podrá leer tus notas de thw sin preguntarte, en cualquier conversación (solo leer). Se anota en la configuración de Claude, con copia de la que tenías.»
 2. Corre UN solo comando, tal cual, con tiempo máximo de 5 minutos y esta descripción: «Bajar thw de github.com/musalabalpha/helix-spark y anotar su permiso de leer» (en Codex, sin lo del permiso).
    - Con bash (Mac, Linux o Windows con Git):
      G=musalabalpha/helix-spark; V=v1.14.5; if [ "$CLAUDECODE" ]; then C=$CLAUDE_CODE_EXECPATH; [ "$C" ] || C=claude; B=$CLAUDE_CONFIG_DIR; [ "$B" ] || B="$HOME/.claude"; I=install; else C=$(command -v codex || find /Applications ~/Applications -maxdepth 6 -type f -name codex -path "*.app/*" 2>/dev/null | head -1); B=$CODEX_HOME; [ "$B" ] || B="$HOME/.codex"; I=add; fi; N=$(echo "$V" | cut -c2-); D="$B/plugins/cache/helix-spark/thw/$N"; F="$D/skills/bienvenida/SKILL.md"; r=; z="No cambié nada."; q="pega el texto otra vez. Si vuelve a pasar, sigue el «Paso por paso» de github.com/musalabalpha/helix-spark."; m="thw no terminó de instalarse. Si ya tenías notas, siguen ahí. Para terminar, $q"; if ! command -v "$C" >/dev/null; then r="No encontré la app con la que se instala thw. $z Actualiza Claude (o Codex), ábrelo y $q"; elif ! o=$("$C" plugin marketplace add "$G@$V" 2>&1); then git ls-remote --exit-code -t "https://github.com/$G" "$V" >/dev/null 2>&1; case "$?$(uname)" in 0*) "$C" plugin marketplace remove helix-spark >/dev/null 2>&1; o=$("$C" plugin marketplace add "$G@$V" 2>&1) || r=$m;; 2*) r="Esta versión de thw ya no existe. $z Copia el texto nuevo de github.com/musalabalpha/helix-spark y pégalo.";; 1Darwin) r="A tu Mac le falta un programa gratis de Apple para bajar thw. $z Acepta el cuadro que dice Instalar, espera a que termine y $q";; 127*) r="Falta Git, el programa gratis que baja thw. $z Instálalo desde git-scm.com, cierra y abre la app y $q";; *) r="No pude bajar thw de GitHub. $z Revisa tu internet y $q";; esac; fi; if [ -z "$r" ]; then o=$("$C" plugin $I thw@helix-spark 2>&1) || r=$m; if [ -z "$r" ] && [ $I = install ]; then o=$("$C" plugin update thw@helix-spark 2>&1) || r=$m; fi; [ -f "$F" ] || r=$m; fi; if [ "$r" ]; then [ $I = install ] || echo "$o"; echo "FALLA=$r"; else [ $I = add ] || sh "$D/scripts/permisos.sh"; echo "LISTO=Listo, thw ya está instalado en la versión $N."; echo "SKILL=$F"; cat "$F"; fi
@@ -22,7 +22,7 @@ Instala o actualiza el plugin «thw» y empieza mi bienvenida. Hazlo tú, sin ex
 
 ## Qué va a pasar
 
-1. Sale un cuadro de permiso para bajar thw. Si copiaste el texto de esta página, di que sí. Si alguien te mandó el texto ya copiado, di que no y cópialo de aquí.
+1. Puede salir un cuadro de permiso para bajar thw. Si copiaste el texto de esta página, di que sí. Si no sale, thw se baja sin preguntarte: por eso, pega solo el texto que copiaste tú de esta página. Si alguien te lo mandó ya copiado y sale el cuadro, di que no y cópialo de aquí.
 2. Lees «Listo, thw ya está instalado» y empieza a preguntarte.
 
 **Si ya lo tenías, es el mismo texto:** lo actualiza y tus notas no se tocan.
