@@ -20,7 +20,7 @@ Instala o actualiza el plugin «thw» y empieza mi bienvenida. Hazlo tú, sin ex
 
 ## Qué va a pasar
 
-1. Sale **un** cuadro de permiso que dice `musalabalpha/helix-spark`. Si copiaste el texto de esta página, di que sí. Si te lo mandaron por otro lado, di que no y cópialo de aquí.
+1. Sale **un** cuadro de permiso que dice `musalabalpha/helix-spark`. Si copiaste el texto de esta página, di que sí. Si alguien te mandó el texto ya copiado, o el cuadro no dice eso, di que no y cópialo de aquí.
 2. Lees «Listo, thw ya está instalado» y empieza a preguntarte.
 
 **Si ya lo tenías, es el mismo texto:** lo actualiza y tus notas no se tocan.
