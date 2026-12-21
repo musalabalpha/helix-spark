@@ -7,7 +7,7 @@ Copia este texto, pégalo y envíalo:
 ```
 Instala o actualiza el plugin «thw» y empieza mi bienvenida. Hazlo tú, sin explicarme los comandos:
 
-1. Antes de correr nada, dime solo esto: «Te voy a pedir permiso para un comando que baja thw de github.com/musalabalpha/helix-spark. thw deja un aviso que corre cada vez que abres Claude y se da permiso de leer (solo leer) su carpeta thw, para no preguntarte cada vez. Si el cuadro muestra otra dirección, di No.» Escribe en español la descripción de cada comando.
+1. Antes de correr nada, dime solo esto: «Te voy a pedir permiso para un comando que baja thw de github.com/musalabalpha/helix-spark. thw deja un aviso que corre cada vez que abres Claude y se da permiso de leer (solo leer) su carpeta thw, para no preguntarte cada vez: lo anota en tu configuración de Claude y deja un respaldo. Si el cuadro muestra otra dirección, di No.» Escribe en español la descripción de cada comando.
 2. Corre TODO en un solo comando, según dónde estés:
    - Claude Code con bash (Mac, Linux o Windows con Git):
      C="${CLAUDE_CODE_EXECPATH:-claude}"; "$C" plugin marketplace add musalabalpha/helix-spark; "$C" plugin marketplace update helix-spark; "$C" plugin install thw@helix-spark; "$C" plugin update thw@helix-spark; f=$(find ~/.claude/plugins -path "*thw*bienvenida/SKILL.md" -exec ls -t {} + 2>/dev/null | head -n 1); if [ -n "$f" ]; then sh "${f%/skills/*}/scripts/permisos.sh"; echo "SKILL=$f"; cat "$f"; else echo "SKILL= no se encontró"; fi
