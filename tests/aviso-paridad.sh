@@ -72,5 +72,14 @@ printf 'Ana.\r\n' > "$T/memoria.md"
 printf '## Siguientes pasos\r\n- [x] uno\r\n- [ ] dos\r\n' > "$T/progreso.md"
 corre "archivos con fin de línea de Windows"
 
+nuevo bom; mkdir -p "$T"
+printf '\357\273\277# Memoria\n\n<!-- llena esto -->\n' > "$T/memoria.md"
+corre "plantilla con BOM (cuenta como vacía)"
+
+nuevo bom-progreso; mkdir -p "$T"
+printf 'Ana.\n' > "$T/memoria.md"
+printf '\357\273\277## Siguientes pasos\n- [x] uno\n- [ ] dos\n' > "$T/progreso.md"
+corre "progreso.md con BOM"
+
 echo "$((n-fallas)) de $n iguales"
 [ "$fallas" -eq 0 ]
