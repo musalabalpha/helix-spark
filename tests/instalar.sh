@@ -6,6 +6,10 @@ CL=$(command -v claude); CX=$(command -v codex); PW=$(command -v pwsh)
 sed -n 's/^     \(G=.*\)/\1/p' "$R/CORRE-ESTO.md" > "$O/sh"; sed -n 's/^     \(\$G=.*\)/\1/p' "$R/CORRE-ESTO.md" > "$O/ps"
 V=$(sed -n 's/.*; V=\(v[0-9.]*\);.*/\1/p' "$O/sh")
 [ "$(grep -c . "$O/sh")" = 1 ] && [ "$(grep -c . "$O/ps")" = 1 ] && [ -n "$V" ] || { echo "MAL no encontré las dos líneas en CORRE-ESTO.md"; exit 1; }
+# cada código que puede imprimir una línea tiene su frase en el paso 3, y cada frase conserva lo que la persona debe hacer
+for c in "programa:Actualiza" "git:git-scm.com" "red:Revisa tu internet" "version:Copia el texto nuevo" "medias:Pega el texto otra vez"; do
+  k=${c%%:*}; grep "^   - $k[:,]" "$R/CORRE-ESTO.md" | grep -q "${c#*:}" && grep -q "r=$k" "$O/sh" && grep -q "r='$k'" "$O/ps" || { echo "MAL falta la frase o el código de $k"; exit 1; }; done
+[ "$(cat "$O/sh" "$O/ps" | grep -oE "[; ]r='?[a-z]+|\{\\\$r='[a-z]+" | sed "s/.*r='*//" | sort -u | grep -c .)" -le 5 ] || { echo "MAL hay un código sin frase"; exit 1; }
 # caso: motor antes(nada|suelto|fijo) falla espera(LISTO|programa|git|red|version|medias) quedan(0|1) shell(bash|zsh|pwsh)
 P0="$PATH"; caso() (
   m=$1 k="$1-$2-$3-$6"; H="$O/con espacio $k"; mkdir -p "$H/p" "$H/.codex" "$H/thw"; echo mio > "$H/thw/memoria.md"

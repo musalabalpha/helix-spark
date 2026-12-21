@@ -4,7 +4,7 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 
 ## Instalar
 
-**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en la pestaña **Code** de la app de Claude (o en Codex). Sale un cuadro de permiso: si empieza con `G=musalabalpha/helix-spark`, di que sí; si no, di que no. Tarda uno o dos minutos y empieza tu bienvenida.
+**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en la pestaña **Code** de la app de Claude (o en Codex). Sale un cuadro de permiso: si al inicio dice `musalabalpha/helix-spark`, di que sí; si no, di que no. Tarda uno o dos minutos y empieza tu bienvenida.
 
 **Paso por paso:**
 
@@ -38,12 +38,14 @@ Pídele a Claude: «corre `claude plugin list` y dime qué versión de thw tengo
 ### Quitar thw
 
 1. Escribe `/plugin uninstall thw@helix-spark`. En Codex, en la terminal: `codex plugin remove thw@helix-spark`.
-2. Quita los dos permisos de lectura. Pídele a Claude: «borra de `~/.claude/settings.json`, en `permissions.allow`, solo estas dos líneas»:
+2. Solo en Claude: quita los dos permisos de lectura. Pídele a Claude: «borra de `~/.claude/settings.json`, en `permissions.allow`, solo estas dos líneas»:
 
    ```
    Read(~/thw/**)
    Read(~/.claude/plugins/cache/helix-spark/thw/**)
    ```
+
+   Si usas otra carpeta de configuración (`CLAUDE_CONFIG_DIR`), la segunda línea empieza con `Read(//`.
 
 Tus notas (`~/thw`) se quedan. `settings.json.antes-de-thw`, junto a tu configuración, es la copia de cómo estaba antes del último cambio de thw.
 
