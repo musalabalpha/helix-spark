@@ -1,18 +1,18 @@
 # Corre esto
 
-Abre Claude Code (la pestaña **Code** de la app de Claude) o Codex. Te va a pedir permiso **una vez** para un comando que baja thw de `github.com/musalabalpha/helix-spark`: di que sí. Si el cuadro muestra otra dirección, di que no. Después puede pedirte permiso para leer la bienvenida: también di que sí.
+Abre Claude Code (la pestaña **Code** de la app de Claude) o Codex. Te va a pedir permiso **una vez** para un comando que baja thw de `github.com/musalabalpha/helix-spark`: di que sí. Si el cuadro muestra otra dirección, di que no. thw se da permiso de leer (solo leer) su propia carpeta para no preguntarte cada vez; deja un respaldo de tu configuración.
 
 Copia este texto, pégalo y envíalo:
 
 ```
 Instala o actualiza el plugin «thw» y empieza mi bienvenida. Hazlo tú, sin explicarme los comandos:
 
-1. Antes de correr nada, dime solo esto: «Te voy a pedir permiso para un comando que baja thw de github.com/musalabalpha/helix-spark. thw deja un aviso que corre cada vez que abres Claude y solo lee tu carpeta thw. Si el cuadro muestra otra dirección, di No.» Escribe en español la descripción de cada comando.
+1. Antes de correr nada, dime solo esto: «Te voy a pedir permiso para un comando que baja thw de github.com/musalabalpha/helix-spark. thw deja un aviso que corre cada vez que abres Claude y se da permiso de leer (solo leer) su carpeta thw, para no preguntarte cada vez. Si el cuadro muestra otra dirección, di No.» Escribe en español la descripción de cada comando.
 2. Corre TODO en un solo comando, según dónde estés:
    - Claude Code con bash (Mac, Linux o Windows con Git):
-     C="${CLAUDE_CODE_EXECPATH:-claude}"; "$C" plugin marketplace add musalabalpha/helix-spark; "$C" plugin marketplace update helix-spark; "$C" plugin install thw@helix-spark; "$C" plugin update thw@helix-spark; f=$(find ~/.claude/plugins -path "*thw*bienvenida/SKILL.md" -exec ls -t {} + 2>/dev/null | head -n 1); if [ -n "$f" ]; then echo "SKILL=$f"; cat "$f"; else echo "SKILL= no se encontró"; fi
+     C="${CLAUDE_CODE_EXECPATH:-claude}"; "$C" plugin marketplace add musalabalpha/helix-spark; "$C" plugin marketplace update helix-spark; "$C" plugin install thw@helix-spark; "$C" plugin update thw@helix-spark; f=$(find ~/.claude/plugins -path "*thw*bienvenida/SKILL.md" -exec ls -t {} + 2>/dev/null | head -n 1); if [ -n "$f" ]; then sh "${f%/skills/*}/scripts/permisos.sh"; echo "SKILL=$f"; cat "$f"; else echo "SKILL= no se encontró"; fi
    - Claude Code con PowerShell (Windows):
-     [Console]::OutputEncoding=[Text.Encoding]::UTF8; $c=$env:CLAUDE_CODE_EXECPATH; if(-not $c){$c='claude'}; & $c plugin marketplace add musalabalpha/helix-spark; & $c plugin marketplace update helix-spark; & $c plugin install thw@helix-spark; & $c plugin update thw@helix-spark; $f=Get-ChildItem "$HOME\.claude\plugins" -Recurse -Filter SKILL.md | Where-Object FullName -like '*thw*bienvenida*' | Sort-Object LastWriteTime -Descending | Select-Object -First 1; if($f){"SKILL=$($f.FullName)"; Get-Content -Encoding UTF8 $f.FullName}else{"SKILL= no se encontró"}
+     [Console]::OutputEncoding=[Text.Encoding]::UTF8; $c=$env:CLAUDE_CODE_EXECPATH; if(-not $c){$c='claude'}; & $c plugin marketplace add musalabalpha/helix-spark; & $c plugin marketplace update helix-spark; & $c plugin install thw@helix-spark; & $c plugin update thw@helix-spark; $f=Get-ChildItem "$HOME\.claude\plugins" -Recurse -Filter SKILL.md | Where-Object FullName -like '*thw*bienvenida*' | Sort-Object LastWriteTime -Descending | Select-Object -First 1; if($f){powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $f.Directory.Parent.Parent.FullName 'scripts\permisos.ps1'); "SKILL=$($f.FullName)"; Get-Content -Encoding UTF8 $f.FullName}else{"SKILL= no se encontró"}
    - Codex:
      codex plugin marketplace add musalabalpha/helix-spark; codex plugin marketplace upgrade helix-spark; codex plugin add thw@helix-spark; f=$(find "${CODEX_HOME:-$HOME/.codex}/plugins" -path "*thw*bienvenida/SKILL.md" -exec ls -t {} + 2>/dev/null | head -n 1); if [ -n "$f" ]; then echo "SKILL=$f"; cat "$f"; else echo "SKILL= no se encontró"; fi
      Si no encuentra codex, usa el que trae la app: find /Applications ~/Applications -maxdepth 6 -type f -name codex -path "*.app/*" 2>/dev/null
