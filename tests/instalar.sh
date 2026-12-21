@@ -7,8 +7,8 @@ sed -n 's/^     \(G=.*\)/\1/p' "$R/CORRE-ESTO.md" > "$O/sh"; sed -n 's/^     \(\
 V=$(sed -n 's/.*; V=\(v[0-9.]*\);.*/\1/p' "$O/sh")
 [ "$(grep -c . "$O/sh")" = 1 ] && [ "$(grep -c . "$O/ps")" = 1 ] && [ -n "$V" ] || { echo "MAL no encontré las dos líneas en CORRE-ESTO.md"; exit 1; }
 # la frase que debe salir en cada falla: causa y qué hacer
-frase() { case $1 in programa) echo "No encontré.*No cambié nada.*Actualiza";; git) echo "Falta Git.*No cambié nada.*git-scm.com";; red) echo "No pude bajar.*No cambié nada.*Revisa tu internet";; version) echo "ya no existe.*No cambié nada.*Copia el texto nuevo";; medias) echo "a medias.*intactas.*pega el texto otra vez";; esac; }
-# caso: motor antes(nada|suelto|fijo) falla espera(LISTO|programa|git|red|version|medias) quedan(0|1) shell(bash|zsh|pwsh)
+frase() { case $1 in programa) echo "No encontré.*No cambié nada.*Actualiza";; git) echo "Falta Git.*No cambié nada.*git-scm.com";; red) echo "No pude bajar.*No cambié nada.*Revisa tu internet";; version) echo "ya no existe.*No cambié nada.*Copia el texto nuevo";; mac) echo "programa gratis de Apple.*No cambié nada.*cuadro que dice Instalar";; medias) echo "no terminó de instalarse.*siguen ahí.*pega el texto otra vez";; esac; }
+# caso: motor antes(nada|suelto|fijo) falla espera(LISTO|programa|git|mac|red|version|medias) quedan(0|1) shell(bash|zsh|pwsh)
 P0="$PATH"; caso() (
   m=$1 k="$1-$2-$3-$6"; H="$O/con espacio $k"; mkdir -p "$H/p" "$H/.codex" "$H/thw"; echo mio > "$H/thw/memoria.md"
   [ $m = claude ] && b=$CL || b=$CX
@@ -54,7 +54,7 @@ claude suelto etiqueta version 1 bash
 claude suelto sinprograma programa 1 bash
 claude suelto corte medias 0 bash
 claude suelto singit git 1 bash
-claude suelto macsingit git 1 bash
+claude suelto macsingit mac 1 bash
 claude nada no LISTO 1 zsh
 claude suelto no LISTO 1 zsh
 claude fijo no LISTO 1 zsh
@@ -63,7 +63,7 @@ claude suelto etiqueta version 1 zsh
 claude suelto sinprograma programa 1 zsh
 claude suelto corte medias 0 zsh
 claude suelto singit git 1 zsh
-claude suelto macsingit git 1 zsh
+claude suelto macsingit mac 1 zsh
 claude nada sinred red 0 bash
 claude fijo sinred LISTO 1 bash
 claude fijo etiqueta version 1 bash
@@ -78,7 +78,7 @@ codex suelto etiqueta version 1 bash
 codex suelto sinprograma programa 1 bash
 codex suelto corte medias 0 bash
 codex suelto singit git 1 bash
-codex suelto macsingit git 1 bash
+codex suelto macsingit mac 1 bash
 claude nada no LISTO 1 pwsh
 claude suelto no LISTO 1 pwsh
 claude fijo no LISTO 1 pwsh
