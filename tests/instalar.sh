@@ -8,14 +8,14 @@ V=$(sed -n 's/.*; V=\(v[0-9.]*\);.*/\1/p' "$O/sh")
 [ "$(grep -c . "$O/sh")" = 1 ] && [ "$(grep -c . "$O/ps")" = 1 ] && [ -n "$V" ] || { echo "MAL no encontré las dos líneas en CORRE-ESTO.md"; exit 1; }
 # la frase que debe salir en cada falla: causa y qué hacer
 frase() { case $1 in programa) echo "No encontré.*No cambié nada.*Actualiza";; git) echo "Falta Git.*No cambié nada.*git-scm.com";; red) echo "No pude bajar.*No cambié nada.*Revisa tu internet";; version) echo "ya no existe.*No cambié nada.*Copia el texto nuevo";; mac) echo "programa gratis de Apple.*No cambié nada.*cuadro que dice Instalar";; medias) echo "no terminó de instalarse.*siguen ahí.*pega el texto otra vez";; esac; }
-# caso: motor antes(nada|suelto|fijo) falla espera(LISTO|programa|git|mac|red|version|medias) quedan(0|1) shell(bash|zsh|pwsh)
+# caso: motor antes(nada|suelto|fijo|vieja) falla espera(LISTO|programa|git|mac|red|version|medias) quedan(0|1) shell(bash|zsh|pwsh)
 P0="$PATH"; caso() (
   m=$1 k="$1-$2-$3-$6"; H="$O/con espacio $k"; mkdir -p "$H/p" "$H/.codex" "$H/thw"; echo mio > "$H/thw/memoria.md"
   [ $m = claude ] && b=$CL || b=$CX
   export HOME="$H" CODEX_HOME="$H/.codex" CLAUDE_CODE_EXECPATH="$CL" CLAUDECODE=1; unset CLAUDE_CONFIG_DIR CODEX_THREAD_ID; cd "$H/p"
   [ $m = codex ] && { unset CLAUDECODE CLAUDE_CODE_EXECPATH; export CODEX_THREAD_ID=x; }
   pon=install; [ $m = codex ] && pon=add
-  case $2 in suelto) "$b" plugin marketplace add $G;; fijo) "$b" plugin marketplace add $G@$V;; esac >/dev/null 2>&1
+  case $2 in suelto) "$b" plugin marketplace add $G;; fijo) "$b" plugin marketplace add $G@$V;; vieja) "$b" plugin marketplace add $G@v1.14.4;; esac >/dev/null 2>&1
   [ $2 = nada ] || "$b" plugin $pon thw@helix-spark >/dev/null 2>&1
   l="$H/l.sh"; f="$O/sh"; [ $6 = pwsh ] && { l="$H/l.ps1"; f="$O/ps"; }; cp "$f" "$l"
   mkdir "$H/bin"; [ $6 = pwsh ] && ln -s "$PW" "$H/bin/powershell"
@@ -77,6 +77,10 @@ claude fijo etiqueta version 1 bash
 claude suelto gitroto red 1 bash
 claude suelto gitroto red 1 zsh
 codex suelto gitroto red 1 bash
+claude vieja no LISTO 1 bash
+claude vieja no LISTO 1 pwsh
+codex vieja no LISTO 1 bash
+codex vieja no LISTO 1 pwsh
 claude nada singit git 0 bash
 claude nada otracarpeta LISTO 1 bash
 codex nada no LISTO 1 bash
