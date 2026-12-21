@@ -6,10 +6,8 @@ CL=$(command -v claude); CX=$(command -v codex); PW=$(command -v pwsh)
 sed -n 's/^     \(G=.*\)/\1/p' "$R/CORRE-ESTO.md" > "$O/sh"; sed -n 's/^     \(\$G=.*\)/\1/p' "$R/CORRE-ESTO.md" > "$O/ps"
 V=$(sed -n 's/.*; V=\(v[0-9.]*\);.*/\1/p' "$O/sh")
 [ "$(grep -c . "$O/sh")" = 1 ] && [ "$(grep -c . "$O/ps")" = 1 ] && [ -n "$V" ] || { echo "MAL no encontré las dos líneas en CORRE-ESTO.md"; exit 1; }
-# cada código que puede imprimir una línea tiene su frase en el paso 3, y cada frase conserva lo que la persona debe hacer
-for c in "programa:Actualiza" "git:git-scm.com" "red:Revisa tu internet" "version:Copia el texto nuevo" "medias:Pega el texto otra vez"; do
-  k=${c%%:*}; grep "^   - $k[:,]" "$R/CORRE-ESTO.md" | grep -q "${c#*:}" && grep -q "r=$k" "$O/sh" && grep -q "r='$k'" "$O/ps" || { echo "MAL falta la frase o el código de $k"; exit 1; }; done
-[ "$(cat "$O/sh" "$O/ps" | grep -oE "[; ]r='?[a-z]+|\{\\\$r='[a-z]+" | sed "s/.*r='*//" | sort -u | grep -c .)" -le 5 ] || { echo "MAL hay un código sin frase"; exit 1; }
+# la frase que debe salir en cada falla: causa y qué hacer
+frase() { case $1 in programa) echo "No encontré.*No cambié nada.*Actualiza";; git) echo "Falta Git.*No cambié nada.*git-scm.com";; red) echo "No pude bajar.*No cambié nada.*Revisa tu internet";; version) echo "ya no existe.*No cambié nada.*Copia el texto nuevo";; medias) echo "a medias.*intactas.*pega el texto otra vez";; esac; }
 # caso: motor antes(nada|suelto|fijo) falla espera(LISTO|programa|git|red|version|medias) quedan(0|1) shell(bash|zsh|pwsh)
 P0="$PATH"; caso() (
   m=$1 k="$1-$2-$3-$6"; H="$O/con espacio $k"; mkdir -p "$H/p" "$H/.codex" "$H/thw"; echo mio > "$H/thw/memoria.md"
@@ -37,7 +35,7 @@ P0="$PATH"; caso() (
   esac
   PATH="$PB" "$sh_" "$l" > "$H/salida" 2>&1
   s=$(grep -oE '^(LISTO|FALLA)=.*' "$H/salida"); n=$("$b" plugin list 2>/dev/null | grep 'thw@helix-spark' | grep -vc 'not installed')
-  mal=""; case "$s" in $4=*|FALLA=$4) ;; *) mal="esperaba $4";; esac
+  mal=""; e="^FALLA=.*$(frase $4)"; [ $4 = LISTO ] && e="^LISTO="; printf '%s\n' "$s" | grep -q "$e" || mal="esperaba $4"
   [ "$(printf '%s\n' "$s" | grep -c .)" = 1 ] || mal="$mal, no salió una sola frase"
   [ "$n" = "$5" ] || mal="$mal, plugin $n y esperaba $5"
   q=$("$b" plugin marketplace list 2>/dev/null | grep -c helix-spark); [ "$q" -gt 0 ] && q=1; [ "$q" = "$5" ] || mal="$mal, origen $q y esperaba $5"
