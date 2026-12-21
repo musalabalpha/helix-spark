@@ -3,9 +3,11 @@
 # Así Claude no pide permiso cada vez que lee tu memoria. No da permiso de escribir ni de correr nada.
 # Solo si hay que cambiar algo, antes deja un respaldo: ~/.claude/settings.json.antes-de-thw
 # Si el archivo no se puede leer como JSON, no lo toca.
-S="$HOME/.claude/settings.json"
+B="${CLAUDE_CONFIG_DIR:-$HOME/.claude}"  # la misma carpeta de configuración que usa Claude
+S="$B/settings.json"
 R1='Read(~/thw/**)'
 R2='Read(~/.claude/plugins/cache/helix-spark/thw/**)'
+[ -n "$CLAUDE_CONFIG_DIR" ] && R2="Read(/$B/plugins/cache/helix-spark/thw/**)"  # ruta absoluta: empieza con //
 d=$(dirname "$0")
 case "$(uname -s)" in
   Darwin) osascript -l JavaScript "$d/permisos.js" "$S" "$R1" "$R2" ;;

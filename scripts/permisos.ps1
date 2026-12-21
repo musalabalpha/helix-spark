@@ -3,9 +3,11 @@
 # Si el archivo no es JSON valido, no lo cambia. Compatible con PowerShell 5.1 (archivo en ASCII).
 $ErrorActionPreference = 'Stop'
 $utf8 = New-Object System.Text.UTF8Encoding $false
-$dir = Join-Path $HOME '.claude'
+$dir = $env:CLAUDE_CONFIG_DIR
+$plug = '~/.claude'
+if ($dir) { $plug = '//' + ($dir.Substring(0,1).ToLower() + $dir.Substring(1) -replace '^([a-z]):', '$1' -replace '\\', '/').TrimStart('/') } else { $dir = Join-Path $HOME '.claude' }
 $S = Join-Path $dir 'settings.json'
-$reglas = @('Read(~/thw/**)', 'Read(~/.claude/plugins/cache/helix-spark/thw/**)')
+$reglas = @('Read(~/thw/**)', "Read($plug/plugins/cache/helix-spark/thw/**)")
 try {
   $o = $null
   $U = $S
