@@ -8,7 +8,7 @@ V=$(sed -n 's/.*; V=\(v[0-9.]*\);.*/\1/p' "$O/sh")
 [ "$(grep -c . "$O/sh")" = 1 ] && [ "$(grep -c . "$O/ps")" = 1 ] && [ -n "$V" ] || { echo "MAL no encontré las dos líneas en CORRE-ESTO.md"; exit 1; }
 # la frase que debe salir en cada falla: causa y qué hacer
 frase() { case $1 in programa) echo "No encontré.*No cambié nada.*Actualiza";; git) echo "Falta Git.*No cambié nada.*git-scm.com";; red) echo "No pude bajar.*No cambié nada.*Revisa tu internet";; version) echo "ya no existe.*No cambié nada.*Copia el texto nuevo";; mac) echo "programa gratis de Apple.*No cambié nada.*cuadro que dice Instalar";; medias) echo "no terminó de instalarse.*siguen ahí.*pega el texto otra vez";; esac; }
-# caso: motor antes(nada|suelto|fijo|vieja) falla espera(LISTO|programa|git|mac|red|version|medias) quedan(0|1) shell(bash|zsh|pwsh)
+# caso: motor antes(nada|suelto|fijo|vieja) falla espera(LISTO|programa|git|mac|red|version|medias) quedan(0|1, o plugin/origen) shell(bash|zsh|pwsh)
 P0="$PATH"; caso() (
   m=$1 k="$1-$2-$3-$6"; H="$O/con espacio $k"; mkdir -p "$H/p" "$H/.codex" "$H/thw"; echo mio > "$H/thw/memoria.md"
   [ $m = claude ] && b=$CL || b=$CX
@@ -27,6 +27,9 @@ P0="$PATH"; caso() (
     etiqueta) sed "s/$V/v9.9.9/" "$f" > "$l";;
     corte) # la red se cae justo después de quitar: el "add" real falla si ya hubo "remove"
       printf '#!/bin/sh\ncase "$*" in *"marketplace remove"*) : > "%s/cortado";; *"marketplace add"*) [ -f "%s/cortado" ] && exit 1;; esac\nexec "%s" "$@"\n' "$H" "$H" "$b" > "$H/prog"; chmod +x "$H/prog"; prog "$H/prog";;
+    sinupdate|mentira) # el paso de actualizar falla, o instalar dice que sí y no instala nada
+      c='*"plugin update"*) exit 1'; [ $3 = mentira ] && c='*"plugin install"*|*"plugin add"*|*"plugin update"*) exit 0'
+      printf '#!/bin/sh\ncase "$*" in %s;; esac\nexec "%s" "$@"\n' "$c" "$b" > "$H/prog"; chmod +x "$H/prog"; prog "$H/prog";;
     singit) solo; prog "$b";;
     macsingit) # Mac sin herramientas de desarrollo: git existe, pero solo imprime un aviso y sale con 1
       solo; prog "$b"; printf '#!/bin/sh\necho "xcode-select: error: No developer tools were found" >&2; exit 1\n' > "$H/bin/git"; chmod +x "$H/bin/git";;
@@ -39,8 +42,9 @@ P0="$PATH"; caso() (
   s=$(grep -oE '^(LISTO|FALLA)=.*' "$H/salida"); n=$("$b" plugin list 2>/dev/null | grep 'thw@helix-spark' | grep -vc 'not installed')
   mal=""; e="^FALLA=.*$(frase $4)"; [ $4 = LISTO ] && e="^LISTO="; printf '%s\n' "$s" | grep -q "$e" || mal="esperaba $4"
   [ "$(printf '%s\n' "$s" | grep -c .)" = 1 ] || mal="$mal, no salió una sola frase"
-  [ "$n" = "$5" ] || mal="$mal, plugin $n y esperaba $5"
-  q=$("$b" plugin marketplace list 2>/dev/null | grep -c helix-spark); [ "$q" -gt 0 ] && q=1; [ "$q" = "$5" ] || mal="$mal, origen $q y esperaba $5"
+  [ "$n" = "${5%/*}" ] || mal="$mal, plugin $n y esperaba ${5%/*}"
+  [ $4 != LISTO ] || "$b" plugin list 2>/dev/null | grep -A4 'thw@helix-spark' | grep -qF "${V#v}" || mal="$mal, no quedó en $V"
+  q=$("$b" plugin marketplace list 2>/dev/null | grep -c helix-spark); [ "$q" -gt 0 ] && q=1; [ "$q" = "${5#*/}" ] || mal="$mal, origen $q y esperaba ${5#*/}"
   [ $3 = otracarpeta ] && { grep -q 'Read(~/thw' "$H/otra/settings.json" && [ ! -e "$H/.claude/settings.json" ] || mal="$mal, reglas en otra carpeta"; }
   if [ $m-$3-$4 = claude-no-LISTO ]; then # las dos reglas, una vez cada una, aunque se corra dos veces
     PATH="$PB" "$sh_" "$l" > "$H/salida2" 2>&1; grep -q 'ya estaban' "$H/salida2" || mal="$mal, la segunda vez no dijo «ya estaban»"
@@ -81,6 +85,12 @@ claude vieja no LISTO 1 bash
 claude vieja no LISTO 1 pwsh
 codex vieja no LISTO 1 bash
 codex vieja no LISTO 1 pwsh
+claude nada sinupdate medias 1 bash
+claude nada sinupdate medias 1 pwsh
+claude nada mentira medias 0/1 bash
+claude nada mentira medias 0/1 pwsh
+codex nada mentira medias 0/1 bash
+codex nada mentira medias 0/1 pwsh
 claude nada singit git 0 bash
 claude nada otracarpeta LISTO 1 bash
 codex nada no LISTO 1 bash
