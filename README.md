@@ -4,7 +4,7 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 
 ## Instalar
 
-**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en la pestaña **Code** de la app de Claude (o en Codex). Sale un cuadro de permiso: si al inicio dice `musalabalpha/helix-spark`, di que sí; si no, di que no. Tarda uno o dos minutos y empieza tu bienvenida.
+**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en la pestaña **Code** de la app de Claude (o en Codex). Sale un cuadro de permiso que dice `musalabalpha/helix-spark`: si copiaste el texto de esa página, di que sí. Tarda uno o dos minutos y empieza tu bienvenida.
 
 **Paso por paso:**
 
@@ -25,6 +25,8 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 
 Si `/plugin` no responde en tu app, abre la Terminal (en Windows, PowerShell) y usa `claude plugin marketplace add musalabalpha/helix-spark@v1.14.5` y luego `claude plugin install thw@helix-spark`.
 
+¿Nada funcionó? Cuéntalo en [Issues](https://github.com/musalabalpha/helix-spark/issues) con la frase que te salió. Es una página pública: no pongas datos tuyos.
+
 **En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark@v1.14.5` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
 
 ### Actualizar
@@ -33,7 +35,7 @@ Vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md): instala la versión q
 
 ### Qué versión tengo
 
-Pídele a Claude: «corre `claude plugin list` y dime qué versión de thw tengo». En Codex: «corre `codex plugin list`…».
+Pídele a Claude: «lee `~/.claude/plugins/installed_plugins.json` y dime qué versión de thw tengo». En Codex: «corre `codex plugin list` y dime qué versión de thw tengo».
 
 ### Quitar thw
 
@@ -51,7 +53,7 @@ Tus notas (`~/thw`) se quedan. `settings.json.antes-de-thw`, junto a tu configur
 
 ## Qué es y qué toca
 
-Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`; en Windows sin Git, su copia `hooks/aviso.ps1`, que corre con PowerShell) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada. Al instalar, thw agrega a tu `~/.claude/settings.json` dos permisos de solo lectura (su carpeta `~/thw` y su propio plugin) para no preguntarte cada vez que lee tu memoria; antes deja un respaldo en `settings.json.antes-de-thw` (`scripts/permisos.sh`).
+Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`; en Windows sin Git, su copia `hooks/aviso.ps1`, que corre con PowerShell) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada. Al instalar, thw agrega a tu `~/.claude/settings.json` dos permisos de solo lectura (su carpeta `~/thw` y su propio plugin) para no preguntarte cada vez que lee tu memoria (valen en cualquier conversación de Claude); antes deja un respaldo en `settings.json.antes-de-thw` (`scripts/permisos.sh`).
 
 La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Claude te sugiere al final de su respuesta convertirlo en proyecto. Una vez por conversación, y si dices que no, no insiste.
 
