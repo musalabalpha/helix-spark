@@ -12,7 +12,7 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 2. Escribe este comando y envíalo:
 
    ```
-   /plugin marketplace add musalabalpha/helix-spark
+   /plugin marketplace add musalabalpha/helix-spark@v1.14.4
    ```
 
 3. Escribe este otro y envíalo:
@@ -23,11 +23,11 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 
 4. Abre una conversación nueva y escribe «bienvenida». Claude te hace cinco preguntas cortas para conocerte, hace contigo una tarea real tuya, arma tu perfil y te deja tu siguiente paso para mañana. Tarda unos 15 minutos. Si quieres seguir, armas con Claude tu propia presentación de The Helix Way (unos 10 minutos) y de paso aprendes a hacer presentaciones. Más adelante te ofrece un recorrido opcional de unos 30 minutos, que se puede partir en dos.
 
-Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin marketplace add musalabalpha/helix-spark` y luego `claude plugin install thw@helix-spark`.
+Si `/plugin` no responde en tu app, abre la Terminal y usa `claude plugin marketplace add musalabalpha/helix-spark@v1.14.4` y luego `claude plugin install thw@helix-spark`.
 
-**En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
+**En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark@v1.14.4` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
 
-**Actualizar:** vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md); te dice qué versión quedó. A mano: `/plugin marketplace update helix-spark` y luego `/plugin update thw@helix-spark`. **Quitar:** `/plugin uninstall thw@helix-spark`.
+**Actualizar:** vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md); instala la versión fija que ahí aparece (hoy v1.14.4) y te dice cuál quedó. A mano: `/plugin marketplace update helix-spark` y luego `/plugin update thw@helix-spark`. **Quitar:** `/plugin uninstall thw@helix-spark`.
 
 ## Qué es y qué toca
 
