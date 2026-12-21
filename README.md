@@ -4,7 +4,7 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 
 ## Instalar
 
-**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en la pestaña **Code** de la app de Claude (o en Codex). Sale un cuadro de permiso: si copiaste el texto de esa página, di que sí. Tarda uno o dos minutos y empieza tu bienvenida.
+**La forma corta:** abre [CORRE-ESTO.md](CORRE-ESTO.md), copia el texto y pégalo en la pestaña **Code** de la app de Claude (o en Codex). Sale un cuadro de permiso que dice `musalabalpha/helix-spark`: si copiaste el texto de esa página, di que sí. Tarda uno o dos minutos y empieza tu bienvenida.
 
 **Paso por paso:**
 
