@@ -5,7 +5,7 @@ T="$HOME/thw"
 # Reglas siempre activas: van al contexto de Claude en cada conversación.
 # Hasta marcar el paso 2 (o sin progreso.md) solo van las de arriba del marcador; la de proyectos espera.
 R="$(dirname "$0")/reglas.md"
-marcados=$(awk '/^## /{en=($0=="## Siguientes pasos");next} en&&/^- \[x\] /{n++} END{print n+0}' "$T/progreso.md" 2>/dev/null)
+marcados=$(awk '{sub(/\r$/,"")} /^## /{en=($0=="## Siguientes pasos");next} en&&/^- \[x\] /{n++} END{print n+0}' "$T/progreso.md" 2>/dev/null)
 if [ "${marcados:-0}" -lt 2 ]; then
   sed '/^<!-- desde el paso 2 -->$/,$d' "$R" 2>/dev/null
 else
@@ -48,7 +48,7 @@ echo
 # Siguiente paso de su ruta: el primero sin marcar en «## Siguientes pasos» de progreso.md;
 # si ya no queda ninguno, el primero de «## Después» (ruta corta). Solo texto seguro, máx. 200 caracteres.
 primero() {
-  awk -v sec="$1" '/^## /{ en = ($0 == "## " sec) ; next } en && /^- \[ \] /{ sub(/^- \[ \] /, ""); print; exit }' "$T/progreso.md" \
+  awk -v sec="$1" '{sub(/\r$/,"")} /^## /{ en = ($0 == "## " sec) ; next } en && /^- \[ \] /{ sub(/^- \[ \] /, ""); print; exit }' "$T/progreso.md" \
     | tr -cd '[:alnum:][:space:]áéíóúñüÁÉÍÓÚÑÜ¿?¡!.,:;()«»/`_·-' | cut -c1-200
 }
 paso=""
