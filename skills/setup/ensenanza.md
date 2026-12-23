@@ -21,7 +21,7 @@ Este archivo y `ayuda.md` viven en la carpeta `skills/setup` del plugin `thw`. S
 | Primera tarea real | Skill | Un skill es una receta que Claude sigue igual cada vez; el que acabas de usar es uno. | Responde |
 | Crear la carpeta thw | Contexto | Claude no recuerda nada entre conversaciones; lo que guardas en tu carpeta thw es lo que sí sabe de ti. | Recuerda |
 | Primer `wrap-it-up` | Cerrar bien | Guardar al final de cada sesión hace que la siguiente empiece donde te quedaste. | Recuerda |
-| Conectar Linear | Conector (MCP) | Un conector le da a Claude manos en otra app: leer y mover tus tareas, siempre con tu «sí». | Actúa |
+| Conectar tu gestor | Conector (MCP) | Un conector le da a Claude manos en otra app: leer y mover tus tareas, siempre con tu «sí». | Actúa |
 | Primera página con `github` | Publicar | Tu trabajo queda respaldado en GitHub y, si quieres, publicado en internet; cada cambio queda guardado y se puede deshacer. | Actúa |
 | Instalar Obsidian | Bóveda | Tus notas son archivos de texto en tu computadora; Obsidian solo los muestra bonito. Nadie te los puede quitar. | extra |
 | Instalar dictado | Hablar en vez de escribir | Dictar es más rápido que teclear y da más contexto; más contexto = mejores respuestas. | extra |
@@ -58,7 +58,7 @@ Cuando llegue a un nivel nuevo, dilo una vez: «Ahora estás en nivel <nivel>: C
 
 Temas que la abren (cada uno es un tema):
 
-- Conectar Linear.
+- Conectar tu gestor de tareas.
 - Conectar GitHub.
 - Su primera automatización (algo que corra solo).
 - Dos intentos fallidos seguidos en el mismo paso.

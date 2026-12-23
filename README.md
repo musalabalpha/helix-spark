@@ -12,7 +12,7 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 2. Escribe este comando y envíalo:
 
    ```
-   /plugin marketplace add musalabalpha/helix-spark@v1.14.5
+   /plugin marketplace add musalabalpha/helix-spark@v1.15.0
    ```
 
 3. Escribe este otro y envíalo:
@@ -23,17 +23,17 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 
 4. Abre una conversación nueva y escribe «bienvenida». Claude te hace cinco preguntas cortas para conocerte, hace contigo una tarea real tuya, arma tu perfil y te deja tu siguiente paso para mañana. Tarda unos 15 minutos. Si quieres seguir, armas con Claude tu propia presentación de The Helix Way (unos 10 minutos) y de paso aprendes a hacer presentaciones. Más adelante te ofrece un recorrido opcional de unos 30 minutos, que se puede partir en dos.
 
-Si `/plugin` no responde en tu app, abre la Terminal (en Windows, PowerShell) y usa `claude plugin marketplace add musalabalpha/helix-spark@v1.14.5` y luego `claude plugin install thw@helix-spark`. Si la terminal no conoce `claude`, usa la forma corta: no lo necesita.
+Si `/plugin` no responde en tu app, abre la Terminal (en Windows, PowerShell) y usa `claude plugin marketplace add musalabalpha/helix-spark@v1.15.0` y luego `claude plugin install thw@helix-spark`. Si la terminal no conoce `claude`, usa la forma corta: no lo necesita.
 
 thw se baja con Git, un programa gratis. Si te dice que falta: en Mac, acepta el cuadro «Instalar»; en Windows, bájalo de [git-scm.com](https://git-scm.com) y deja todas las opciones como vienen. Luego cierra y abre la app.
 
 ¿Nada funcionó? Cuéntalo en [Issues](https://github.com/musalabalpha/helix-spark/issues) con la frase que te salió. Es una página pública: no pongas datos tuyos.
 
-**En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark@v1.14.5` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
+**En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark@v1.15.0` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
 
 ### Actualizar
 
-Vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md): instala la versión que ahí aparece (hoy v1.14.5) y te dice cuál quedó. A mano: `/plugin marketplace remove helix-spark` y luego los pasos 2 y 3 de arriba.
+Vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md): instala la versión que ahí aparece (hoy v1.15.0) y te dice cuál quedó. A mano: `/plugin marketplace remove helix-spark` y luego los pasos 2 y 3 de arriba.
 
 ### Qué versión tengo
 
@@ -55,7 +55,7 @@ Tus notas (`~/thw`) se quedan. `settings.json.antes-de-thw`, junto a tu configur
 
 ## Qué es y qué toca
 
-Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta Linear, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`; en Windows sin Git, su copia `hooks/aviso.ps1`, que corre con PowerShell) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada. Al instalar, thw agrega a tu `~/.claude/settings.json` dos permisos de solo lectura (su carpeta `~/thw` y su propio plugin) para no preguntarte cada vez que lee tu memoria (valen en cualquier conversación de Claude); si el archivo ya existía, antes deja un respaldo en `settings.json.antes-de-thw` (`scripts/permisos.sh`).
+Un skill es una instrucción guardada que Claude sigue igual cada vez. Casi todo es texto y nada pide contraseñas. Hay dos excepciones, a la vista: «prepara mis herramientas» instala apps y conecta tu gestor de tareas, y «respalda mi proyecto» sube a GitHub o publica en Vercel, siempre con tu «sí»; y un aviso corto (`hooks/aviso.sh`; en Windows sin Git, su copia `hooks/aviso.ps1`, que corre con PowerShell) que al abrir Claude le pasa tu perfil (`~/thw/memoria.md`), una regla fija (`hooks/reglas.md`) y revisa si tu revisión semanal tiene más de 7 días. El aviso solo lee archivos; no escribe ni manda nada. Al instalar, thw agrega a tu `~/.claude/settings.json` dos permisos de solo lectura (su carpeta `~/thw` y su propio plugin) para no preguntarte cada vez que lee tu memoria (valen en cualquier conversación de Claude); si el archivo ya existía, antes deja un respaldo en `settings.json.antes-de-thw` (`scripts/permisos.sh`).
 
 La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Claude te sugiere al final de su respuesta convertirlo en proyecto. Una vez por conversación, y si dices que no, no insiste.
 
@@ -66,7 +66,7 @@ La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Clau
 | Escribe | Para qué |
 |---|---|
 | «bienvenida» | Empieza aquí: te conoce, arma tu perfil y hace contigo tu primera tarea. |
-| «prepara mis herramientas» | Solo herramientas: carpeta `~/thw`, Obsidian, dictado y Linear. Paso por paso. |
+| «prepara mis herramientas» | Solo herramientas: carpeta `~/thw`, Obsidian, dictado y tu gestor de tareas (Linear, Plane o Todoist). Paso por paso. |
 | «importa lo que tengo en Claude» | Ya usabas Claude: trae tu perfil, tus proyectos y lo que decidiste a tu carpeta. Solo agrega. |
 | «revisa mis proyectos importados» | Después de importar: eliges qué proyectos activas, juntas, pausas o archivas, y haces hoy el primer paso de uno. |
 | «arma mi contexto» | Que Claude te conozca: a qué te dedicas, tus proyectos, cómo llamas a las cosas. |
@@ -85,7 +85,7 @@ La regla fija: si le pides lo mismo dos veces, o repites el mismo contexto, Clau
 | «nuevo proyecto» | Crea un área, proyecto, tarea, decisión o recurso con su plantilla, y revisa tus reglas antes. |
 | «ordena mis archivos» | Tus archivos sueltos (Descargas, Escritorio) a su lugar: proyectos, áreas, biblioteca y archivo. Solo mueve con tu «sí», nunca borra y se puede deshacer. |
 | «revisión semanal» | 15 minutos a la semana: revisa tus proyectos y notas contra tus reglas y arregla lo roto con tu «sí». |
-| «busca en mis notas» | Encuentra lo que ya hiciste: en tus notas, tus conversaciones pasadas y Linear. |
+| «busca en mis notas» | Encuentra lo que ya hiciste: en tus notas, tus conversaciones pasadas y tu gestor de tareas. |
 | «qué puedo hacer» | Un recorrido por todo lo que hace thw, un grupo a la vez, con la frase de cada receta. |
 | «manda mi reporte» | Le mandas a quien te compartió thw qué funcionó y qué falló, sin datos tuyos. Lo ves completo antes y tú lo envías. |
 | «qué es The Helix Way» | Qué es The Helix Way, las 4 etapas, en qué nivel vas y cómo seguir. 5 minutos. |
@@ -118,18 +118,18 @@ No tienes que acordarte de los nombres. Puedes describir lo que necesitas y Clau
 
 `buenos-dias` abre el día, `wrap-it-up` lo cierra y `revision-semanal` ordena la semana.
 
-Tus proyectos viven en Linear (una app de proyectos y tareas) y tus notas en `~/thw`, que se ve como cuaderno con Obsidian (una app gratis para leer y editar notas). Sin Linear todo funciona igual, guardado en `~/thw`.
+Tus proyectos viven en Linear, Plane o Todoist (apps de proyectos y tareas; eliges una) y tus notas en `~/thw`, que se ve como cuaderno con Obsidian (una app gratis para leer y editar notas). Sin gestor todo funciona igual, guardado en `~/thw`.
 
 ## Dónde se guarda lo tuyo
 
-Lo tuyo queda en una carpeta de tu computadora, `~/thw/` (las auditorías de `fletcher` van junto al trabajo que revisan). Los archivos no se suben a ningún lado. Lo que sí viaja: lo que le escribes a Claude va a Claude, lo que pones en Linear va a Linear, y si dictas con Wispr Flow tu voz pasa por su servicio (Handy no). Antes de escribir, cada skill te enseña lo que va a guardar y espera tu «sí».
+Lo tuyo queda en una carpeta de tu computadora, `~/thw/` (las auditorías de `fletcher` van junto al trabajo que revisan). Los archivos no se suben a ningún lado. Lo que sí viaja: lo que le escribes a Claude va a Claude, lo que pones en tu gestor va a tu gestor, y si dictas con Wispr Flow tu voz pasa por su servicio (Handy no). Antes de escribir, cada skill te enseña lo que va a guardar y espera tu «sí».
 
 Tu carpeta nace con el orden de The Helix Way (el mapa completo queda en `~/thw/LEEME.md`):
 
 | Lugar | Qué guarda |
 |---|---|
 | `memoria.md` | Lo que Claude sabe de ti al abrir cada conversación: quién eres, reglas, decisiones y pendientes. Máximo 30 líneas. |
-| `ontologia.md` · `tablero.md` | Tus áreas → iniciativas con número → proyectos, y en qué va cada uno (o en Linear). |
+| `ontologia.md` · `tablero.md` | Tus áreas → iniciativas con número → proyectos, y en qué va cada uno (o en tu gestor). |
 | `areas/` · `proyectos/` | Una carpeta por área y por proyecto; cada proyecto con su bitácora, entregables, hoja de 30 días y ficha de caso. |
 | `biblioteca/` | Lo que consultas o reusas: prompts, plantillas, marca y diseño, datos públicos, estudios, normativa y lecturas. Con un índice. |
 | `bitacora/` | Lo que pasó y por qué: una entrada por día y una por revisión semanal. Solo crece. |

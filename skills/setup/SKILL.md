@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Úsalo la primera vez que instalas este plugin, o cuando quieras preparar tus herramientas para trabajar con The Helix Way — «prepárame la compu», «instala Obsidian», «quiero dictar en vez de escribir», «conecta Linear», «instala extras», «setup». Crea tu carpeta ~/thw, deja Obsidian abierto en ella, instala una app de dictado y conecta Linear. Paso por paso y con tu «sí» antes de descargar o conectar algo. Frase para llamarlo: «prepara mis herramientas».
+description: Úsalo la primera vez que instalas este plugin, o cuando quieras preparar tus herramientas para trabajar con The Helix Way — «prepárame la compu», «instala Obsidian», «quiero dictar en vez de escribir», «conecta Linear», «conecta Plane», «conecta Todoist», «instala extras», «setup». Crea tu carpeta ~/thw, deja Obsidian abierto en ella, instala una app de dictado y conecta tu gestor de tareas. Paso por paso y con tu «sí» antes de descargar o conectar algo. Frase para llamarlo: «prepara mis herramientas».
 ---
 
 # setup
@@ -14,7 +14,7 @@ Prepara tu computadora para usar los skills de `thw`. Son cuatro piezas y cada u
 | Carpeta `~/thw` | Donde los skills guardan tu perfil, bitácora, planes y seguimiento. |
 | Obsidian | Para ver y editar esa carpeta como un cuaderno. Gratis para uso personal. |
 | Dictado | Para hablarle a Claude en vez de escribir. |
-| Linear | Para llevar tus proyectos y tareas, y que Claude los lea y los mueva. |
+| Gestor de tareas (Linear, Plane o Todoist) | Para llevar tus proyectos y tareas, y que Claude los lea y los mueva. |
 
 ## Reglas
 
@@ -23,13 +23,13 @@ Prepara tu computadora para usar los skills de `thw`. Son cuatro piezas y cada u
 3. **Nunca pidas contraseñas en el chat.** Las cuentas se crean y se inician en la app o en el navegador, por la persona.
 4. **No muevas ni borres nada** de lo que ya tenga la persona. Si ya existe la carpeta o la app, dilo y sigue con la siguiente pieza.
 5. Si un comando falla, di dónde, por qué y el arreglo. Si no hay arreglo seguro, deja el enlace de descarga para hacerlo a mano.
-6. **Enseña mientras instalas.** Sigue `ensenanza.md` (en esta misma carpeta): una mini-lección en la espera de cada paso, el logro al terminarlo y, solo en lo difícil (Linear, dos errores seguidos), la puerta a ayuda.
+6. **Enseña mientras instalas.** Sigue `ensenanza.md` (en esta misma carpeta): una mini-lección en la espera de cada paso, el logro al terminarlo y, solo en lo difícil (el gestor, dos errores seguidos), la puerta a ayuda.
 
 ## Paso 0 · Revisar qué hay
 
-Pregunta el sistema (Mac o Windows) o detéctalo. Revisa si ya existen `~/thw`, Obsidian, Wispr Flow, Handy y la conexión a Linear (`claude mcp list` en Claude Code, `codex mcp list` en Codex). Enseña una tabla corta: ya está / falta.
+Pregunta el sistema (Mac o Windows) o detéctalo. Revisa si ya existen `~/thw`, Obsidian, Wispr Flow, Handy y la conexión a un gestor (`claude mcp list` en Claude Code, `codex mcp list` en Codex). Enseña una tabla corta: ya está / falta.
 
-Si esa lista ya trae un servidor llamado `linear`, el paso 4 se salta: ya está conectado. Si la persona pidió «instala extras», ve directo al Paso 5.
+Si esa lista ya trae un servidor de Linear, Plane o Todoist, el paso 4 se salta: ya está conectado. Si la persona pidió conectar otro de los tres, no lo saltes: haz el paso 4 con ese y pregunta con cuál se queda. Si la persona pidió «instala extras», ve directo al Paso 5.
 
 **Skills que ya tiene.** Sigue `convivencia.md` (en esta misma carpeta): detecta los skills que hacen lo mismo que thw, recomienda el de thw y deja que la persona elija en cada uno; si ya decidió algunos (`~/thw/convivencia.md`), solo pregunta por los nuevos. Nunca borres un skill ajeno.
 
@@ -46,7 +46,7 @@ Con «sí», crea la carpeta con el orden de The Helix Way. Los archivos base es
 ├── ontologia.md       (áreas → iniciativas → proyectos; de estructura/)
 ├── catalogo.md        (una ficha por pieza del método; de estructura/)
 ├── catalogo.html      (el mismo catálogo para verlo en el navegador; de estructura/)
-├── tablero.md         (de estructura/; con Linear, solo dice «el tablero vive en Linear»)
+├── tablero.md         (de estructura/; con gestor, solo dice «el tablero vive en <tu gestor>»)
 ├── registro.md        (Registro de Nivel, semáforo y permisos; de estructura/)
 ├── bitacora/          (sesiones y ciclos semanales; solo crece)
 ├── areas/
@@ -101,16 +101,30 @@ Pregunta cuál quiere. Una pregunta, dos opciones:
 
 Al terminar, la persona abre la app, da los permisos de micrófono y accesibilidad que pide el sistema y prueba dictando una frase en esta conversación.
 
-## Paso 4 · Linear
+## Paso 4 · Gestor de tareas
 
-1. La persona crea su cuenta gratis en https://linear.app (en el navegador, no aquí).
-2. Con «sí», conecta Linear según la app donde corres:
-   - **Claude Code:** `"${CLAUDE_CODE_EXECPATH:-claude}" mcp add --transport http --scope user linear https://mcp.linear.app/mcp`. Después la persona abre una conversación nueva, escribe `/mcp` y autoriza Linear en el navegador.
-   - **Codex:** `codex mcp add linear --url https://mcp.linear.app/mcp` y luego `codex mcp login linear`, que abre el navegador para autorizar. Después, conversación nueva.
-3. Dile en una línea qué va a ver: «se abre tu navegador; da click en Autorizar».
-4. Prueba: pide «lista mis proyectos de Linear». Si responde, quedó. Si no, intenta un arreglo; si el segundo intento también falla, ofrece la puerta a ayuda de `ensenanza.md`.
+Pregunta cuál quiere. Una pregunta, estas opciones y «ninguno por ahora». Si ya usa uno de los tres, recomienda ese. Uno solo: con dos, nadie sabe cuál está al día.
 
-Para qué sirve después: `thw:aterrizar` puede crear los pasos del plan como tareas de Linear, siempre con tu «sí».
+| | Linear | Plane | Todoist |
+|---|---|---|---|
+| Para quién | Varios proyectos con estados | Lo mismo, con código abierto | Una lista de pendientes personal |
+| Plan gratis | 250 tareas activas | 12 personas | 5 proyectos personales |
+| Crear cuenta | https://linear.app | https://plane.so | https://todoist.com |
+| Nombre | `linear` | `plane` | `todoist` |
+| Dirección | `https://mcp.linear.app/mcp` | `https://mcp.plane.so/http/mcp` | `https://ai.todoist.net/mcp` |
+
+1. La persona crea su cuenta gratis en el navegador, no aquí.
+2. Con «sí», conéctalo con el nombre y la dirección de la tabla, según la app donde corres:
+   - **Claude Code:** `"${CLAUDE_CODE_EXECPATH:-claude}" mcp add --transport http --scope user <nombre> <dirección>`. Después la persona abre una conversación nueva, escribe `/mcp` y autoriza en el navegador.
+   - **Codex:** `codex mcp add <nombre> --url <dirección>` y luego `codex mcp login <nombre>`, que abre el navegador para autorizar. Después, conversación nueva.
+3. Dile en una línea qué va a ver: «se abre tu navegador; da click en Autorizar». En Plane también elige su espacio de trabajo.
+4. Prueba: pide «lista mis proyectos de <gestor>». Si responde, quedó. Si no, intenta un arreglo; si el segundo intento también falla, ofrece la puerta a ayuda de `ensenanza.md`.
+5. Con «sí», anota cuál eligió en «Mi gestor» de `~/thw/reglas/tareas.md`. Si el archivo no existe y hay un `~/thw/reglas/linear.md` de antes, copia ese como `tareas.md`, añade la línea «Mi gestor» y no borres el viejo; si no hay ninguno, cópialo de `../proyecto/reglas/`.
+6. Si cambió de gestor: lo que tenía en el anterior no se mueve solo; pregunta antes de copiar algo. Si sus números pasan el tope gratis del nuevo (`../proyecto/gestores.md`), dilo.
+
+Si pide otro gestor (Notion, Trello, Asana), di que thw todavía no lo maneja y sigue con sus archivos en `~/thw`. Si tiene Plane en su propio servidor, esta dirección no le sirve: la guía es https://developers.plane.so/dev-tools/mcp-server.
+
+Para qué sirve después: `thw:aterrizar` puede crear los pasos del plan como tareas, siempre con tu «sí».
 
 ## Paso 5 · Extras (opcional)
 

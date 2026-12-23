@@ -9,7 +9,7 @@ Tu carpeta sigue el orden de The Helix Way. Si no sabes dónde va algo, va a `in
 | `memoria-archivo.md` | Líneas que sacaste de la memoria, con fecha. Nada se borra | Orden |
 | `catalogo.md` · `catalogo.html` | Qué es cada pieza (área, proyecto, memoria…), en una ficha. El `.html` se abre en el navegador | Orden |
 | `ontologia.md` | Tus áreas → iniciativas (con número y fecha) → proyectos | Orden |
-| `tablero.md` | Una tarjeta por proyecto en marcha (si usas Linear, el tablero vive allá) | Orden |
+| `tablero.md` | Una tarjeta por proyecto en marcha (si usas gestor, el tablero vive allá) | Orden |
 | `bitacora/` | Lo que pasó y por qué: una entrada por sesión y una por ciclo semanal. Solo crece | Orden |
 | `areas/<área>/` | Lo que se mantiene y no termina: casa, salud, clientes | Orden |
 | `proyectos/<proyecto>/` | Cada proyecto: `proyecto.md`, su `bitacora.md`, `entregables/`, `hoja-30-dias.md` y `ficha-caso.md` | Orden y Aprendizaje |
@@ -19,7 +19,7 @@ Tu carpeta sigue el orden de The Helix Way. Si no sabes dónde va algo, va a `in
 | `registro.md` | Tu Registro de Nivel: qué ya cumples, tu semáforo de datos y permisos | Ascenso |
 | `inbox/` | Lo suelto, por acomodar | — |
 | `archivo/` | Lo que ya no está vigente. Se archiva; nunca se borra | — |
-| `reglas/` | Tus números para Linear y para esta carpeta | — |
+| `reglas/` | Tus números para tus tareas y para esta carpeta | — |
 | `progreso.md` · `SEGUIMIENTO.md` | Tu ruta en thw y lo que toca revisar si sirvió | — |
 
 Día de cierre semanal: viernes (cámbialo en `reglas/vault.md`).

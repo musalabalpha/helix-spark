@@ -135,9 +135,9 @@ Máximo **una** herramienta hoy. Lo demás va a la ruta como pendiente extra, de
 
 - Si nunca ha usado IA, o le ha fallado «dejo de usar las apps», no ofrezcas nada: con la carpeta basta.
 - Si dictó en la tarea o escribe mucho, pregunta primero qué usa para dictar. Si no usa nada, ofrece dictado (Wispr Flow o Handy).
-- Si quiere ordenar pendientes o se le olvida dar seguimiento, ofrece Linear solo si ya usa IA a diario; si no, va a la ruta como pendiente extra.
+- Si quiere ordenar pendientes o se le olvida dar seguimiento, ofrece un gestor de tareas solo si ya usa IA a diario; si no, va a la ruta como pendiente extra.
 
-Si acepta, se instala con los pasos del skill `thw:setup`, con su «sí» en cada paso, y antes avisa cuánto tarda. Antes de instalar, guarda `progreso.md` como «a medias (bloque 4)»: conectar Linear pide abrir una conversación nueva.
+Si acepta, se instala con los pasos del skill `thw:setup`, con su «sí» en cada paso, y antes avisa cuánto tarda. Antes de instalar, guarda `progreso.md` como «a medias (bloque 4)»: conectar un gestor pide abrir una conversación nueva.
 
 ## Bloque 5 · Tu ruta
 

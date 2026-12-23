@@ -18,7 +18,7 @@ Vive en `~/thw/proyectos/<nombre>/`, junto con `bitacora.md` (solo crece), `entr
 
 ## Tareas
 
-Con Linear, las tareas viven allá y aquí va solo el enlace. Sin Linear, un bloque por tarea:
+Con gestor, las tareas viven allá y aquí va solo el enlace. Sin gestor, un bloque por tarea:
 
 - [ ] <verbo + resultado> · creada AAAA-MM-DD · tiempo:semana · urgente: no
   - Hecho cuando: <condición que se puede comprobar>

@@ -1,9 +1,10 @@
-# Mis reglas de Linear
+# Mis reglas de tareas
 
 Son tuyas. Los números los pusiste tú y los puedes cambiar en la revisión semanal.
 
 ## Mis números
 
+- Mi gestor: **sin elegir** (Linear, Plane, Todoist o ninguno)
 - Proyectos en curso a la vez: **3**
 - Tareas urgentes o altas a la vez: **5**
 - Lo que no empieza se archiva a los: **60 días**
@@ -25,11 +26,11 @@ Son tuyas. Los números los pusiste tú y los puedes cambiar en la revisión sem
 
 | Estado | Qué significa |
 |---|---|
-| Backlog | Candidata: todavía no me comprometo |
-| Todo / In Progress | Compromiso: corre su tiempo |
-| Done | Cerrada con evidencia |
-| Canceled | Cerrada sin hacerse, con una línea de por qué |
+| Candidata | Todavía no me comprometo |
+| En curso | Ya me comprometí: corre su tiempo |
+| Cerrada | Hecha, con evidencia |
+| Cancelada | No se va a hacer, con una línea de por qué |
 
 ## Ojo con el plan gratis
 
-Linear gratis admite 250 tareas activas. Archivar lo cerrado libera lugar; la revisión semanal lo cuida.
+Cada gestor tiene un tope: Linear, 250 tareas activas; Plane, 12 personas; Todoist, 5 proyectos personales. La revisión semanal lo cuida.

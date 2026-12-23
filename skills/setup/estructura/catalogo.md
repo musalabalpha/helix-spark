@@ -30,7 +30,7 @@ Orden del trabajo: área → iniciativa → proyecto → tarea.
 ### Tarea
 - **Qué es:** algo que se puede hacer ya.
 - **Cuánto dura:** un día o menos.
-- **Vive en:** `tablero.md`, o en Linear si lo usas.
+- **Vive en:** `tablero.md`, o en tu gestor si usas uno.
 - **Se conecta con:** es parte de un proyecto; si no tiene, va a `inbox/`.
 - **Ejemplo:** Mandar el reporte del lunes.
 
