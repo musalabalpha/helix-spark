@@ -34,6 +34,9 @@ Si a una herramienta le falta algo de esta tabla, dilo en una línea y guarda es
 - **Proyecto en curso con Plane o Todoist.** Manda `Madurez:` en `~/thw/proyectos/<nombre>/proyecto.md`; al arrancar, pausar o cerrar un proyecto, cámbiala ahí. Un proyecto del gestor sin `proyecto.md` cuenta como en curso si tiene alguna tarea en curso: dilo y ofrece crearle su `proyecto.md`.
 - **Tarea que se repite** (la de un área o la de tu ritmo, como la revisión semanal). No necesita proyecto: la guardia de «Tarea» no la frena y la revisión semanal no la marca. Si el gestor exige proyecto y todavía no hay dónde ponerla, déjala en `area.md` y da el texto para su calendario.
 - **Revisión semanal.** Esta tabla vale igual al revisar: en Todoist, una tarea completada con comentario «Cancelada:» o «Archivada:» no es una cerrada sin evidencia. Con Plane o Todoist revisa también `~/thw/proyectos/*/proyecto.md`: ahí están `Madurez:` y los proyectos que esperan lugar.
+- **Bandeja de entrada de Todoist (Inbox).** Es de la persona, y no es `~/thw/inbox/`. No cuenta para los 5 proyectos del plan gratis. En la revisión semanal no la revises tarea por tarea ni marques fallas ahí: solo di cuántas tareas tiene. Las «Revisar si sirvió» sí se revisan, estén donde estén.
+- **Etiquetas en Todoist.** Cambiar las etiquetas de una tarea las reemplaza todas. Al poner o quitar `en-curso`, manda la lista completa: `area:`, `tiempo:` y las demás que ya tenga.
+- **Enlace en Todoist.** Todoist no devuelve el enlace de lo que creas. Ármalo con el id: `https://app.todoist.com/app/project/<id>` para un proyecto y `https://app.todoist.com/app/task/<id>` para una tarea.
 
 ## Plan gratis (revisado el 23-dic-2026)
 
