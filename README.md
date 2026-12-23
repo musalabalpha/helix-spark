@@ -12,7 +12,7 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 2. Escribe este comando y envíalo:
 
    ```
-   /plugin marketplace add musalabalpha/helix-spark@v1.14.5
+   /plugin marketplace add musalabalpha/helix-spark@v1.14.6
    ```
 
 3. Escribe este otro y envíalo:
@@ -23,17 +23,17 @@ Plugin de Claude Code con **The Helix Way para uso personal**: 29 skills para pe
 
 4. Abre una conversación nueva y escribe «bienvenida». Claude te hace cinco preguntas cortas para conocerte, hace contigo una tarea real tuya, arma tu perfil y te deja tu siguiente paso para mañana. Tarda unos 15 minutos. Si quieres seguir, armas con Claude tu propia presentación de The Helix Way (unos 10 minutos) y de paso aprendes a hacer presentaciones. Más adelante te ofrece un recorrido opcional de unos 30 minutos, que se puede partir en dos.
 
-Si `/plugin` no responde en tu app, abre la Terminal (en Windows, PowerShell) y usa `claude plugin marketplace add musalabalpha/helix-spark@v1.14.5` y luego `claude plugin install thw@helix-spark`. Si la terminal no conoce `claude`, usa la forma corta: no lo necesita.
+Si `/plugin` no responde en tu app, abre la Terminal (en Windows, PowerShell) y usa `claude plugin marketplace add musalabalpha/helix-spark@v1.14.6` y luego `claude plugin install thw@helix-spark`. Si la terminal no conoce `claude`, usa la forma corta: no lo necesita.
 
 thw se baja con Git, un programa gratis. Si te dice que falta: en Mac, acepta el cuadro «Instalar»; en Windows, bájalo de [git-scm.com](https://git-scm.com) y deja todas las opciones como vienen. Luego cierra y abre la app.
 
 ¿Nada funcionó? Cuéntalo en [Issues](https://github.com/musalabalpha/helix-spark/issues) con la frase que te salió. Es una página pública: no pongas datos tuyos.
 
-**En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark@v1.14.5` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
+**En Codex** (terminal o app): `codex plugin marketplace add musalabalpha/helix-spark@v1.14.6` y luego `codex plugin add thw@helix-spark`. Al reabrir Codex, en «Hooks need review» elige «Trust all and continue» (así thw te reconoce al arrancar). Se usa igual que en Claude: escribe «bienvenida». O pega el texto de [CORRE-ESTO.md](CORRE-ESTO.md): es el mismo para Claude y Codex.
 
 ### Actualizar
 
-Vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md): instala la versión que ahí aparece (hoy v1.14.5) y te dice cuál quedó. A mano: `/plugin marketplace remove helix-spark` y luego los pasos 2 y 3 de arriba.
+Vuelve a pegar el texto de [CORRE-ESTO.md](CORRE-ESTO.md): instala la versión que ahí aparece (hoy v1.14.6) y te dice cuál quedó. A mano: `/plugin marketplace remove helix-spark` y luego los pasos 2 y 3 de arriba.
 
 ### Qué versión tengo
 

@@ -6,8 +6,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" aviso",
-            "powershell": "& \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" aviso"
+            "command": ". \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" aviso",
+            "commandWindows": "cmd /c \"${CLAUDE_PLUGIN_ROOT}\\hooks\\run-hook.cmd\" aviso"
           }
         ]
       }
