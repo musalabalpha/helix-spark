@@ -55,7 +55,7 @@ Un plan tiene una sola ruta: la que escogiste.
 
 Con tu «sí», el plan va a la carpeta de su proyecto, `~/thw/proyectos/<proyecto>/AAAA-MM-DD-plan-tema.md`; si todavía no hay proyecto, ofrece crearlo con «nuevo proyecto» o guárdalo en `~/thw/inbox/AAAA-MM-DD-plan-tema.md` (si `~/thw/` no existe, la crea tras tu «sí» y dice la ruta). También propone añadir a `~/thw/SEGUIMIENTO.md` un renglón con la fecha de la primera revisión: `- [ ] AAAA-MM-DD (revisar) · qué plan · qué se vería si va bien`.
 
-Si tienes Linear conectado (`thw:setup`), ofrece además crear el plan como proyecto y cada paso como tarea, con `thw:proyecto` (pone la plantilla y revisa tus reglas). Enseña la lista antes y espera tu «sí»; sin Linear, el archivo basta.
+Si tienes un gestor conectado, Linear, Plane o Todoist (`thw:setup`), ofrece además crear el plan como proyecto y cada paso como tarea, con `thw:proyecto` (pone la plantilla y revisa tus reglas). Enseña la lista antes y espera tu «sí»; sin gestor, el archivo basta.
 
 ## Un responsable por paso
 

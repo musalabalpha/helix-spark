@@ -1,6 +1,6 @@
 ---
 name: buscar
-description: Úsalo cuando necesites encontrar algo que ya hiciste o dijiste — «¿dónde quedó…?», «¿qué decidimos sobre…?», «busca mis notas de…», «¿ya había hecho esto?», «¿cuándo hablamos de…?». Busca en tus notas (`~/thw`), en tus conversaciones pasadas y en Linear, en ese orden. Claude también lo usa solo antes de crear algo nuevo, para no duplicar. Frase para llamarlo: «busca en mis notas».
+description: Úsalo cuando necesites encontrar algo que ya hiciste o dijiste — «¿dónde quedó…?», «¿qué decidimos sobre…?», «busca mis notas de…», «¿ya había hecho esto?», «¿cuándo hablamos de…?». Busca en tus notas (`~/thw`), en tus conversaciones pasadas y en tu gestor (Linear, Plane o Todoist), en ese orden. Claude también lo usa solo antes de crear algo nuevo, para no duplicar. Frase para llamarlo: «busca en mis notas».
 ---
 
 # buscar
@@ -17,7 +17,7 @@ Una sola búsqueda en los tres lugares donde vive lo tuyo.
 |---|---|---|---|
 | 1 | Tu vault, `~/thw` | Memoria, ontología, proyectos (planes y decisiones), áreas, biblioteca, bitácora y ciclos | Busca el texto en los archivos. Incluye `archivo/`, marcado como archivado |
 | 2 | Conversaciones pasadas | Lo que platicaste con Claude antes | Solo si tienes instalado claude-mem: usa su búsqueda. Si no, sáltalo y dilo en una línea |
-| 3 | Linear | Proyectos y tareas, abiertas y cerradas | Solo si está conectado. Incluye lo archivado |
+| 3 | Tu gestor (Linear, Plane o Todoist) | Proyectos y tareas, abiertas y cerradas | Solo si está conectado. Incluye lo archivado |
 
 Para en cuanto haya una respuesta clara; no hace falta recorrer los tres si el primero ya contestó. Si la pregunta es «¿ya existe X?», sí recorre los tres antes de decir que no.
 
@@ -30,7 +30,7 @@ Para en cuanto haya una respuesta clara; no hace falta recorrer los tres si el p
 ## Cómo responder
 
 1. La respuesta, en una línea.
-2. Dónde está: ruta del archivo o enlace de Linear, con su fecha.
+2. Dónde está: ruta del archivo o enlace del gestor, con su fecha.
 3. Si las fuentes se contradicen (la nota dice «pendiente», la tarea está cerrada), dilo: gana lo más reciente, y ofrece corregir la otra.
 4. Si no se encontró: di dónde buscaste y dónde no se pudo (por ejemplo, «no tienes claude-mem instalado»).
 

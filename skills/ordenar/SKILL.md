@@ -31,7 +31,7 @@ Lo que no está claro va a `~/thw/inbox/`: mejor preguntar después que adivinar
 
 ## Pasos
 
-1. **Lee** `~/thw/aprendizajes/ordenar.md` si existe. Lee también los proyectos y áreas que ya hay (`~/thw/proyectos/`, `~/thw/areas/`, `~/thw/ontologia.md` y, si responde, Linear) para usar sus nombres.
+1. **Lee** `~/thw/aprendizajes/ordenar.md` si existe. Lee también los proyectos y áreas que ya hay (`~/thw/proyectos/`, `~/thw/areas/`, `~/thw/ontologia.md` y, si responde, tu gestor de tareas) para usar sus nombres.
 2. **Pregunta qué carpeta**: 1. Descargas · 2. Escritorio · 3. Documentos · 4. Otra (escribe la ruta). Si no existe `~/thw`, pide «sí» para crearla con las carpetas de `thw:setup` (Paso 1).
 3. **Lista** la carpeta (solo el primer nivel): nombre, tipo, tamaño y fecha de cambio.
 4. **Enseña el plan** en una tabla: archivo · cajón · carpeta destino · por qué (5 palabras). Agrupa: primero lo que va a proyectos, luego áreas, biblioteca, archivo, inbox y al final lo 🔴 y lo grande que se queda. Si propones una carpeta nueva de proyecto o área, dilo arriba de la tabla.

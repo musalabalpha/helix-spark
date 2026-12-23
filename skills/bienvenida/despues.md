@@ -36,14 +36,14 @@ Antes de cada parada, di en una línea qué va a aprender y cuánto tarda. Desde
 Explica con un esquema de tres cajas:
 
 ```
-Linear            tus notas (carpeta thw en Obsidian)   Claude
+Tu gestor         tus notas (carpeta thw en Obsidian)   Claude
 tus proyectos     tu perfil, tus recursos               lee los dos y
 y tareas                                                te ayuda a moverlos
 ```
 
-«De ahora en adelante, tus proyectos viven en Linear: ahí se ve qué hay, en qué va y qué sigue. Tus notas viven en tu vault. Yo leo los dos.» Explica en una línea qué es cada uno (Linear: una app para llevar proyectos y tareas; vault: tu carpeta de notas, vista con la app Obsidian).
+«De ahora en adelante, tus proyectos viven en <su gestor>: ahí se ve qué hay, en qué va y qué sigue. Tus notas viven en tu vault. Yo leo los dos.» Explica en una línea qué es cada uno (gestor: una app para llevar proyectos y tareas, como Linear, Plane o Todoist; vault: tu carpeta de notas, vista con la app Obsidian).
 
-Si falta Linear u Obsidian, pregunta: instalar ahora (unos 10 minutos, con el skill `thw:setup`) / seguir sin ellos y dejarlo en la ruta. Si instala, guarda antes la parada en `progreso.md`. Sin Linear todo sigue igual: sus proyectos vivirán en `~/thw/planes/`.
+Si falta un gestor u Obsidian, pregunta: instalar ahora (unos 10 minutos, con el skill `thw:setup`) / seguir sin ellos y dejarlo en la ruta. Si instala, guarda antes la parada en `progreso.md`. Sin gestor todo sigue igual: sus proyectos vivirán en `~/thw/proyectos/`.
 
 ### Parada 2 · Cómo te hablo
 
@@ -85,7 +85,7 @@ En ese mensaje dile solo cómo prenderlo a mano otro día: «modo enfoque». Có
 | Algo vive en el inbox máximo | 7 días | 3 · 14 |
 | Qué hago yo sin preguntarte | solo leer y proponer | también crear y mover tareas · nada sin tu «sí» |
 
-Si quiere cambiar uno, pregunta cuál y ofrece sus opciones. Copia las reglas de `../proyecto/reglas/` a `~/thw/reglas/` con sus números en «Mis números». Di las tres que no se negocian: se archiva y nunca se borra; lo que sale hacia otra persona siempre pide «sí»; datos sensibles no entran.
+Si quiere cambiar uno, pregunta cuál y ofrece sus opciones. Copia las reglas de `../proyecto/reglas/` a `~/thw/reglas/` con sus números en «Mis números». Si ya existe `~/thw/reglas/tareas.md`, no lo copies encima: anota los números ahí. Si solo existe `~/thw/reglas/linear.md` (su nombre de antes), tampoco copies `tareas.md`: esas siguen siendo sus reglas y los números se anotan en `linear.md`. Di las tres que no se negocian: se archiva y nunca se borra; lo que sale hacia otra persona siempre pide «sí»; datos sensibles no entran.
 
 ### Parada 4 · Tus áreas
 
@@ -93,7 +93,7 @@ Un área es una parte de tu vida o trabajo que se mantiene y no termina. Sugiere
 
 ### Parada 5 · Tu primer proyecto
 
-Pregunta qué quiere lograr este mes (opciones sugeridas de su perfil y de su primera tarea). Créalo con el skill `thw:proyecto`: área, meta comprobable, métrica, fecha y 3 tareas, propuestas por ti y aprobadas con un «sí». Enséñale dónde quedó (el enlace de Linear o el archivo) y que lo abra.
+Pregunta qué quiere lograr este mes (opciones sugeridas de su perfil y de su primera tarea). Créalo con el skill `thw:proyecto`: área, meta comprobable, métrica, fecha y 3 tareas, propuestas por ti y aprobadas con un «sí». Enséñale dónde quedó (el enlace en su gestor o el archivo) y que lo abra.
 
 ### Parada 6 · Tu vault
 
@@ -116,7 +116,7 @@ Tres momentos, en una tabla:
 | Al terminar | «cierra el día» | Dónde retomar mañana |
 | Su día de revisión | «revisión semanal» | 15 minutos para ordenar |
 
-El recordatorio de la revisión semanal: con Linear, ofrécelo como tarea que se repite. Sin Linear, tú no puedes ponerlo: dale el texto listo («Revisión semanal, 15 min, cada viernes») para que lo ponga en su calendario, y no ofrezcas hacerlo tú. Marca el recorrido como completo en `progreso.md`.
+El recordatorio de la revisión semanal: con gestor, ofrécelo como tarea que se repite. Sin gestor, tú no puedes ponerlo: dale el texto listo («Revisión semanal, 15 min, cada viernes») para que lo ponga en su calendario, y no ofrezcas hacerlo tú. Marca el recorrido como completo en `progreso.md`.
 
 ## Instrucciones para Claude en el chat
 

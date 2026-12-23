@@ -49,7 +49,7 @@ El segundo se destraba mañana. El primero se queda trabado un mes.
 
 Un archivo por día: `~/thw/bitacora/AAAA-MM-DD.md`. Si cierras dos veces el mismo día, el segundo cierre va al final del mismo archivo. Lo anterior nunca se borra ni se edita. Cada cierre empieza con `# AAAA-MM-DD · tema` y sigue con los cuatro bloques de arriba. Enséñate la entrada y guárdala con tu «sí». Si `~/thw/` no existe, la crea tras tu «sí» y dice la ruta. Es carpeta personal: no hace falta git.
 
-Si la sesión fue sobre un proyecto que tiene carpeta (`~/thw/proyectos/<nombre>/`), añade también al final de su `bitacora.md` una entrada corta: fecha · qué se hizo · qué se decidió y por qué · qué falta. Si cambió su siguiente paso, actualízalo en `tablero.md` (o en Linear).
+Si la sesión fue sobre un proyecto que tiene carpeta (`~/thw/proyectos/<nombre>/`), añade también al final de su `bitacora.md` una entrada corta: fecha · qué se hizo · qué se decidió y por qué · qué falta. Si cambió su siguiente paso, actualízalo en `tablero.md` (o en tu gestor).
 
 Lo que siga vigente para siempre (una regla, una decisión) pasa además a `~/thw/memoria.md`, también con tu «sí».
 

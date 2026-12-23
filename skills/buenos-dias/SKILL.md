@@ -32,7 +32,7 @@ Pega dos cosas, sin adornos:
 1. **Tu agenda de hoy:** hora y tema de cada compromiso.
 2. **Tus pendientes:** lo que traes abierto, tal cual lo tengas.
 
-Por su cuenta, Claude lee también `~/thw/SEGUIMIENTO.md` y la última entrada de `~/thw/bitacora/` si existen. Si tienes Linear conectado, lee además tus tareas en curso, las que vencen hoy y las «Revisar si sirvió» vencidas; las 3 prioridades salen de ahí. Si hoy es tu día de revisión (`~/thw/reglas/vault.md`), lo dice y ofrece `thw:revision-semanal`.
+Por su cuenta, Claude lee también `~/thw/SEGUIMIENTO.md` y la última entrada de `~/thw/bitacora/` si existen. Si usas gestor (Linear, Plane o Todoist; cuál te toca y cómo se llama cada cosa lo dice `../proyecto/gestores.md`), lee además tus tareas en curso, las que vencen hoy y las «Revisar si sirvió» vencidas; las 3 prioridades salen de ahí. Si hoy es tu día de revisión (`~/thw/reglas/vault.md`), lo dice y ofrece `thw:revision-semanal`.
 
 Antes de pegar, aplica la regla de datos: **datos de clientes y código fuente no se pegan.** Quita nombres, montos y cualquier dato que identifique a una persona o a una cuenta. «Llamada con el cliente» sirve; el nombre no hace falta. Si llegan a pegarse datos de clientes o código fuente, Claude te avisa, no los usa y te pide la versión con corchetes.
 
